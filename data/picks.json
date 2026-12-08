@@ -33,8 +33,9 @@
         "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
         "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-08T17:05:55.447Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-08T17:05:55.447Z",
+      "score": "2-1"
     },
     {
       "id": "575414-1X",
@@ -66,8 +67,9 @@
         "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
         "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-08T17:05:55.447Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-08T17:05:55.447Z",
+      "score": "3-2"
     },
     {
       "id": "575416-X2",
@@ -99,8 +101,9 @@
         "PSG (2e) : 4 victoires sur ses 5 derniers matchs.",
         "Aston Villa (11e) : 1 victoire sur ses 5 derniers matchs ; PSG a gagné 1 des 2 derniers face-à-face."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-08T17:05:55.447Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-08T17:05:55.447Z",
+      "score": "1-1"
     },
     {
       "id": "575420-1X",
@@ -132,8 +135,9 @@
         "Man United (19e) : 1 victoire sur ses 5 derniers matchs.",
         "RB Leipzig (23e) : 3 victoires sur ses 5 derniers matchs ; Man United a gagné 1 des 2 derniers face-à-face."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-08T17:05:55.448Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-08T17:05:55.448Z",
+      "score": "1-1"
     },
     {
       "id": "575417-O25",
@@ -165,7 +169,8 @@
         "Bayern marque 1,0 et Slavia Praha 1,0 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,9 buts."
       ],
-      "status": "pending"
+      "status": "won",
+      "score": "3-5"
     },
     {
       "id": "nhl_682ca3a3a3b46db5ab6ffa4da19bf056-H",
@@ -269,8 +274,9 @@
         "Club Brugge (13e) : 3 victoires sur ses 5 derniers matchs.",
         "Napoli (28e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-08T17:05:55.448Z"
+      "status": "lost",
+      "oddUpdatedAt": "2026-12-08T17:05:55.448Z",
+      "score": "2-1"
     },
     {
       "id": "nba_c3b57d1696c9a70238a581ec77f73205-H",
@@ -417,8 +423,9 @@
             "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
             "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
+          "score": "2-1"
         },
         {
           "id": "575421-X2",
@@ -450,14 +457,15 @@
             "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
             "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
+          "score": "3-3"
         }
       ],
       "odd": 1.98,
       "oddOpen": 1.99,
       "prob": 0.517,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-08-jour",
@@ -497,8 +505,9 @@
             "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
             "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
+          "score": "2-1"
         },
         {
           "id": "575414-1X",
@@ -530,8 +539,9 @@
             "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
             "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
+          "score": "3-2"
         },
         {
           "id": "575421-X2",
@@ -563,14 +573,15 @@
             "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
             "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
+          "score": "3-3"
         }
       ],
       "odd": 2.73,
       "oddOpen": 2.65,
       "prob": 0.389,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-08-audace",
@@ -610,8 +621,9 @@
             "Club Brugge (13e) : 3 victoires sur ses 5 derniers matchs.",
             "Napoli (28e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-08T17:05:55.450Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-08T17:05:55.450Z",
+          "score": "2-1"
         },
         {
           "id": "575415-1X",
@@ -643,8 +655,9 @@
             "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
             "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-08T17:05:55.450Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-08T17:05:55.450Z",
+          "score": "2-1"
         },
         {
           "id": "575414-1X",
@@ -676,14 +689,15 @@
             "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
             "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-08T17:05:55.450Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-08T17:05:55.450Z",
+          "score": "3-2"
         }
       ],
       "odd": 6.19,
       "oddOpen": 5.97,
       "prob": 0.215,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-08-nuit-safe",
@@ -1045,8 +1059,9 @@
         "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
         "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-08T17:05:55.448Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-08T17:05:55.448Z",
+      "score": "3-3"
     },
     {
       "id": "nhl_ff2137dfd6aad32ac9b777e5ae5fafad-H",
@@ -1224,7 +1239,7 @@
       "status": "pending"
     }
   ],
-  "updatedAt": "2026-12-08T22:46:08.774Z",
+  "updatedAt": "2026-12-08T22:47:44.930Z",
   "oddsUpdatedAt": "2026-12-08T17:05:55.450Z",
   "counts": {
     "europe": 9,
