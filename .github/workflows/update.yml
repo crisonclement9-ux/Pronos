@@ -6,6 +6,12 @@ on:
     - cron: '0 16 * * *'   # 17 h : mise à jour des cotes
     - cron: '45 22 * * *'  # soir : vérification des résultats
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = tout · night = seulement NBA/NHL de la nuit · resolve = résultats · odds = cotes"
+        type: choice
+        default: full
+        options: [full, night, resolve, odds]
 
 permissions:
   contents: write
@@ -29,7 +35,7 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          MODE: ${{ github.event.schedule == '45 22 * * *' && 'resolve' || (github.event.schedule == '0 16 * * *' && 'odds' || 'full') }}
+          MODE: ${{ inputs.mode || (github.event.schedule == '45 22 * * *' && 'resolve' || (github.event.schedule == '0 16 * * *' && 'odds' || 'full')) }}
         run: node scripts/update.js
       - name: Enregistrer les données (le site se met à jour tout seul)
         run: |

@@ -855,20 +855,44 @@ async function generatePicks(today) {
   }
 
   const res = { version: 5, date: today, analysedMatches: all.length, safe: [], grosse: [], combos: [], others: [], counts: {} };
-  for (const uni of UNIVERSES) {
-    const part = all.filter(({ match }) => uniOf(match.competition.code) === uni);
-    const safeCands = selectSafe(part);
-    const safeTop = safeCands.slice(0, CONFIG.maxSafe);
-    const gs = selectGrosse(part);
-    const used = new Set([...safeTop, ...gs].map((c) => c.matchId));
-    res.safe.push(...safeTop.map((c) => c.build('safe')));
-    res.grosse.push(...gs.map((c) => c.build('grosse')));
-    res.combos.push(...selectCombos(part, today, uni));
-    res.others.push(...selectOthers(part, used));
-    res.counts[uni] = part.length;
-    console.log(`→ [${uni}] ${part.length} match(s) : ${safeTop.length} safe, ${gs.length} grosse(s) cote(s)`);
-  }
+  for (const uni of UNIVERSES) addUniverse(res, all.filter(({ match }) => uniOf(match.competition.code) === uni), today, uni);
   return res;
+}
+
+function addUniverse(res, part, today, uni) {
+  const safeCands = selectSafe(part);
+  const safeTop = safeCands.slice(0, CONFIG.maxSafe);
+  const gs = selectGrosse(part);
+  const used = new Set([...safeTop, ...gs].map((c) => c.matchId));
+  res.safe.push(...safeTop.map((c) => c.build('safe')));
+  res.grosse.push(...gs.map((c) => c.build('grosse')));
+  res.combos.push(...selectCombos(part, today, uni));
+  res.others.push(...selectOthers(part, used));
+  res.counts = res.counts || {};
+  res.counts[uni] = part.length;
+  console.log(`→ [${uni}] ${part.length} match(s) : ${safeTop.length} safe, ${gs.length} grosse(s) cote(s)`);
+}
+
+// Mode "night" : génère seulement les paris NBA/NHL (sans toucher aux pronos Europe déjà publiés)
+async function generateNightOnly(picksData, history, today) {
+  const all = [];
+  for (const code of Object.keys(COMPETITIONS).filter((c) => COMPETITIONS[c].night)) {
+    try { all.push(...(await analyseNight(code, today))); } catch (e) { console.log(`${code} : ${e.message}`); }
+  }
+  const pd = picksData || { version: 5, date: today, analysedMatches: 0, safe: [], grosse: [], combos: [], others: [], counts: {} };
+  if (!pd.counts) pd.counts = { europe: pd.analysedMatches || 0 };
+  const notNight = (p) => uniOf(p.competition) !== 'nuit';
+  pd.safe = pd.safe.filter(notNight); pd.grosse = pd.grosse.filter(notNight); pd.others = pd.others.filter(notNight);
+  pd.combos = pd.combos.filter((c) => (c.universe || uniOf(c.legs[0] && c.legs[0].competition)) !== 'nuit');
+  addUniverse(pd, all, today, 'nuit');
+  pd.version = 5;
+  for (const p of [...pd.safe, ...pd.grosse].filter((x) => !notNight(x))) {
+    if (!history.picks.some((h) => h.id === p.id && h.type === p.type)) history.picks.push({ ...p });
+  }
+  for (const c of pd.combos.filter((x) => x.universe === 'nuit')) {
+    if (!history.combos.some((x) => x.id === c.id)) history.combos.push(JSON.parse(JSON.stringify(c)));
+  }
+  return pd;
 }
 
 // Rafraîchit les cotes des pronos du jour (matchs pas encore commencés)
@@ -1046,7 +1070,9 @@ async function main() {
   if (picksData && !Array.isArray(picksData.grosse)) picksData.grosse = picksData.grosse ? [picksData.grosse] : [];
   if (picksData) { picksData.combos = picksData.combos || []; picksData.others = picksData.others || []; }
 
-  if (MODE === 'odds') {
+  if (MODE === 'night') {
+    picksData = await generateNightOnly(picksData, history, today);
+  } else if (MODE === 'odds') {
     if (picksData && picksData.date === today && await refreshOdds(picksData, today)) {
       for (const p of [...picksData.safe, ...picksData.grosse]) {
         const h = history.picks.find((x) => x.id === p.id && x.type === p.type);
