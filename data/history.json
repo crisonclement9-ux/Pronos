@@ -1,6 +1,7 @@
 {
   "picks": [
     {
+      "type": "safe",
       "id": "575415-O25",
       "matchId": 575415,
       "date": "2026-12-08",
@@ -28,6 +29,7 @@
       "status": "pending"
     },
     {
+      "type": "safe",
       "id": "575418-O25",
       "matchId": 575418,
       "date": "2026-12-08",
@@ -55,6 +57,7 @@
       "status": "pending"
     },
     {
+      "type": "safe",
       "id": "575414-1X",
       "matchId": 575414,
       "date": "2026-12-08",
@@ -82,6 +85,7 @@
       "status": "pending"
     },
     {
+      "type": "safe",
       "id": "575420-O25",
       "matchId": 575420,
       "date": "2026-12-08",
@@ -109,6 +113,7 @@
       "status": "pending"
     },
     {
+      "type": "safe",
       "id": "575416-O25",
       "matchId": 575416,
       "date": "2026-12-08",
@@ -134,16 +139,496 @@
         "Total attendu ≈ 4,6 buts ; 2/2 face-à-face à 3 buts ou plus."
       ],
       "status": "pending"
+    },
+    {
+      "id": "575415-1X",
+      "type": "safe",
+      "matchId": 575415,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "Barça",
+        "fullName": "FC Barcelona",
+        "crest": "https://crests.football-data.org/81.png"
+      },
+      "away": {
+        "name": "Man City",
+        "fullName": "Manchester City FC",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "market": "1X",
+      "label": "Barça ou nul",
+      "odd": 1.32,
+      "oddOpen": 1.32,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.763,
+      "confidence": 4,
+      "analysis": [
+        "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
+        "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575416-X2",
+      "type": "safe",
+      "matchId": 575416,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "Aston Villa",
+        "fullName": "Aston Villa FC",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "away": {
+        "name": "PSG",
+        "fullName": "Paris Saint-Germain FC",
+        "crest": "https://crests.football-data.org/524.png"
+      },
+      "market": "X2",
+      "label": "Nul ou PSG",
+      "odd": 1.26,
+      "oddOpen": 1.26,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.727,
+      "confidence": 3,
+      "analysis": [
+        "PSG (2e) : 4 victoires sur ses 5 derniers matchs.",
+        "Aston Villa (11e) : 1 victoire sur ses 5 derniers matchs ; PSG a gagné 1 des 2 derniers face-à-face."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575420-1X",
+      "type": "safe",
+      "matchId": 575420,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "Man United",
+        "fullName": "Manchester United FC",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "away": {
+        "name": "RB Leipzig",
+        "fullName": "RB Leipzig",
+        "crest": "https://crests.football-data.org/721.png"
+      },
+      "market": "1X",
+      "label": "Man United ou nul",
+      "odd": 1.31,
+      "oddOpen": 1.31,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.717,
+      "confidence": 3,
+      "analysis": [
+        "Man United (19e) : 1 victoire sur ses 5 derniers matchs.",
+        "RB Leipzig (23e) : 3 victoires sur ses 5 derniers matchs ; Man United a gagné 1 des 2 derniers face-à-face."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575417-O25",
+      "type": "safe",
+      "matchId": 575417,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "Bayern",
+        "fullName": "FC Bayern München",
+        "crest": "https://crests.football-data.org/5.png"
+      },
+      "away": {
+        "name": "Slavia Praha",
+        "fullName": "SK Slavia Praha",
+        "crest": "https://crests.football-data.org/930.png"
+      },
+      "market": "O25",
+      "label": "Plus de 2,5 buts",
+      "odd": 1.28,
+      "oddOpen": 1.28,
+      "oddSource": "Estimée",
+      "oddApprox": true,
+      "prob": 0.715,
+      "confidence": 3,
+      "analysis": [
+        "Bayern marque 1,0 et Slavia Praha 1,0 but(s) par match sur leurs 5 derniers.",
+        "Total attendu ≈ 3,9 buts."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575418-2",
+      "type": "grosse",
+      "matchId": 575418,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "Napoli",
+        "fullName": "SSC Napoli",
+        "crest": "https://crests.football-data.org/113.png"
+      },
+      "away": {
+        "name": "Club Brugge",
+        "fullName": "Club Brugge KV",
+        "crest": "https://crests.football-data.org/851.png"
+      },
+      "market": "2",
+      "label": "Victoire Club Brugge",
+      "odd": 3.4,
+      "oddOpen": 3.4,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.374,
+      "confidence": 1,
+      "analysis": [
+        "Club Brugge (13e) : 3 victoires sur ses 5 derniers matchs.",
+        "Napoli (28e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+      ],
+      "status": "pending"
     }
   ],
   "stats": {
-    "total": 0,
-    "won": 0,
-    "lost": 0,
-    "rate": null,
-    "profit": 0,
-    "roi": null,
-    "streak": 0
+    "safe": {
+      "total": 0,
+      "won": 0,
+      "lost": 0,
+      "rate": null,
+      "profit": 0,
+      "roi": null
+    },
+    "grosse": {
+      "total": 0,
+      "won": 0,
+      "lost": 0,
+      "rate": null,
+      "profit": 0,
+      "roi": null
+    },
+    "combo": {
+      "total": 0,
+      "won": 0,
+      "lost": 0,
+      "rate": null,
+      "profit": 0,
+      "roi": null
+    },
+    "all": {
+      "profit": 0
+    }
   },
-  "updatedAt": "2026-12-08T15:08:48.290Z"
+  "updatedAt": "2026-12-08T15:37:19.775Z",
+  "combos": [
+    {
+      "id": "combo-2026-12-08-sur",
+      "type": "combo",
+      "name": "Combiné sûr",
+      "icon": "🛡️",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "legs": [
+        {
+          "id": "575415-1X",
+          "type": "leg",
+          "matchId": 575415,
+          "date": "2026-12-08",
+          "kickoff": "2026-12-08T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "Barça",
+            "fullName": "FC Barcelona",
+            "crest": "https://crests.football-data.org/81.png"
+          },
+          "away": {
+            "name": "Man City",
+            "fullName": "Manchester City FC",
+            "crest": "https://crests.football-data.org/65.png"
+          },
+          "market": "1X",
+          "label": "Barça ou nul",
+          "odd": 1.32,
+          "oddOpen": 1.32,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.763,
+          "confidence": 4,
+          "analysis": [
+            "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
+            "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "575421-X2",
+          "type": "leg",
+          "matchId": 575421,
+          "date": "2026-12-08",
+          "kickoff": "2026-12-08T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "PAE AEK",
+            "fullName": "PAE AEK",
+            "crest": "https://crests.football-data.org/1899.png"
+          },
+          "away": {
+            "name": "Galatasaray",
+            "fullName": "Galatasaray SK",
+            "crest": "https://crests.football-data.org/610.png"
+          },
+          "market": "X2",
+          "label": "Nul ou Galatasaray",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.677,
+          "confidence": 2,
+          "analysis": [
+            "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
+            "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 1.99,
+      "oddOpen": 1.99,
+      "prob": 0.517,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-08-jour",
+      "type": "combo",
+      "name": "Combiné du jour",
+      "icon": "🔗",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "legs": [
+        {
+          "id": "575415-1X",
+          "type": "leg",
+          "matchId": 575415,
+          "date": "2026-12-08",
+          "kickoff": "2026-12-08T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "Barça",
+            "fullName": "FC Barcelona",
+            "crest": "https://crests.football-data.org/81.png"
+          },
+          "away": {
+            "name": "Man City",
+            "fullName": "Manchester City FC",
+            "crest": "https://crests.football-data.org/65.png"
+          },
+          "market": "1X",
+          "label": "Barça ou nul",
+          "odd": 1.32,
+          "oddOpen": 1.32,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.763,
+          "confidence": 4,
+          "analysis": [
+            "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
+            "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "575414-1X",
+          "type": "leg",
+          "matchId": 575414,
+          "date": "2026-12-08",
+          "kickoff": "2026-12-08T17:45:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "Viking",
+            "fullName": "Viking FK",
+            "crest": "https://crests.football-data.org/5720.png"
+          },
+          "away": {
+            "name": "Feyenoord",
+            "fullName": "Feyenoord Rotterdam",
+            "crest": "https://crests.football-data.org/675.png"
+          },
+          "market": "1X",
+          "label": "Viking ou nul",
+          "odd": 1.33,
+          "oddOpen": 1.33,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.753,
+          "confidence": 4,
+          "analysis": [
+            "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
+            "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "575421-X2",
+          "type": "leg",
+          "matchId": 575421,
+          "date": "2026-12-08",
+          "kickoff": "2026-12-08T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "PAE AEK",
+            "fullName": "PAE AEK",
+            "crest": "https://crests.football-data.org/1899.png"
+          },
+          "away": {
+            "name": "Galatasaray",
+            "fullName": "Galatasaray SK",
+            "crest": "https://crests.football-data.org/610.png"
+          },
+          "market": "X2",
+          "label": "Nul ou Galatasaray",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.677,
+          "confidence": 2,
+          "analysis": [
+            "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
+            "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 2.65,
+      "oddOpen": 2.65,
+      "prob": 0.389,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-08-audace",
+      "type": "combo",
+      "name": "Combiné audacieux",
+      "icon": "💥",
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "legs": [
+        {
+          "id": "575418-2",
+          "type": "leg",
+          "matchId": 575418,
+          "date": "2026-12-08",
+          "kickoff": "2026-12-08T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "Napoli",
+            "fullName": "SSC Napoli",
+            "crest": "https://crests.football-data.org/113.png"
+          },
+          "away": {
+            "name": "Club Brugge",
+            "fullName": "Club Brugge KV",
+            "crest": "https://crests.football-data.org/851.png"
+          },
+          "market": "2",
+          "label": "Victoire Club Brugge",
+          "odd": 3.4,
+          "oddOpen": 3.4,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.374,
+          "confidence": 1,
+          "analysis": [
+            "Club Brugge (13e) : 3 victoires sur ses 5 derniers matchs.",
+            "Napoli (28e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "575415-1X",
+          "type": "leg",
+          "matchId": 575415,
+          "date": "2026-12-08",
+          "kickoff": "2026-12-08T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "Barça",
+            "fullName": "FC Barcelona",
+            "crest": "https://crests.football-data.org/81.png"
+          },
+          "away": {
+            "name": "Man City",
+            "fullName": "Manchester City FC",
+            "crest": "https://crests.football-data.org/65.png"
+          },
+          "market": "1X",
+          "label": "Barça ou nul",
+          "odd": 1.32,
+          "oddOpen": 1.32,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.763,
+          "confidence": 4,
+          "analysis": [
+            "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
+            "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "575414-1X",
+          "type": "leg",
+          "matchId": 575414,
+          "date": "2026-12-08",
+          "kickoff": "2026-12-08T17:45:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "Viking",
+            "fullName": "Viking FK",
+            "crest": "https://crests.football-data.org/5720.png"
+          },
+          "away": {
+            "name": "Feyenoord",
+            "fullName": "Feyenoord Rotterdam",
+            "crest": "https://crests.football-data.org/675.png"
+          },
+          "market": "1X",
+          "label": "Viking ou nul",
+          "odd": 1.33,
+          "oddOpen": 1.33,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.753,
+          "confidence": 4,
+          "analysis": [
+            "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
+            "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 5.97,
+      "oddOpen": 5.97,
+      "prob": 0.215,
+      "status": "pending"
+    }
+  ]
 }
