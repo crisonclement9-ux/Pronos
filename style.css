@@ -269,3 +269,4 @@ h1 span { color: var(--accent); }
 .slip-note:empty { display: none; }
 body.has-slip { padding-bottom: 150px; }
 #builder { scroll-margin-top: 90px; }
+.type-stats b { font-size: 20px; margin: 4px 0 2px; }

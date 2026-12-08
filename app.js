@@ -227,7 +227,7 @@ function renderStats(stats) {
   }
   $('#type-stats').innerHTML = ['safe', 'grosse', 'combo'].map((t) => {
     const x = stats[t] || {};
-    return `<div><span class="tag ${t}">${TYPES[t]}</span><b>${x.total ? `${x.won}/${x.total}` : '–'}</b>${x.total ? `1 €/pari : ${eur(x.profit, true)}` : 'pas encore joué'}</div>`;
+    return `<div><span class="tag ${t}">${TYPES[t]}</span><b>${x.total ? pct(x.rate) : '–'}</b>${x.total ? `${x.won}/${x.total} gagnés<br>1 €/pari : ${eur(x.profit, true)}` : 'pas encore joué'}</div>`;
   }).join('');
 }
 
@@ -271,7 +271,7 @@ function showMore() {
     const s = items.filter((p) => p.status === 'won' || p.status === 'lost').length;
     items.sort((a, b) => order[a.type] - order[b.type]);
     return `<div class="day">
-      <div class="day-title"><span>${longDate(d)}</span><span>${s ? `${w}/${s}` : ''}</span></div>
+      <div class="day-title"><span>${longDate(d)}</span><span>${s ? `${w}/${s} · ${Math.round((w / s) * 100)} %` : ''}</span></div>
       ${items.map(historyRow).join('')}
     </div>`;
   }).join(''));
