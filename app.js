@@ -391,9 +391,8 @@ function closeStats() { $('#sheet').classList.add('hidden'); document.body.class
 
 // ----------------------------- Onglet Historique -----------------------------
 function renderTopStats() {
-  const s = statsFor('safe');
-  if (s.total) { $('#st-rate').textContent = pct(s.rate); $('#st-total').textContent = `${s.won}/${s.total}`; }
   const all = statsFor('all');
+  if (all.total) { $('#st-rate').textContent = pct(all.rate); $('#st-total').textContent = `${all.won}/${all.total}`; }
   if (all.total) { const pr = $('#st-profit'); pr.textContent = eur(all.profit, true); pr.className = all.profit >= 0 ? 'pos' : 'neg'; }
 }
 
@@ -406,22 +405,42 @@ function renderOverview(period = 'all') {
   $('#overview').innerHTML = `<div class="type-stats">${tiles}</div>${statsView('all', period)}`;
 }
 
-let historyDays = [], shownDays = 0;
+let historyDays = [];
 function renderHistory() {
   const today = todayISO();
-  const keep = (p) => p.status !== 'pending' || p.date < today;
+  const keep = (p) => p.status !== 'pending' || p.date <= today;
   const items = [...HIST.picks, ...HIST.combos].filter((p) => keep(p) && inUni(p));
   const byDay = {};
   for (const p of items) (byDay[p.date] = byDay[p.date] || []).push(p);
   historyDays = Object.keys(byDay).sort().reverse().map((d) => [d, byDay[d]]);
-  $('#history-list').innerHTML = '';
-  shownDays = 0;
+  const sel = $('#day-select');
   if (!historyDays.length) {
+    sel.parentElement.classList.add('hidden');
     $('#history-list').innerHTML = emptyBig('📋', 'Historique vide', 'Les pronos apparaîtront ici une fois les matchs joués.');
     return;
   }
-  showMore();
+  sel.parentElement.classList.remove('hidden');
+  sel.innerHTML = historyDays.map(([d, list]) => {
+    const s = summarize(list);
+    return `<option value="${d}">${longDate(d)}${s.total ? ` — ${s.won}/${s.total} · ${pct(s.rate)} · ${eur(s.profit, true)}` : ' — en cours'}</option>`;
+  }).join('');
+  showDay(historyDays[0][0]);
 }
+
+function showDay(d) {
+  const order = { safe: 0, grosse: 1, combo: 2 };
+  const entry = historyDays.find(([x]) => x === d);
+  if (!entry) return;
+  const items = [...entry[1]].sort((a, b) => order[a.type] - order[b.type]);
+  const s = summarize(items);
+  $('#day-select').value = d;
+  $('#history-list').innerHTML = `<div class="day">
+      <div class="day-title"><span>${longDate(d)}</span><span>${s.total ? `${s.won}/${s.total} · ${pct(s.rate)} · <b class="${s.profit >= 0 ? 'pos' : 'neg'}">${eur(s.profit, true)}</b>` : 'en cours'}</span></div>
+      ${items.map(historyRow).join('')}
+    </div>`;
+  $('#more').classList.add('hidden');
+}
+$('#day-select').addEventListener('change', (e) => showDay(e.target.value));
 
 function historyRow(p) {
   const res = p.status === 'won' ? `<span class="muted small">${eur(p.odd - 1, true)}</span>` : p.status === 'lost' ? '<span class="muted small">-1,00 €</span>' : '';
@@ -439,22 +458,6 @@ function historyRow(p) {
   </div>`;
 }
 
-function showMore() {
-  const order = { safe: 0, grosse: 1, combo: 2 };
-  const next = historyDays.slice(shownDays, shownDays + 10);
-  shownDays += next.length;
-  $('#history-list').insertAdjacentHTML('beforeend', next.map(([d, items]) => {
-    const w = items.filter((p) => p.status === 'won').length;
-    const s = items.filter((p) => p.status === 'won' || p.status === 'lost').length;
-    items.sort((a, b) => order[a.type] - order[b.type]);
-    return `<div class="day">
-      <div class="day-title"><span>${longDate(d)}</span><span>${s ? `${w}/${s} · ${Math.round((w / s) * 100)} %` : ''}</span></div>
-      ${items.map(historyRow).join('')}
-    </div>`;
-  }).join(''));
-  $('#more').classList.toggle('hidden', shownDays >= historyDays.length);
-}
-
 // ----------------------------- Événements -----------------------------
 document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () => {
   document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('active', x === t));
@@ -462,7 +465,6 @@ document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () 
   updateSlip();
   window.scrollTo({ top: 0 });
 }));
-$('#more').addEventListener('click', showMore);
 $('#slip-stake').addEventListener('input', updateSlip);
 $('#slip-clear').addEventListener('click', () => { selected.clear(); renderBuilder(); });
 $('#slip-copy').addEventListener('click', (e) => {

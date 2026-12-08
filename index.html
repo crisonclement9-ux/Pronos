@@ -31,8 +31,8 @@
   </header>
 
   <section class="stats" id="stats" aria-label="Statistiques">
-    <div class="stat"><b id="st-rate">–</b><span>Réussite safe</span></div>
-    <div class="stat"><b id="st-total">–</b><span>Safe gagnés</span></div>
+    <div class="stat"><b id="st-rate">–</b><span>Réussite totale</span></div>
+    <div class="stat"><b id="st-total">–</b><span>Paris gagnés</span></div>
     <div class="stat"><b id="st-profit">–</b><span>Bénéfice total</span></div>
   </section>
 
@@ -67,7 +67,8 @@
 
     <section id="history" class="panel hidden">
       <div id="overview"></div>
-      <div class="sec-head"><h2>📋 Tous les pronos</h2></div>
+      <div class="sec-head"><h2>📋 Les pronos jour par jour</h2></div>
+      <label class="day-pick"><span>📅</span><select id="day-select" aria-label="Choisir une journée"></select></label>
       <div id="history-list"></div>
       <button id="more" class="more hidden">Voir plus</button>
     </section>
