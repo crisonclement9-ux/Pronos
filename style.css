@@ -318,3 +318,35 @@ body.no-scroll { overflow: hidden; }
 .tip { font-size: 12px; color: var(--muted); margin: -4px 2px 14px; }
 
 .type-stats div { cursor: pointer; }
+
+/* ---------- Version 5 : sélecteur de compétitions, jour par jour ---------- */
+.top { position: relative; }
+.uni-wrap { position: relative; margin-bottom: 12px; }
+.uni-btn {
+  border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 99px;
+  padding: 7px 14px; font: 600 13px Inter, sans-serif; cursor: pointer;
+}
+.uni-btn span { color: var(--muted); margin-left: 4px; }
+.uni-menu {
+  position: absolute; top: 42px; left: 0; z-index: 30; width: min(340px, calc(100vw - 32px));
+  background: var(--card-2); border: 1px solid var(--line); border-radius: 16px; padding: 6px; box-shadow: 0 14px 40px rgba(0,0,0,.55);
+}
+.uni-menu button {
+  display: block; width: 100%; text-align: left; border: 0; background: none; color: var(--text);
+  padding: 10px 12px; border-radius: 12px; cursor: pointer; font: 13px Inter, sans-serif;
+}
+.uni-menu button:hover, .uni-menu button.on { background: rgba(255,255,255,.05); }
+.uni-menu button.on b::after { content: " ✓"; color: var(--accent); }
+.uni-menu b { display: block; font-size: 14px; margin-bottom: 2px; }
+.uni-menu span { color: var(--muted); font-size: 12px; }
+
+.dd { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; overflow: hidden; }
+.dd summary { list-style: none; display: grid; grid-template-columns: 1fr auto auto auto; gap: 10px; align-items: center; padding: 11px 13px; cursor: pointer; font-size: 13.5px; }
+.dd summary::-webkit-details-marker { display: none; }
+.dd summary .d { font-weight: 600; text-transform: capitalize; }
+.dd summary .r { color: var(--muted); font-size: 12.5px; }
+.dd summary .g { font: 700 13.5px Sora, sans-serif; min-width: 64px; text-align: right; }
+.dd summary::after { content: "▾"; color: var(--muted); }
+.dd[open] summary::after { content: "▴"; }
+.dd .rows { padding: 0 8px 4px; }
+.dd .row { background: var(--bg); }

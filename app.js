@@ -20,6 +20,15 @@ const SITE_URL = location.href.split('#')[0].split('?')[0];
 
 let PICKS = null, HIST = { picks: [], combos: [] };
 
+// ---------- Choix des compétitions (🏆 Europe ou 🌍 autres) ----------
+const EUROPE = new Set(['FL1', 'PL', 'PD', 'SA', 'BL1', 'CL', 'EL', 'UECL']);
+const UNI_LABEL = { europe: '🏆 Europe', autres: '🌍 Autres championnats' };
+let UNI = 'europe';
+try { UNI = localStorage.getItem('uni') || 'europe'; } catch {}
+const uniOf = (p) => (p.universe || (EUROPE.has(p.competition || (p.legs && p.legs[0] && p.legs[0].competition)) ? 'europe' : 'autres'));
+const inUni = (p) => uniOf(p) === UNI;
+const T = { safe: () => PICKS.safe.filter(inUni), grosse: () => PICKS.grosse.filter(inUni), combos: () => PICKS.combos.filter(inUni), others: () => PICKS.others.filter(inUni) };
+
 async function load(file) {
   try {
     const r = await fetch(`data/${file}?v=${Date.now()}`);
@@ -49,9 +58,9 @@ const picksReady = () => PICKS && PICKS.date === todayISO() && (PICKS.version ||
 
 // ----------------------------- Calcul des stats -----------------------------
 function itemsOf(type) {
-  if (type === 'combo') return HIST.combos;
-  if (type === 'all') return [...HIST.picks, ...HIST.combos];
-  return HIST.picks.filter((p) => p.type === type);
+  if (type === 'combo') return HIST.combos.filter(inUni);
+  if (type === 'all') return [...HIST.picks, ...HIST.combos].filter(inUni);
+  return HIST.picks.filter((p) => p.type === type && inUni(p));
 }
 function since(period) { return period === '7' ? daysAgo(6) : period === '30' ? daysAgo(29) : '0000'; }
 function summarize(list) {
@@ -139,7 +148,7 @@ async function copyText(text, btn) {
 const waLink = (text) => `https://wa.me/?text=${encodeURIComponent(text)}`;
 
 function comboCard(c, i) {
-  const st = summarize(HIST.combos.filter((x) => x.level === c.level));
+  const st = summarize(HIST.combos.filter((x) => x.level === c.level && inUni(x)));
   const text = comboText(c.name || 'Combiné', c.legs, c.odd);
   return `
   <article class="pick ${c.status}" style="animation-delay:${i * 70}ms">
@@ -168,10 +177,11 @@ function comboCard(c, i) {
 const emptyBig = (icon, title, text) => `<div class="empty"><div class="big">${icon}</div><h3>${title}</h3><p class="muted">${text}</p></div>`;
 
 // ----------------------------- Onglet Pronos -----------------------------
+const nMatches = () => (PICKS.counts ? PICKS.counts[UNI] || 0 : UNI === 'europe' ? PICKS.analysedMatches : 0);
 function renderToday() {
   const ok = picksReady();
-  $('#gain-safe').innerHTML = gainHTML('safe', ok ? PICKS.safe : [], 'pari safe');
-  $('#gain-grosse').innerHTML = gainHTML('grosse', ok ? PICKS.grosse : [], 'grosse cote');
+  $('#gain-safe').innerHTML = gainHTML('safe', ok ? T.safe() : [], 'pari safe');
+  $('#gain-grosse').innerHTML = gainHTML('grosse', ok ? T.grosse() : [], 'grosse cote');
   $('#grosse').innerHTML = '';
 
   if (!PICKS || !PICKS.date) {
@@ -182,14 +192,15 @@ function renderToday() {
     $('#safe').innerHTML = emptyBig('🕗', 'Pronos en préparation', 'Les pronos du jour arrivent chaque matin. Reviens un peu plus tard !');
     return;
   }
-  $('#safe').innerHTML = PICKS.safe.length
-    ? PICKS.safe.map((p, i) => pickCard(p, i)).join('')
-    : emptyBig('🛑', 'Aucun pari safe aujourd\'hui', `${PICKS.analysedMatches ? `${PICKS.analysedMatches} match(s) analysé(s), aucun ne passe nos critères.` : 'Pas de match aujourd\'hui.'} Parfois, le meilleur pari, c'est de ne pas parier.`);
-  $('#grosse').innerHTML = PICKS.grosse.length
-    ? PICKS.grosse.map((p, i) => pickCard(p, i, true)).join('') + '<p class="warn">⚠️ Paris risqués : ils seront perdus plus souvent qu\'ils ne seront gagnés. Petites mises seulement.</p>'
+  const safe = T.safe(), grosse = T.grosse();
+  $('#safe').innerHTML = safe.length
+    ? safe.map((p, i) => pickCard(p, i)).join('')
+    : emptyBig('🛑', 'Aucun pari safe aujourd\'hui', `${nMatches() ? `${nMatches()} match(s) analysé(s), aucun ne passe nos critères.` : 'Pas de match aujourd\'hui dans ces compétitions.'} Parfois, le meilleur pari, c'est de ne pas parier.`);
+  $('#grosse').innerHTML = grosse.length
+    ? grosse.map((p, i) => pickCard(p, i, true)).join('') + '<p class="warn">⚠️ Paris risqués : ils seront perdus plus souvent qu\'ils ne seront gagnés. Petites mises seulement.</p>'
     : '<div class="small-empty">Pas de grosse cote crédible aujourd\'hui.</div>';
 
-  const bits = [`${PICKS.analysedMatches} match(s) analysé(s)`];
+  const bits = [`${nMatches()} match(s) analysé(s)`];
   bits.push(PICKS.oddsUpdatedAt ? `cotes mises à jour à ${hour(PICKS.oddsUpdatedAt)}` : `mis à jour à ${hour(PICKS.updatedAt)}`);
   $('#picks-meta').textContent = bits.join(' · ') + ' · ▲▼ = la cote a bougé depuis le matin · 💎 = cote intéressante';
 }
@@ -200,25 +211,26 @@ const selected = new Map();
 
 function renderCombos() {
   const ok = picksReady();
-  $('#gain-combo').innerHTML = gainHTML('combo', ok ? PICKS.combos : [], 'combiné proposé');
+  $('#gain-combo').innerHTML = gainHTML('combo', ok ? T.combos() : [], 'combiné proposé');
   if (!ok) {
     $('#combos').innerHTML = '<div class="small-empty">Les combinés du jour arrivent avec les pronos du matin.</div>';
     $('#builder').innerHTML = '';
     return;
   }
   const order = { safe: 0, moyen: 1, risque: 2 };
-  PICKS.combos.sort((a, b) => (order[a.level] ?? 9) - (order[b.level] ?? 9));
-  $('#combos').innerHTML = PICKS.combos.length
-    ? PICKS.combos.map(comboCard).join('')
+  const combos = T.combos().sort((a, b) => (order[a.level] ?? 9) - (order[b.level] ?? 9));
+  $('#combos').innerHTML = combos.length
+    ? combos.map(comboCard).join('')
     : '<div class="small-empty">Pas assez de pronos fiables pour proposer un combiné aujourd\'hui.</div>';
 
   OPTIONS = [];
   const seen = new Set();
   const add = (p, group) => { if (p && !seen.has(p.id)) { seen.add(p.id); OPTIONS.push({ ...p, group }); } };
-  PICKS.safe.forEach((p) => add(p, 'Paris safe'));
-  PICKS.grosse.forEach((p) => add(p, 'Grosses cotes'));
-  PICKS.combos.flatMap((c) => c.legs).forEach((p) => add(p, 'Autres pronos du jour'));
-  PICKS.others.forEach((p) => add(p, 'Autres pronos du jour'));
+  selected.clear();
+  T.safe().forEach((p) => add(p, 'Paris safe'));
+  T.grosse().forEach((p) => add(p, 'Grosses cotes'));
+  T.combos().flatMap((c) => c.legs).forEach((p) => add(p, 'Autres pronos du jour'));
+  T.others().forEach((p) => add(p, 'Autres pronos du jour'));
   renderBuilder();
 
   document.querySelectorAll('[data-use]').forEach((b) => b.addEventListener('click', () => {
@@ -320,6 +332,19 @@ function breakdownHTML(title, settled, keyFn) {
   }).join('')}</div>`;
 }
 
+// 📅 Jour par jour : bilan de chaque journée, clic pour voir les paris
+function dayByDayHTML(settled) {
+  const byDay = {};
+  for (const p of settled) (byDay[p.date] = byDay[p.date] || []).push(p);
+  const days = Object.keys(byDay).sort().reverse();
+  if (!days.length) return '';
+  return `<div class="breakdown"><h3>📅 Jour par jour</h3>${days.map((d) => {
+    const s = summarize(byDay[d]);
+    return `<details class="dd"><summary><span class="d">${longDate(d)}</span><span class="r">${s.won}/${s.total} · ${pct(s.rate)}</span><span class="g ${s.profit >= 0 ? 'pos' : 'neg'}">${eur(s.profit, true)}</span></summary>
+      <div class="rows">${byDay[d].map(historyRow).join('')}</div></details>`;
+  }).join('')}</div>`;
+}
+
 function statsView(type, period) {
   const st = statsFor(type, period);
   const periods = [['7', '7 jours'], ['30', '30 jours'], ['all', 'Depuis le début']];
@@ -332,6 +357,7 @@ function statsView(type, period) {
       <div class="kpi"><b class="${st.roi >= 0 ? 'pos' : 'neg'}">${st.roi >= 0 ? '+' : ''}${Math.round(st.roi * 100)} %</b><span>Rentabilité (ROI)</span></div>
     </div>
     <div class="chart"><h3>📈 Courbe des gains (1 € par pari)</h3>${curveSVG(st.settled)}</div>`;
+  if (type !== 'all') html += dayByDayHTML(st.settled);
   if (type === 'all') {
     html += breakdownHTML('Par catégorie', st.settled, (p) => (p.type === 'combo' ? 'Combinés' : p.type === 'grosse' ? 'Grosses cotes' : 'Paris safe'));
   }
@@ -350,7 +376,7 @@ function statsView(type, period) {
 }
 
 function openStats(type, period = 'all') {
-  $('#sheet-title').textContent = TYPE_NAMES[type];
+  $('#sheet-title').textContent = `${TYPE_NAMES[type]} · ${UNI === 'europe' ? 'Europe' : 'Autres'}`;
   $('#sheet-body').innerHTML = statsView(type, period);
   $('#sheet').classList.remove('hidden');
   document.body.classList.add('no-scroll');
@@ -378,7 +404,7 @@ let historyDays = [], shownDays = 0;
 function renderHistory() {
   const today = todayISO();
   const keep = (p) => p.status !== 'pending' || p.date < today;
-  const items = [...HIST.picks, ...HIST.combos].filter(keep);
+  const items = [...HIST.picks, ...HIST.combos].filter((p) => keep(p) && inUni(p));
   const byDay = {};
   for (const p of items) (byDay[p.date] = byDay[p.date] || []).push(p);
   historyDays = Object.keys(byDay).sort().reverse().map((d) => [d, byDay[d]]);
@@ -453,14 +479,30 @@ document.addEventListener('click', (e) => {
   if (cp) copyText(cp.dataset.copy, cp);
 });
 
-(async () => {
-  $('#today-date').textContent = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Paris' });
-  const [picks, hist, meta] = await Promise.all([load('picks.json'), load('history.json'), load('meta.json')]);
-  [PICKS, HIST] = normalize(picks, hist);
+function renderAll() {
+  $('#uni-btn').innerHTML = `${UNI_LABEL[UNI]} <span>▾</span>`;
+  document.querySelectorAll('[data-uni]').forEach((b) => b.classList.toggle('on', b.dataset.uni === UNI));
+  ['#st-rate', '#st-total', '#st-profit'].forEach((x) => { $(x).textContent = '–'; $(x).className = ''; });
   renderTopStats();
   renderToday();
   renderCombos();
   renderOverview();
   renderHistory();
+}
+$('#uni-btn').addEventListener('click', (e) => { e.stopPropagation(); $('#uni-menu').classList.toggle('hidden'); });
+document.querySelectorAll('[data-uni]').forEach((b) => b.addEventListener('click', () => {
+  UNI = b.dataset.uni;
+  try { localStorage.setItem('uni', UNI); } catch {}
+  $('#uni-menu').classList.add('hidden');
+  renderAll();
+  window.scrollTo({ top: 0 });
+}));
+document.addEventListener('click', (e) => { if (!e.target.closest('.uni-wrap')) $('#uni-menu').classList.add('hidden'); });
+
+(async () => {
+  $('#today-date').textContent = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Paris' });
+  const [picks, hist, meta] = await Promise.all([load('picks.json'), load('history.json'), load('meta.json')]);
+  [PICKS, HIST] = normalize(picks, hist);
+  renderAll();
   if (meta && meta.odds && meta.odds.remaining != null) $('#credits').textContent = `Crédits de cotes restants ce mois-ci : ${meta.odds.remaining} / 500`;
 })();

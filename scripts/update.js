@@ -34,18 +34,24 @@ const CONFIG = {
   valueMin: 0.05,          // badge 💎 Value si notre estimation dépasse la cote d'au moins 5 %
 };
 
+// universe : 'europe' = grandes compétitions européennes (affichées par défaut), 'autres' = autres championnats
 const COMPETITIONS = {
-  FL1: { name: 'Ligue 1', odds: 'soccer_france_ligue_one' },
-  PL:  { name: 'Premier League', odds: 'soccer_epl' },
-  PD:  { name: 'Liga', odds: 'soccer_spain_la_liga' },
-  SA:  { name: 'Serie A', odds: 'soccer_italy_serie_a' },
-  BL1: { name: 'Bundesliga', odds: 'soccer_germany_bundesliga' },
-  CL:  { name: 'Ligue des champions', odds: 'soccer_uefa_champs_league' },
-  // Championnats bonus : analysés chaque jour, cotes récupérées seulement s'il reste assez de crédits
-  DED: { name: 'Eredivisie', odds: 'soccer_netherlands_eredivisie', extra: true },
-  PPL: { name: 'Liga Portugal', odds: 'soccer_portugal_primeira_liga', extra: true },
-  ELC: { name: 'Championship', odds: 'soccer_efl_champ', extra: true },
+  FL1: { name: 'Ligue 1', odds: 'soccer_france_ligue_one', universe: 'europe' },
+  PL:  { name: 'Premier League', odds: 'soccer_epl', universe: 'europe' },
+  PD:  { name: 'Liga', odds: 'soccer_spain_la_liga', universe: 'europe' },
+  SA:  { name: 'Serie A', odds: 'soccer_italy_serie_a', universe: 'europe' },
+  BL1: { name: 'Bundesliga', odds: 'soccer_germany_bundesliga', universe: 'europe' },
+  CL:  { name: 'Ligue des champions', odds: 'soccer_uefa_champs_league', universe: 'europe' },
+  // Coupes d'Europe absentes de l'offre gratuite football-data : analysées à partir des cotes (oddsOnly)
+  EL:   { name: 'Europa League', odds: 'soccer_uefa_europa_league', universe: 'europe', oddsOnly: true, find: 'europa_league' },
+  UECL: { name: 'Conference League', odds: 'soccer_uefa_europa_conference_league', universe: 'europe', oddsOnly: true, find: 'conference' },
+  // Autres championnats : cotes récupérées seulement s'il reste assez de crédits
+  DED: { name: 'Eredivisie', odds: 'soccer_netherlands_eredivisie', universe: 'autres', extra: true },
+  PPL: { name: 'Liga Portugal', odds: 'soccer_portugal_primeira_liga', universe: 'autres', extra: true },
+  ELC: { name: 'Championship', odds: 'soccer_efl_champ', universe: 'autres', extra: true },
+  BSA: { name: 'Brasileirão', odds: 'soccer_brazil_campeonato', universe: 'autres', extra: true },
 };
+const uniOf = (code) => (COMPETITIONS[code] || {}).universe || 'autres';
 // Bookmakers français utilisés pour la cote moyenne (jusqu'à 10 = 1 seul crédit par marché)
 const BOOKMAKERS = ['winamax_fr', 'betclic_fr', 'unibet_fr', 'pmu_fr', 'netbet_fr'];
 // Crédits gardés de côté pour les matins restants du mois (les rafraîchissements passent après)
@@ -135,6 +141,33 @@ async function fetchOdds(sportKey, markets, reserve = 0) {
     console.log('Odds API indisponible :', e.message);
     return null;
   }
+}
+
+// Endpoints gratuits (0 crédit) : liste des sports et liste des matchs
+async function oddsFree(pathq) {
+  if (!ODDS_KEY) return null;
+  try {
+    const res = await fetch(`https://api.the-odds-api.com/v4/${pathq}${pathq.includes('?') ? '&' : '?'}apiKey=${ODDS_KEY}`);
+    return res.ok ? await res.json() : null;
+  } catch { return null; }
+}
+let sportsList = null;
+async function sportKey(code) {
+  const c = COMPETITIONS[code];
+  if (!c.find) return c.odds;
+  if (!sportsList) sportsList = (await oddsFree('sports?all=true')) || [];
+  const hit = sportsList.find((s) => s.key.startsWith('soccer_uefa') && s.key.includes(c.find));
+  return hit ? hit.key : c.odds;
+}
+// Résultats via The Odds API (pour les coupes d'Europe hors football-data) : 2 crédits par compétition
+async function fetchScores(sport) {
+  if (!ODDS_KEY || !creditsOK(2, 0)) return [];
+  try {
+    const res = await fetch(`https://api.the-odds-api.com/v4/sports/${sport}/scores?daysFrom=3&dateFormat=iso&apiKey=${ODDS_KEY}`);
+    const remaining = res.headers.get('x-requests-remaining');
+    if (remaining != null) meta.odds = { remaining: Number(remaining), month: parisDate().slice(0, 7), updatedAt: new Date().toISOString() };
+    return res.ok ? await res.json() : [];
+  } catch { return []; }
 }
 
 function median(arr) {
@@ -443,6 +476,55 @@ function analyseMatch(match, st, formH, formA, h2h, odds) {
   });
 }
 
+// Analyse "légère" (coupes d'Europe hors offre gratuite) : basée sur l'avis des bookmakers
+async function analyseOddsOnly(code, today) {
+  const sport = await sportKey(code);
+  const events = ((await oddsFree(`sports/${sport}/events?dateFormat=iso`)) || [])
+    .filter((e) => parisDate(new Date(e.commence_time)) === today && new Date(e.commence_time) > new Date());
+  if (!events.length) return [];
+  console.log(`${events.length} match(s) de ${COMPETITIONS[code].name} aujourd'hui (analyse par les cotes).`);
+  const odds = await fetchOdds(sport, ['h2h', 'totals'], 0);
+  const out = [];
+  for (const ev of odds || []) {
+    if (!events.some((e) => e.id === ev.id)) continue;
+    const o = summarizeOdds(ev);
+    const b = bookProbs(o.all);
+    if (b.H == null) continue;
+    const match = {
+      id: `oa_${ev.id}`, utcDate: ev.commence_time, competition: { code, name: COMPETITIONS[code].name },
+      homeTeam: { id: null, name: ev.home_team, shortName: ev.home_team, crest: null },
+      awayTeam: { id: null, name: ev.away_team, shortName: ev.away_team, crest: null },
+    };
+    const H = ev.home_team, A = ev.away_team;
+    const P = (x) => `${Math.round(x * 100)} %`;
+    const analysis = [
+      `Selon les bookmakers : ${H} ${P(b.H)} · nul ${P(b.D)} · ${A} ${P(b.A)}.`,
+      `Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la ${COMPETITIONS[code].name}).`,
+    ];
+    const cands = [];
+    for (const key of Object.keys(MARKETS)) {
+      const m = MARKETS[key];
+      const pb = m.book(b);
+      if (pb == null) continue;
+      const pFinal = pb * 0.97; // pas de modèle maison ici : on reste prudent
+      const od = displayOdd(key, o, pb);
+      if (od.oddSource === 'Estimée') continue;
+      cands.push({
+        key, matchId: match.id, label: m.label(H, A), pFinal, value: null, ...od,
+        build: (type) => ({
+          id: `${match.id}-${key}`, type, matchId: match.id, date: today, kickoff: match.utcDate,
+          competition: code, competitionName: COMPETITIONS[code].name,
+          home: { name: H, fullName: H, crest: null }, away: { name: A, fullName: A, crest: null },
+          market: key, label: m.label(H, A), odd: od.odd, oddOpen: od.odd, oddSource: od.oddSource, oddApprox: od.oddApprox,
+          prob: round(pFinal, 3), pModel: null, value: null, confidence: confidence(pFinal), analysis, status: 'pending', light: true,
+        }),
+      });
+    }
+    out.push({ match, cands });
+  }
+  return out;
+}
+
 // ----------------------------- Sélection -----------------------------
 function selectSafe(all) {
   const best = [];
@@ -501,7 +583,7 @@ const COMBO_LEVELS = [
   { level: 'risque', name: 'Combiné risqué', icon: '🔥', minProb: 0.30, target: 7,   max: 22 },
 ];
 
-function selectCombos(all, today) {
+function selectCombos(all, today, universe = 'europe') {
   // Toutes les sélections avec une vraie cote (Winamax ou moyenne FR)
   const cands = all.flatMap(({ cands }) => cands.filter((c) =>
     c.oddSource !== 'Estimée' && c.odd >= CONFIG.comboMinLegOdd && (SAFE_MARKETS.includes(c.key) || GROSSE_MARKETS.includes(c.key))));
@@ -516,7 +598,7 @@ function selectCombos(all, today) {
     seen.add(sig);
     const legs = r.legs.map((c) => c.build('leg'));
     out.push({
-      id: `combo-${today}-${L.level}`, type: 'combo', level: L.level, name: L.name, icon: L.icon, date: today,
+      id: universe === 'europe' ? `combo-${today}-${L.level}` : `combo-${today}-${universe}-${L.level}`, type: 'combo', level: L.level, universe, name: L.name, icon: L.icon, date: today,
       kickoff: legs.map((l) => l.kickoff).sort()[0], legs,
       odd: round(r.odd, 2), oddOpen: round(r.odd, 2), prob: round(r.prob, 3), status: 'pending',
     });
@@ -539,7 +621,7 @@ function selectOthers(all, usedMatchIds) {
 
 // ----------------------------- Étapes -----------------------------
 async function generatePicks(today) {
-  const codes = Object.keys(COMPETITIONS).join(',');
+  const codes = Object.keys(COMPETITIONS).filter((c) => !COMPETITIONS[c].oddsOnly).join(',');
   const json = await fd(`/matches?competitions=${codes}&dateFrom=${today}&dateTo=${addDays(today, 1)}`);
   const matches = (json.matches || [])
     .filter((m) => parisDate(new Date(m.utcDate)) === today && ['SCHEDULED', 'TIMED'].includes(m.status))
@@ -575,17 +657,26 @@ async function generatePicks(today) {
     }
   }
 
-  const safeCands = selectSafe(all);
-  const safeTop = safeCands.slice(0, CONFIG.maxSafe);
-  const safe = safeTop.map((c) => c.build('safe'));
-  const gs = selectGrosse(all);
-  const grosse = gs.map((c) => c.build('grosse'));
-  const combos = selectCombos(all, today);
-  const used = new Set([...safeTop, ...gs].map((c) => c.matchId));
-  const others = selectOthers(all, used);
+  // Coupes d'Europe analysées par les cotes
+  for (const code of Object.keys(COMPETITIONS).filter((c) => COMPETITIONS[c].oddsOnly)) {
+    try { all.push(...(await analyseOddsOnly(code, today))); } catch (e) { console.log(`${code} : ${e.message}`); }
+  }
 
-  console.log(`→ ${safe.length} safe, ${grosse.length} grosse(s) cote(s), ${combos.length} combiné(s), ${others.length} autre(s) prono(s)`);
-  return { version: 4, date: today, analysedMatches: matches.length, safe, grosse, combos, others };
+  const res = { version: 5, date: today, analysedMatches: all.length, safe: [], grosse: [], combos: [], others: [], counts: {} };
+  for (const uni of ['europe', 'autres']) {
+    const part = all.filter(({ match }) => uniOf(match.competition.code) === uni);
+    const safeCands = selectSafe(part);
+    const safeTop = safeCands.slice(0, CONFIG.maxSafe);
+    const gs = selectGrosse(part);
+    const used = new Set([...safeTop, ...gs].map((c) => c.matchId));
+    res.safe.push(...safeTop.map((c) => c.build('safe')));
+    res.grosse.push(...gs.map((c) => c.build('grosse')));
+    res.combos.push(...selectCombos(part, today, uni));
+    res.others.push(...selectOthers(part, used));
+    res.counts[uni] = part.length;
+    console.log(`→ [${uni}] ${part.length} match(s) : ${safeTop.length} safe, ${gs.length} grosse(s) cote(s)`);
+  }
+  return res;
 }
 
 // Rafraîchit les cotes des pronos du jour (matchs pas encore commencés)
@@ -602,7 +693,7 @@ async function refreshOdds(picksData, today) {
   const reserve = daysLeftInMonth(today) * RESERVE_PER_DAY;
   let changed = false;
   for (const code of Object.keys(byComp)) {
-    const events = await fetchOdds(COMPETITIONS[code].odds, [...byComp[code]], reserve);
+    const events = await fetchOdds(await sportKey(code), [...byComp[code]], reserve);
     if (!events) continue;
     for (const p of items.filter((x) => x.competition === code)) {
       const odds = findOddsEvent(p.home, p.away, p.kickoff, events);
@@ -638,6 +729,18 @@ function settle(market, h, a) {
 
 async function resolveOne(p, cache) {
   if (p.status !== 'pending') return;
+  if (String(p.matchId).startsWith('oa_')) {
+    const sport = await sportKey(p.competition);
+    if (!cache['sc_' + sport]) cache['sc_' + sport] = await fetchScores(sport);
+    const ev = cache['sc_' + sport].find((e) => `oa_${e.id}` === p.matchId);
+    if (!ev || !ev.completed || !ev.scores) return;
+    const sc = (n) => Number((ev.scores.find((x) => x.name === n) || {}).score);
+    const h = sc(ev.home_team), a = sc(ev.away_team);
+    if (isNaN(h) || isNaN(a)) return;
+    p.score = `${h}-${a}`;
+    p.status = settle(p.market, h, a) ? 'won' : 'lost';
+    return;
+  }
   if (!cache[p.matchId]) { const j = await fd(`/matches/${p.matchId}`); cache[p.matchId] = j.match || j; }
   const m = cache[p.matchId];
   if (m.status === 'FINISHED') {
@@ -697,15 +800,20 @@ async function notifyTelegram(d) {
   const f = (o) => o.toFixed(2).replace('.', ',');
   const day = new Date(d.date + 'T12:00:00Z').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   const lines = [`⚽ Pronos du ${day}`, ''];
-  if (d.safe.length) {
-    lines.push(`🛡️ ${d.safe.length} prono(s) safe :`);
-    for (const p of d.safe) lines.push(`• ${p.home.name} – ${p.away.name} : ${p.label} @${f(p.odd)}`);
+  const eu = (p) => uniOf(p.competition) === 'europe';
+  const safe = d.safe.filter(eu), grosse = d.grosse.filter(eu), combos = d.combos.filter((c) => (c.universe || 'europe') === 'europe');
+  lines.push('🏆 Grandes compétitions européennes', '');
+  if (safe.length) {
+    lines.push(`🛡️ ${safe.length} prono(s) safe :`);
+    for (const p of safe) lines.push(`• ${p.home.name} – ${p.away.name} : ${p.label} @${f(p.odd)}`);
   } else lines.push('🛡️ Aucun pari safe aujourd\'hui.');
-  if (d.grosse.length) {
-    lines.push('', `💥 ${d.grosse.length} grosse(s) cote(s) :`);
-    for (const p of d.grosse) lines.push(`• ${p.home.name} – ${p.away.name} : ${p.label} @${f(p.odd)}`);
+  if (grosse.length) {
+    lines.push('', `💥 ${grosse.length} grosse(s) cote(s) :`);
+    for (const p of grosse) lines.push(`• ${p.home.name} – ${p.away.name} : ${p.label} @${f(p.odd)}`);
   }
-  if (d.combos.length) lines.push('', '🔗 Combinés : ' + d.combos.map((c) => `${c.name.replace('Combiné ', '')} @${f(c.odd)}`).join(' · '));
+  if (combos.length) lines.push('', '🔗 Combinés : ' + combos.map((c) => `${c.name.replace('Combiné ', '')} @${f(c.odd)}`).join(' · '));
+  const nAutres = d.safe.length - safe.length + d.grosse.length - grosse.length;
+  if (nAutres) lines.push('', `🌍 + ${nAutres} prono(s) dans les autres championnats sur le site`);
   if (url) lines.push('', `👉 ${url}`);
   lines.push('', '18+ · Jouer comporte des risques · 09 74 75 13 13');
   try {
