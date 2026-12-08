@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pronos du Jour — les pronos foot les plus sûrs</title>
+  <meta name="description" content="Chaque jour, au maximum 5 pronostics foot analysés sur la Ligue 1, la Premier League, la Liga, la Serie A, la Bundesliga et la Ligue des champions.">
+  <meta name="theme-color" content="#0a0c10">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo">⚽</span>
+      <div>
+        <h1>Pronos <span>du Jour</span></h1>
+        <p id="today-date" class="muted small"></p>
+      </div>
+    </div>
+  </header>
+
+  <section class="stats" id="stats" aria-label="Statistiques">
+    <div class="stat"><b id="st-rate">–</b><span>Réussite</span></div>
+    <div class="stat"><b id="st-total">–</b><span>Pronos joués</span></div>
+    <div class="stat"><b id="st-profit">–</b><span>Bénéfice</span></div>
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="today" role="tab">Aujourd'hui</button>
+    <button class="tab" data-tab="history" role="tab">Historique</button>
+  </nav>
+
+  <main>
+    <section id="today" class="panel">
+      <div id="picks" class="picks"><div class="loader"></div></div>
+      <p id="picks-meta" class="muted small center"></p>
+    </section>
+
+    <section id="history" class="panel hidden">
+      <div id="history-list"></div>
+      <button id="more" class="more hidden">Voir plus</button>
+    </section>
+  </main>
+
+  <footer class="responsible">
+    <div class="rj-title"><span class="age">18+</span> Jouer responsable</div>
+    <p>Les jeux d'argent et de hasard peuvent être dangereux : pertes d'argent, conflits familiaux, addiction…
+      Retrouvez nos conseils sur <a href="https://www.joueurs-info-service.fr" target="_blank" rel="noopener">joueurs-info-service.fr</a>
+      ou appelez le <a href="tel:0974751313"><b>09 74 75 13 13</b></a> (appel non surtaxé).</p>
+    <p>Ces pronostics sont des analyses statistiques, jamais des certitudes. Ne misez que ce que vous pouvez vous permettre de perdre. Interdit aux mineurs.</p>
+    <p class="muted small">Données : football-data.org · Cotes : The Odds API · Mise à jour automatique chaque jour.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
