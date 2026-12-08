@@ -2,64 +2,6 @@
   "picks": [
     {
       "type": "safe",
-      "id": "575415-O25",
-      "matchId": 575415,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "competition": "CL",
-      "competitionName": "Ligue des champions",
-      "home": {
-        "name": "Barça",
-        "crest": "https://crests.football-data.org/81.png"
-      },
-      "away": {
-        "name": "Man City",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "market": "O25",
-      "label": "Plus de 2,5 buts",
-      "odd": 1.33,
-      "oddReal": true,
-      "prob": 0.796,
-      "confidence": 5,
-      "analysis": [
-        "Barça marque 3,6 et Man City 1,6 but(s) par match sur leurs 5 derniers.",
-        "Total attendu ≈ 5,0 buts."
-      ],
-      "status": "won",
-      "score": "2-1"
-    },
-    {
-      "type": "safe",
-      "id": "575418-O25",
-      "matchId": 575418,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "competition": "CL",
-      "competitionName": "Ligue des champions",
-      "home": {
-        "name": "Napoli",
-        "crest": "https://crests.football-data.org/113.png"
-      },
-      "away": {
-        "name": "Club Brugge",
-        "crest": "https://crests.football-data.org/851.png"
-      },
-      "market": "O25",
-      "label": "Plus de 2,5 buts",
-      "odd": 1.31,
-      "oddReal": true,
-      "prob": 0.76,
-      "confidence": 4,
-      "analysis": [
-        "Napoli marque 0,8 et Club Brugge 2,2 but(s) par match sur leurs 5 derniers.",
-        "Total attendu ≈ 4,2 buts."
-      ],
-      "status": "won",
-      "score": "2-1"
-    },
-    {
-      "type": "safe",
       "id": "575414-1X",
       "matchId": 575414,
       "date": "2026-12-08",
@@ -88,64 +30,6 @@
       "oddSource": "Winamax",
       "oddUpdatedAt": "2026-12-08T17:05:55.447Z",
       "score": "3-2"
-    },
-    {
-      "type": "safe",
-      "id": "575420-O25",
-      "matchId": 575420,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "competition": "CL",
-      "competitionName": "Ligue des champions",
-      "home": {
-        "name": "Man United",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "name": "RB Leipzig",
-        "crest": "https://crests.football-data.org/721.png"
-      },
-      "market": "O25",
-      "label": "Plus de 2,5 buts",
-      "odd": 1.31,
-      "oddReal": true,
-      "prob": 0.748,
-      "confidence": 4,
-      "analysis": [
-        "Man United marque 1,2 et RB Leipzig 3,2 but(s) par match sur leurs 5 derniers.",
-        "Total attendu ≈ 4,1 buts ; 2/2 face-à-face à 3 buts ou plus."
-      ],
-      "status": "lost",
-      "score": "1-1"
-    },
-    {
-      "type": "safe",
-      "id": "575416-O25",
-      "matchId": 575416,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "competition": "CL",
-      "competitionName": "Ligue des champions",
-      "home": {
-        "name": "Aston Villa",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "away": {
-        "name": "PSG",
-        "crest": "https://crests.football-data.org/524.png"
-      },
-      "market": "O25",
-      "label": "Plus de 2,5 buts",
-      "odd": 1.47,
-      "oddReal": true,
-      "prob": 0.744,
-      "confidence": 4,
-      "analysis": [
-        "Aston Villa marque 1,4 et PSG 2,0 but(s) par match sur leurs 5 derniers.",
-        "Total attendu ≈ 4,6 buts ; 2/2 face-à-face à 3 buts ou plus."
-      ],
-      "status": "lost",
-      "score": "1-1"
     },
     {
       "type": "safe",
@@ -494,12 +378,12 @@
   ],
   "stats": {
     "safe": {
-      "total": 9,
-      "won": 7,
-      "lost": 2,
-      "rate": 0.778,
-      "profit": 0.19,
-      "roi": 0.021
+      "total": 5,
+      "won": 5,
+      "lost": 0,
+      "rate": 1,
+      "profit": 1.55,
+      "roi": 0.31
     },
     "grosse": {
       "total": 1,
@@ -518,7 +402,7 @@
       "roi": 0.57
     },
     "all": {
-      "profit": 0.9
+      "profit": 2.26
     }
   },
   "updatedAt": "2026-12-08T22:47:44.931Z",
