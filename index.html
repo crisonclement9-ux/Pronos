@@ -37,11 +37,11 @@
 
   <main>
     <section id="today" class="panel">
-      <div class="sec-head"><h2>🛡️ Paris safe</h2><span class="hint">les plus probables</span></div>
+      <button class="sec-head link" data-stats="safe"><h2>🛡️ Paris safe</h2><span class="hint">stats ›</span></button>
       <div id="gain-safe" class="gain"></div>
       <div id="safe" class="picks"><div class="loader"></div></div>
 
-      <div class="sec-head"><h2>💥 Grosse cote</h2><span class="hint risk">risque élevé</span></div>
+      <button class="sec-head link" data-stats="grosse"><h2>💥 Grosses cotes</h2><span class="hint risk">risque élevé · stats ›</span></button>
       <div id="gain-grosse" class="gain"></div>
       <div id="grosse" class="picks"></div>
 
@@ -49,7 +49,7 @@
     </section>
 
     <section id="combo-tab" class="panel hidden">
-      <div class="sec-head"><h2>🔗 Combinés proposés</h2><span class="hint">cotes Winamax</span></div>
+      <button class="sec-head link" data-stats="combo"><h2>🔗 Combinés du jour</h2><span class="hint">stats ›</span></button>
       <div id="gain-combo" class="gain"></div>
       <div id="combos" class="picks"></div>
 
@@ -59,7 +59,8 @@
     </section>
 
     <section id="history" class="panel hidden">
-      <div id="type-stats" class="type-stats"></div>
+      <div id="overview"></div>
+      <div class="sec-head"><h2>📋 Tous les pronos</h2></div>
       <div id="history-list"></div>
       <button id="more" class="more hidden">Voir plus</button>
     </section>
@@ -76,6 +77,10 @@
       <div class="right"><span class="muted small">Gain possible</span><b id="slip-gain" class="pos">–</b></div>
     </div>
     <p id="slip-note" class="slip-note"></p>
+    <div class="share-row">
+      <button id="slip-copy">📋 Copier mon combiné</button>
+      <a id="slip-wa" class="wa" href="#" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+    </div>
   </div>
 
   <footer class="responsible">
@@ -84,8 +89,16 @@
       Retrouvez nos conseils sur <a href="https://www.joueurs-info-service.fr" target="_blank" rel="noopener">joueurs-info-service.fr</a>
       ou appelez le <a href="tel:0974751313"><b>09 74 75 13 13</b></a> (appel non surtaxé).</p>
     <p>Ces pronostics sont des analyses statistiques, jamais des certitudes. Ne misez que ce que vous pouvez vous permettre de perdre. Interdit aux mineurs.</p>
+    <p class="muted small" id="credits"></p>
     <p class="muted small">Données : football-data.org · Cotes : Winamax via The Odds API, mises à jour plusieurs fois par jour (pas en direct) · Mise à jour automatique chaque jour.</p>
   </footer>
+
+  <div id="sheet" class="sheet hidden" role="dialog" aria-modal="true">
+    <div class="sheet-inner">
+      <div class="sheet-top"><h2 id="sheet-title"></h2><button id="sheet-close" class="sheet-close" aria-label="Fermer">✕</button></div>
+      <div id="sheet-body"></div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>

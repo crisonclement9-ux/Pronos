@@ -26,10 +26,12 @@ const CONFIG = {
   grosseMinOdd: 2.3,       // grosse cote : cote minimum
   grosseMaxOdd: 5.5,       // grosse cote : cote maximum (au-delà c'est du loto)
   grosseMinProb: 0.30,     // grosse cote : au moins 30 % de chances
+  maxGrosse: 3,            // nombre de grosses cotes par jour
   comboTarget: 2.0,        // combiné : cote visée
   comboMinLegOdd: 1.3,     // combiné : cote minimum de chaque sélection
   bookmaker: 'winamax_fr', // bookmaker affiché en priorité
-  maxMatchesAnalysed: 30,
+  maxMatchesAnalysed: 45,
+  valueMin: 0.05,          // badge 💎 Value si notre estimation dépasse la cote d'au moins 5 %
 };
 
 const COMPETITIONS = {
@@ -39,11 +41,17 @@ const COMPETITIONS = {
   SA:  { name: 'Serie A', odds: 'soccer_italy_serie_a' },
   BL1: { name: 'Bundesliga', odds: 'soccer_germany_bundesliga' },
   CL:  { name: 'Ligue des champions', odds: 'soccer_uefa_champs_league' },
+  // Championnats bonus : analysés chaque jour, cotes récupérées seulement s'il reste assez de crédits
+  DED: { name: 'Eredivisie', odds: 'soccer_netherlands_eredivisie', extra: true },
+  PPL: { name: 'Liga Portugal', odds: 'soccer_portugal_primeira_liga', extra: true },
+  ELC: { name: 'Championship', odds: 'soccer_efl_champ', extra: true },
 };
 // Bookmakers français utilisés pour la cote moyenne (jusqu'à 10 = 1 seul crédit par marché)
 const BOOKMAKERS = ['winamax_fr', 'betclic_fr', 'unibet_fr', 'pmu_fr', 'netbet_fr'];
 // Crédits gardés de côté pour les matins restants du mois (les rafraîchissements passent après)
-const RESERVE_PER_DAY = 9;
+const RESERVE_PER_DAY = 12;     // mises à jour de midi et 17 h : coupées en premier si les crédits baissent
+const RESERVE_EXTRA = 10;       // championnats bonus : coupés ensuite
+// (les cotes du matin des 6 grands championnats passent toujours en priorité)
 // ==========================================================================
 
 const FD_KEY = process.env.FOOTBALL_DATA_KEY || '';
@@ -405,8 +413,9 @@ function analyseMatch(match, st, formH, formA, h2h, odds) {
     const pb = m.book(book);
     const pFinal = pb != null ? 0.5 * p + 0.5 * pb : p * 0.96; // modèle + avis des bookmakers
     const o = displayOdd(key, odds, p);
+    const value = o.oddSource !== 'Estimée' ? round(pFinal * o.odd - 1, 3) : null; // prudence : estimation mélangée modèle + bookmakers
     return {
-      key, matchId: match.id, label: m.label(H, A), pFinal, ...o,
+      key, matchId: match.id, label: m.label(H, A), pFinal, value, ...o,
       build: (type) => ({
         id: `${match.id}-${key}`,
         type,
@@ -424,6 +433,8 @@ function analyseMatch(match, st, formH, formA, h2h, odds) {
         oddSource: o.oddSource,
         oddApprox: o.oddApprox,
         prob: round(pFinal, 3),
+        pModel: round(p, 3),
+        value,
         confidence: confidence(pFinal),
         analysis: writeAnalysis(match, key, ctx),
         status: 'pending',
@@ -450,11 +461,17 @@ function selectGrosse(all) {
     for (const c of cands) {
       if (!GROSSE_MARKETS.includes(c.key) || c.oddApprox) continue;
       if (c.odd < CONFIG.grosseMinOdd || c.odd > CONFIG.grosseMaxOdd || c.pFinal < CONFIG.grosseMinProb) continue;
-      list.push({ c, value: c.pFinal * c.odd });
+      list.push({ c, score: c.pFinal * c.odd });
     }
   }
-  list.sort((a, b) => b.value - a.value || b.c.pFinal - a.c.pFinal);
-  return list.length ? list[0].c : null;
+  list.sort((a, b) => b.score - a.score || b.c.pFinal - a.c.pFinal);
+  const out = [];
+  for (const { c } of list) {
+    if (out.some((x) => x.matchId === c.matchId)) continue; // 1 grosse cote par match
+    out.push(c);
+    if (out.length >= CONFIG.maxGrosse) break;
+  }
+  return out;
 }
 
 // Meilleur combiné (probabilité max) parmi `pool`, avec `sizes` sélections et une cote ≥ target
@@ -478,25 +495,30 @@ function bestCombo(pool, sizes, target, mustInclude = null) {
   return best;
 }
 
-function selectCombos(safeCands, grosse, today) {
-  const pool = safeCands.filter((c) => c.odd >= CONFIG.comboMinLegOdd).slice(0, 7);
-  const defs = [
-    { slug: 'sur', name: 'Combiné sûr', icon: '🛡️', r: bestCombo(pool, [2], 1.8) },
-    { slug: 'jour', name: 'Combiné du jour', icon: '🔗', r: bestCombo(pool, [3], 2.5) || bestCombo(pool, [2, 3], CONFIG.comboTarget) },
-    { slug: 'audace', name: 'Combiné audacieux', icon: '💥', r: grosse ? bestCombo([grosse, ...pool], [3], 4, grosse) : null },
-  ];
+const COMBO_LEVELS = [
+  { level: 'safe',   name: 'Combiné safe',   icon: '🛡️', minProb: 0.62, target: 1,   max: 12 },
+  { level: 'moyen',  name: 'Combiné moyen',  icon: '⚖️', minProb: 0.50, target: 3.5, max: 18 },
+  { level: 'risque', name: 'Combiné risqué', icon: '🔥', minProb: 0.30, target: 7,   max: 22 },
+];
+
+function selectCombos(all, today) {
+  // Toutes les sélections avec une vraie cote (Winamax ou moyenne FR)
+  const cands = all.flatMap(({ cands }) => cands.filter((c) =>
+    c.oddSource !== 'Estimée' && c.odd >= CONFIG.comboMinLegOdd && (SAFE_MARKETS.includes(c.key) || GROSSE_MARKETS.includes(c.key))));
   const seen = new Set();
   const out = [];
-  for (const d of defs) {
-    if (!d.r) continue;
-    const sig = d.r.legs.map((l) => l.key + l.matchId).sort().join('|');
+  for (const L of COMBO_LEVELS) {
+    const pool = cands.filter((c) => c.pFinal >= L.minProb).sort((a, b) => b.pFinal - a.pFinal).slice(0, L.max);
+    const r = bestCombo(pool, [3], L.target) || (L.level === 'safe' ? bestCombo(pool, [2], 1) : null);
+    if (!r) continue;
+    const sig = r.legs.map((l) => l.key + l.matchId).sort().join('|');
     if (seen.has(sig)) continue;
     seen.add(sig);
-    const legs = d.r.legs.map((c) => c.build('leg'));
+    const legs = r.legs.map((c) => c.build('leg'));
     out.push({
-      id: `combo-${today}-${d.slug}`, type: 'combo', name: d.name, icon: d.icon, date: today,
+      id: `combo-${today}-${L.level}`, type: 'combo', level: L.level, name: L.name, icon: L.icon, date: today,
       kickoff: legs.map((l) => l.kickoff).sort()[0], legs,
-      odd: round(d.r.odd, 2), oddOpen: round(d.r.odd, 2), prob: round(d.r.prob, 3), status: 'pending',
+      odd: round(r.odd, 2), oddOpen: round(r.odd, 2), prob: round(r.prob, 3), status: 'pending',
     });
   }
   return out;
@@ -521,6 +543,7 @@ async function generatePicks(today) {
   const json = await fd(`/matches?competitions=${codes}&dateFrom=${today}&dateTo=${addDays(today, 1)}`);
   const matches = (json.matches || [])
     .filter((m) => parisDate(new Date(m.utcDate)) === today && ['SCHEDULED', 'TIMED'].includes(m.status))
+    .sort((a, b) => (COMPETITIONS[a.competition.code]?.extra ? 1 : 0) - (COMPETITIONS[b.competition.code]?.extra ? 1 : 0))
     .slice(0, CONFIG.maxMatchesAnalysed);
   console.log(`${matches.length} match(s) aujourd'hui (${today}).`);
 
@@ -534,7 +557,10 @@ async function generatePicks(today) {
         try { standings[code] = parseStandings(await fd(`/competitions/${code}/standings`)); }
         catch (e) { console.log(`Classement ${code} indisponible : ${e.message}`); standings[code] = parseStandings(null); }
       }
-      if (!(code in oddsByComp)) oddsByComp[code] = await fetchOdds(COMPETITIONS[code].odds, ['h2h', 'totals']);
+      if (!(code in oddsByComp)) {
+        const reserve = COMPETITIONS[code].extra ? daysLeftInMonth(today) * RESERVE_EXTRA : 0;
+        oddsByComp[code] = await fetchOdds(COMPETITIONS[code].odds, ['h2h', 'totals'], reserve);
+      }
       for (const t of [m.homeTeam, m.awayTeam]) {
         if (!forms[t.id]) forms[t.id] = computeForm(t.id, await fd(`/teams/${t.id}/matches?status=FINISHED`));
       }
@@ -552,20 +578,19 @@ async function generatePicks(today) {
   const safeCands = selectSafe(all);
   const safeTop = safeCands.slice(0, CONFIG.maxSafe);
   const safe = safeTop.map((c) => c.build('safe'));
-  const g = selectGrosse(all);
-  const grosse = g ? g.build('grosse') : null;
-  const combos = selectCombos(safeCands, g, today);
-  const used = new Set(safeTop.map((c) => c.matchId));
-  if (g) used.add(g.matchId);
+  const gs = selectGrosse(all);
+  const grosse = gs.map((c) => c.build('grosse'));
+  const combos = selectCombos(all, today);
+  const used = new Set([...safeTop, ...gs].map((c) => c.matchId));
   const others = selectOthers(all, used);
 
-  console.log(`→ ${safe.length} safe, grosse cote : ${grosse ? grosse.label + ' @' + grosse.odd : 'aucune'}, ${combos.length} combiné(s), ${others.length} autre(s) prono(s)`);
-  return { version: 3, date: today, analysedMatches: matches.length, safe, grosse, combos, others };
+  console.log(`→ ${safe.length} safe, ${grosse.length} grosse(s) cote(s), ${combos.length} combiné(s), ${others.length} autre(s) prono(s)`);
+  return { version: 4, date: today, analysedMatches: matches.length, safe, grosse, combos, others };
 }
 
 // Rafraîchit les cotes des pronos du jour (matchs pas encore commencés)
 async function refreshOdds(picksData, today) {
-  const items = [...picksData.safe, ...(picksData.grosse ? [picksData.grosse] : []), ...picksData.others, ...picksData.combos.flatMap((c) => c.legs)]
+  const items = [...picksData.safe, ...picksData.grosse, ...picksData.others, ...picksData.combos.flatMap((c) => c.legs)]
     .filter((p) => new Date(p.kickoff) > new Date() && MARKETS[p.market].api);
   if (!items.length) { console.log('Aucune cote à rafraîchir.'); return false; }
 
@@ -663,6 +688,35 @@ function syncInto(target, source) {
   for (const k of ['odd', 'oddSource', 'oddUpdatedAt', 'status', 'score']) if (source[k] !== undefined) target[k] = source[k];
 }
 
+// ----------------------------- Notification Telegram -----------------------------
+async function notifyTelegram(d) {
+  const token = process.env.TELEGRAM_BOT_TOKEN, chat = process.env.TELEGRAM_CHAT_ID;
+  if (!token || !chat) return;
+  const [owner, repo] = (process.env.GITHUB_REPOSITORY || '/').split('/');
+  const url = owner ? `https://${owner.toLowerCase()}.github.io/${repo}/` : '';
+  const f = (o) => o.toFixed(2).replace('.', ',');
+  const day = new Date(d.date + 'T12:00:00Z').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+  const lines = [`⚽ Pronos du ${day}`, ''];
+  if (d.safe.length) {
+    lines.push(`🛡️ ${d.safe.length} prono(s) safe :`);
+    for (const p of d.safe) lines.push(`• ${p.home.name} – ${p.away.name} : ${p.label} @${f(p.odd)}`);
+  } else lines.push('🛡️ Aucun pari safe aujourd\'hui.');
+  if (d.grosse.length) {
+    lines.push('', `💥 ${d.grosse.length} grosse(s) cote(s) :`);
+    for (const p of d.grosse) lines.push(`• ${p.home.name} – ${p.away.name} : ${p.label} @${f(p.odd)}`);
+  }
+  if (d.combos.length) lines.push('', '🔗 Combinés : ' + d.combos.map((c) => `${c.name.replace('Combiné ', '')} @${f(c.odd)}`).join(' · '));
+  if (url) lines.push('', `👉 ${url}`);
+  lines.push('', '18+ · Jouer comporte des risques · 09 74 75 13 13');
+  try {
+    const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: chat, text: lines.join('\n'), disable_web_page_preview: true }),
+    });
+    console.log(res.ok ? 'Notification Telegram envoyée ✔' : `Telegram : erreur ${res.status} ${(await res.text()).slice(0, 150)}`);
+  } catch (e) { console.log('Telegram indisponible :', e.message); }
+}
+
 async function main() {
   const today = parisDate();
   console.log(`=== Mise à jour du ${today} (mode ${MODE}) ===`);
@@ -671,11 +725,13 @@ async function main() {
   history.combos = history.combos || [];
 
   let picksData = readJSON(PICKS_FILE, null);
-  if (picksData && picksData.version !== 3) picksData = null; // ancien format → on régénère
+  if (picksData && (picksData.version || 0) < 3) picksData = null; // très ancien format → on régénère
+  if (picksData && !Array.isArray(picksData.grosse)) picksData.grosse = picksData.grosse ? [picksData.grosse] : [];
+  if (picksData) { picksData.combos = picksData.combos || []; picksData.others = picksData.others || []; }
 
   if (MODE === 'odds') {
     if (picksData && picksData.date === today && await refreshOdds(picksData, today)) {
-      for (const p of [...picksData.safe, ...(picksData.grosse ? [picksData.grosse] : [])]) {
+      for (const p of [...picksData.safe, ...picksData.grosse]) {
         const h = history.picks.find((x) => x.id === p.id && x.type === p.type);
         if (h) syncInto(h, p);
       }
@@ -688,7 +744,8 @@ async function main() {
     await resolvePending(history, today);
     if (MODE !== 'resolve' && (!picksData || picksData.date !== today)) {
       picksData = await generatePicks(today);
-      for (const p of [...picksData.safe, ...(picksData.grosse ? [picksData.grosse] : [])]) {
+      await notifyTelegram(picksData);
+      for (const p of [...picksData.safe, ...picksData.grosse]) {
         if (!history.picks.some((h) => h.id === p.id && h.type === p.type)) history.picks.push({ ...p });
       }
       for (const c of picksData.combos) {
@@ -696,7 +753,7 @@ async function main() {
       }
     }
     if (picksData) {
-      for (const p of [...picksData.safe, ...(picksData.grosse ? [picksData.grosse] : [])]) {
+      for (const p of [...picksData.safe, ...picksData.grosse]) {
         const h = history.picks.find((x) => x.id === p.id && x.type === p.type);
         if (h) syncInto(p, h);
       }
