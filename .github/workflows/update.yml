@@ -1,0 +1,59 @@
+name: Mise à jour des pronos
+
+on:
+  schedule:
+    - cron: '0 7 * * *'    # chaque matin (8 h en hiver, 9 h en été) : nouveaux pronos
+    - cron: '45 22 * * *'  # chaque soir : vérification des résultats
+  workflow_dispatch:       # bouton "Run workflow" pour lancer à la main
+  push:
+    branches: [main]       # quand tu modifies le site, il est republié
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pronos
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Récupérer les matchs et calculer les pronos
+        env:
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          MODE: ${{ github.event.schedule == '45 22 * * *' && 'resolve' || 'full' }}
+        run: node scripts/update.js
+      - name: Enregistrer les données
+        run: |
+          git config user.name "pronos-bot"
+          git config user.email "pronos-bot@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || (git commit -m "Pronos du $(date +'%Y-%m-%d %H:%M')" && git push)
+
+  deploy:
+    needs: update
+    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4
