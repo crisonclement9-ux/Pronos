@@ -7,13 +7,9 @@ on:
     - cron: '0 16 * * *'   # 17 h : mise à jour des cotes
     - cron: '45 22 * * *'  # soir : vérification des résultats
   workflow_dispatch:
-  push:
-    branches: [main]
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: pronos
@@ -21,7 +17,6 @@ concurrency:
 
 jobs:
   update:
-    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -35,27 +30,9 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           MODE: ${{ github.event.schedule == '45 22 * * *' && 'resolve' || ((github.event.schedule == '0 11 * * *' || github.event.schedule == '0 16 * * *') && 'odds' || 'full') }}
         run: node scripts/update.js
-      - name: Enregistrer les données
+      - name: Enregistrer les données (le site se met à jour tout seul)
         run: |
           git config user.name "pronos-bot"
           git config user.email "pronos-bot@users.noreply.github.com"
           git add data/
           git diff --staged --quiet || (git commit -m "Pronos du $(date +'%Y-%m-%d %H:%M')" && git push)
-
-  deploy:
-    needs: update
-    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-      - id: deployment
-        uses: actions/deploy-pages@v4
