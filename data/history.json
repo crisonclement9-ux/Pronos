@@ -74,7 +74,7 @@
       },
       "market": "1X",
       "label": "Viking ou nul",
-      "odd": 1.39,
+      "odd": 1.38,
       "oddReal": false,
       "prob": 0.756,
       "confidence": 4,
@@ -82,7 +82,9 @@
         "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
         "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddSource": "Winamax",
+      "oddUpdatedAt": "2026-12-08T17:05:55.447Z"
     },
     {
       "type": "safe",
@@ -170,7 +172,8 @@
         "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
         "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-08T17:05:55.447Z"
     },
     {
       "type": "safe",
@@ -202,7 +205,8 @@
         "PSG (2e) : 4 victoires sur ses 5 derniers matchs.",
         "Aston Villa (11e) : 1 victoire sur ses 5 derniers matchs ; PSG a gagné 1 des 2 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-08T17:05:55.447Z"
     },
     {
       "type": "safe",
@@ -234,7 +238,8 @@
         "Man United (19e) : 1 victoire sur ses 5 derniers matchs.",
         "RB Leipzig (23e) : 3 victoires sur ses 5 derniers matchs ; Man United a gagné 1 des 2 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-08T17:05:55.448Z"
     },
     {
       "type": "safe",
@@ -298,7 +303,8 @@
         "Club Brugge (13e) : 3 victoires sur ses 5 derniers matchs.",
         "Napoli (28e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-08T17:05:55.448Z"
     }
   ],
   "stats": {
@@ -330,7 +336,7 @@
       "profit": 0
     }
   },
-  "updatedAt": "2026-12-08T15:45:39.467Z",
+  "updatedAt": "2026-12-08T17:05:55.452Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -370,7 +376,8 @@
             "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
             "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
         },
         {
           "id": "575421-X2",
@@ -392,7 +399,7 @@
           },
           "market": "X2",
           "label": "Nul ou Galatasaray",
-          "odd": 1.51,
+          "odd": 1.5,
           "oddOpen": 1.51,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -402,10 +409,11 @@
             "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
             "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
         }
       ],
-      "odd": 1.99,
+      "odd": 1.98,
       "oddOpen": 1.99,
       "prob": 0.517,
       "status": "pending"
@@ -448,7 +456,8 @@
             "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
             "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
         },
         {
           "id": "575414-1X",
@@ -470,7 +479,7 @@
           },
           "market": "1X",
           "label": "Viking ou nul",
-          "odd": 1.33,
+          "odd": 1.38,
           "oddOpen": 1.33,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -480,7 +489,8 @@
             "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
             "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
         },
         {
           "id": "575421-X2",
@@ -502,7 +512,7 @@
           },
           "market": "X2",
           "label": "Nul ou Galatasaray",
-          "odd": 1.51,
+          "odd": 1.5,
           "oddOpen": 1.51,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -512,10 +522,11 @@
             "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
             "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-08T17:05:55.449Z"
         }
       ],
-      "odd": 2.65,
+      "odd": 2.73,
       "oddOpen": 2.65,
       "prob": 0.389,
       "status": "pending"
@@ -558,7 +569,8 @@
             "Club Brugge (13e) : 3 victoires sur ses 5 derniers matchs.",
             "Napoli (28e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-08T17:05:55.450Z"
         },
         {
           "id": "575415-1X",
@@ -590,7 +602,8 @@
             "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
             "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-08T17:05:55.450Z"
         },
         {
           "id": "575414-1X",
@@ -612,7 +625,7 @@
           },
           "market": "1X",
           "label": "Viking ou nul",
-          "odd": 1.33,
+          "odd": 1.38,
           "oddOpen": 1.33,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -622,10 +635,11 @@
             "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
             "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-08T17:05:55.450Z"
         }
       ],
-      "odd": 5.97,
+      "odd": 6.19,
       "oddOpen": 5.97,
       "prob": 0.215,
       "status": "pending"
