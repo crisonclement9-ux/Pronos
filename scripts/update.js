@@ -45,13 +45,12 @@ const COMPETITIONS = {
   // Coupes d'Europe absentes de l'offre gratuite football-data : analysées à partir des cotes (oddsOnly)
   EL:   { name: 'Europa League', odds: 'soccer_uefa_europa_league', universe: 'europe', oddsOnly: true, find: 'europa_league' },
   UECL: { name: 'Conference League', odds: 'soccer_uefa_europa_conference_league', universe: 'europe', oddsOnly: true, find: 'conference' },
-  // Autres championnats : cotes récupérées seulement s'il reste assez de crédits
-  DED: { name: 'Eredivisie', odds: 'soccer_netherlands_eredivisie', universe: 'autres', extra: true },
-  PPL: { name: 'Liga Portugal', odds: 'soccer_portugal_primeira_liga', universe: 'autres', extra: true },
-  ELC: { name: 'Championship', odds: 'soccer_efl_champ', universe: 'autres', extra: true },
-  BSA: { name: 'Brasileirão', odds: 'soccer_brazil_campeonato', universe: 'autres', extra: true },
+  // 🌙 Paris de la nuit (stats gratuites officielles : ESPN pour la NBA, NHL.com pour la NHL)
+  NBA: { name: 'NBA', odds: 'basketball_nba', universe: 'nuit', night: 'nba' },
+  NHL: { name: 'NHL', odds: 'icehockey_nhl', universe: 'nuit', night: 'nhl' },
 };
 const uniOf = (code) => (COMPETITIONS[code] || {}).universe || 'autres';
+const UNIVERSES = ['europe', 'nuit'];
 // Bookmakers français utilisés pour la cote moyenne (jusqu'à 10 = 1 seul crédit par marché)
 const BOOKMAKERS = ['winamax_fr', 'betclic_fr', 'unibet_fr', 'pmu_fr', 'netbet_fr'];
 // Crédits gardés de côté pour les matins restants du mois (les rafraîchissements passent après)
@@ -249,8 +248,8 @@ const MARKETS = {
   'U35': { label: () => 'Moins de 3,5 buts', p: (r) => r.u35, get: (s) => s.under['3.5'], book: (b) => b.t['3.5'] && b.t['3.5'].pU, api: 'totals' },
   'BTTS': { label: () => 'Les deux équipes marquent', p: (r) => r.btts, get: () => null, book: () => null, api: null },
 };
-const SAFE_MARKETS = ['1', '2', '1X', 'X2', 'O15', 'O25', 'U35', 'BTTS'];
-const GROSSE_MARKETS = ['1', 'X', '2', 'O25', 'BTTS'];
+const SAFE_MARKETS = ['1', '2', '1X', 'X2', 'O15', 'O25', 'U35', 'BTTS', 'H', 'A', 'OV', 'UN'];
+const GROSSE_MARKETS = ['1', 'X', '2', 'O25', 'BTTS', 'H', 'A'];
 
 function bookProbs(all) {
   const b = { t: {} };
@@ -525,6 +524,194 @@ async function analyseOddsOnly(code, today) {
   return out;
 }
 
+// ============================ 🌙 NBA / NHL ============================
+async function getJSON(url) {
+  try { const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 pronos-du-jour' } }); return r.ok ? await r.json() : null; }
+  catch { return null; }
+}
+const etDate = (iso) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date(iso));
+function normCdf(x) { // fonction de répartition de la loi normale
+  const t = 1 / (1 + 0.2316419 * Math.abs(x));
+  const d = 0.3989423 * Math.exp(-x * x / 2);
+  const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
+  return x > 0 ? 1 - p : p;
+}
+const rec = (s) => { const [w, l] = String(s || '0-0').split('-').map(Number); return { w: w || 0, l: l || 0, pct: w + l ? w / (w + l) : 0.5, txt: s || '?' }; };
+
+// Stats d'équipe NBA (ESPN) : points marqués/encaissés, bilans domicile/extérieur, 10 derniers matchs
+async function nbaTeams() {
+  const j = await getJSON('https://site.api.espn.com/apis/v2/sports/basketball/nba/standings');
+  const out = [];
+  for (const conf of (j && j.children) || []) {
+    for (const e of (conf.standings && conf.standings.entries) || []) {
+      const st = {};
+      for (const x of e.stats || []) st[x.name] = x.value != null ? x.value : x.summary || x.displayValue;
+      out.push({
+        name: e.team.displayName, shortName: e.team.shortDisplayName || e.team.name,
+        pf: st.avgPointsFor, pa: st.avgPointsAgainst,
+        total: rec(st.overall), home: rec(st.Home), road: rec(st.Road), l10: rec(st['Last Ten Games']),
+      });
+    }
+  }
+  return out;
+}
+// Stats d'équipe NHL (NHL.com) : buts domicile/extérieur, 10 derniers matchs
+async function nhlTeams() {
+  const j = await getJSON('https://api-web.nhle.com/v1/standings/now');
+  return ((j && j.standings) || []).map((t) => ({
+    name: (t.teamName && t.teamName.default) || '', shortName: (t.teamCommonName && t.teamCommonName.default) || '',
+    rank: t.leagueSequence, gp: t.gamesPlayed, gf: t.goalFor, ga: t.goalAgainst,
+    homeGP: t.homeGamesPlayed, homeGF: t.homeGoalsFor, homeGA: t.homeGoalsAgainst,
+    roadGP: t.roadGamesPlayed, roadGF: t.roadGoalsFor, roadGA: t.roadGoalsAgainst,
+    total: { txt: `${t.wins || 0}-${t.losses || 0}-${t.otLosses || 0}` }, home: { txt: `${t.homeWins || 0}-${t.homeLosses || 0}-${t.homeOtLosses || 0}` },
+    road: { txt: `${t.roadWins || 0}-${t.roadLosses || 0}-${t.roadOtLosses || 0}` },
+    l10: { txt: `${t.l10Wins || 0}-${t.l10Losses || 0}-${t.l10OtLosses || 0}`, pct: t.l10GamesPlayed ? (t.l10Points || 0) / (2 * t.l10GamesPlayed) : 0.5 },
+  }));
+}
+const findTeam = (teams, name) => {
+  let best = null, sc = 0;
+  for (const t of teams) { const v = nameSim(t, name); if (v > sc) { sc = v; best = t; } }
+  return sc >= 0.5 ? best : null;
+};
+// Ligne principale des totaux : celle où les cotes Plus/Moins sont les plus équilibrées
+function mainLine(src) {
+  if (!src) return null;
+  let best = null;
+  for (const k of Object.keys(src.over)) {
+    const o = src.over[k], u = src.under[k];
+    if (!o || !u) continue;
+    if (!best || Math.abs(o - u) < best.d) best = { line: Number(k), o, u, d: Math.abs(o - u) };
+  }
+  return best;
+}
+
+async function analyseNight(code, today) {
+  const C = COMPETITIONS[code], sport = C.night;
+  const now = Date.now();
+  const events = ((await oddsFree(`sports/${C.odds}/events?dateFormat=iso`)) || [])
+    .filter((e) => { const t = new Date(e.commence_time).getTime(); return t > now && t < now + 22 * 3600e3; });
+  if (!events.length) { console.log(`${C.name} : pas de match cette nuit.`); return []; }
+  console.log(`${events.length} match(s) de ${C.name} cette nuit.`);
+  const odds = await fetchOdds(C.odds, ['h2h', 'totals'], 0);
+  if (!odds) return [];
+  const teams = sport === 'nba' ? await nbaTeams() : await nhlTeams();
+  const unit = sport === 'nba' ? 'points' : 'buts';
+  const f1 = (x) => (x == null ? '?' : Number(x).toFixed(1).replace('.', ','));
+  const out = [];
+
+  for (const ev of odds) {
+    if (!events.some((e) => e.id === ev.id)) continue;
+    const o = summarizeOdds(ev);
+    if (!o.all || !o.all.home || !o.all.away) continue;
+    const H = ev.home_team, A = ev.away_team;
+    const th = findTeam(teams, H), ta = findTeam(teams, A);
+    const ml = mainLine(o.main) || mainLine(o.all);
+    const lineAll = ml && o.all.over[String(ml.line)] && o.all.under[String(ml.line)] ? { o: o.all.over[String(ml.line)], u: o.all.under[String(ml.line)] } : null;
+
+    // Probabilités des bookmakers (sans marge)
+    const s2 = 1 / o.all.home + 1 / o.all.away;
+    const bH = 1 / o.all.home / s2, bA = 1 - bH;
+    const bOver = lineAll ? (1 / lineAll.o) / (1 / lineAll.o + 1 / lineAll.u) : null;
+
+    // Notre modèle
+    let pH = null, pOver = null, expTotal = null, lines;
+    if (th && ta && sport === 'nba' && th.pf && ta.pf) {
+      const eh = (th.pf + ta.pa) / 2 + 1.25, ea = (ta.pf + th.pa) / 2 - 1.25;
+      const mu = eh - ea + 3 * (th.l10.pct - ta.l10.pct) + 2 * (th.home.pct - ta.road.pct);
+      pH = normCdf(mu / 12.5);
+      expTotal = eh + ea;
+      if (ml) pOver = normCdf((expTotal - ml.line) / 17);
+      lines = {
+        side: (t, where, r) => `${t.name} (${t.total.txt}, ${r.txt} ${where}) : ${f1(t.pf)} pts marqués, ${f1(t.pa)} encaissés par match ; 10 derniers : ${t.l10.txt}.`,
+        H: () => [lines.side(th, 'à domicile', th.home), lines.side(ta, "à l'extérieur", ta.road)],
+        A: () => [lines.side(ta, "à l'extérieur", ta.road), lines.side(th, 'à domicile', th.home)],
+        T: () => [`${th.name} : ${f1(th.pf)} pts marqués / ${f1(th.pa)} encaissés ; ${ta.name} : ${f1(ta.pf)} / ${f1(ta.pa)} par match.`,
+          `Total attendu ≈ ${f1(expTotal)} points pour une ligne à ${f1(ml && ml.line)}.`],
+      };
+    } else if (th && ta && sport === 'nhl' && th.homeGP && ta.roadGP) {
+      let lh = (th.homeGF / th.homeGP + ta.roadGA / ta.roadGP) / 2;
+      let la = (ta.roadGF / ta.roadGP + th.homeGA / th.homeGP) / 2;
+      const f = 1 + 0.15 * (th.l10.pct - ta.l10.pct); lh *= f; la /= f;
+      const pmf = (l, k) => { let p = Math.exp(-l); for (let i = 1; i <= k; i++) p *= l / i; return p; };
+      let ph = 0, pd = 0, over = 0;
+      for (let i = 0; i <= 12; i++) for (let j = 0; j <= 12; j++) {
+        const p = pmf(lh, i) * pmf(la, j);
+        if (i > j) ph += p; else if (i === j) pd += p;
+        const tot = i + j + (i === j ? 1 : 0); // prolongation / tirs au but = 1 but de plus
+        if (ml && tot > ml.line) over += p;
+      }
+      pH = ph + pd * 0.52; // un peu d'avantage à domicile en prolongation
+      expTotal = lh + la + pd;
+      if (ml) pOver = over;
+      lines = {
+        side: (t, where, gp, gf, ga, r) => `${t.name} (${t.total.txt}, ${r.txt} ${where}) : ${f1(gf / gp)} buts marqués, ${f1(ga / gp)} encaissés ; 10 derniers : ${t.l10.txt}.`,
+        H: () => [lines.side(th, 'à domicile', th.homeGP, th.homeGF, th.homeGA, th.home), lines.side(ta, "à l'extérieur", ta.roadGP, ta.roadGF, ta.roadGA, ta.road)],
+        A: () => [lines.side(ta, "à l'extérieur", ta.roadGP, ta.roadGF, ta.roadGA, ta.road), lines.side(th, 'à domicile', th.homeGP, th.homeGF, th.homeGA, th.home)],
+        T: () => [`Buts attendus : ${f1(lh)} pour ${th.name}, ${f1(la)} pour ${ta.name}.`, `Total attendu ≈ ${f1(expTotal)} buts pour une ligne à ${f1(ml && ml.line)}.`],
+      };
+    }
+    if (!lines) {
+      const P = (x) => `${Math.round(x * 100)} %`;
+      const l = [`Selon les bookmakers : ${H} ${P(bH)} · ${A} ${P(bA)}.`, 'Stats d\'équipe indisponibles ce jour : analyse basée sur les cotes.'];
+      lines = { H: () => l, A: () => l, T: () => l };
+    }
+
+    const match = {
+      id: `${sport}_${ev.id}`, utcDate: ev.commence_time, competition: { code, name: C.name },
+      homeTeam: { id: null, name: H, shortName: H }, awayTeam: { id: null, name: A, shortName: A },
+    };
+    const lineTxt = ml ? String(ml.line).replace('.', ',') : '';
+    const defs = [
+      { key: 'H', label: `Victoire ${H}`, p: pH, pb: bH, main: o.main && o.main.home, avg: o.all.home, an: lines.H },
+      { key: 'A', label: `Victoire ${A}`, p: pH == null ? null : 1 - pH, pb: bA, main: o.main && o.main.away, avg: o.all.away, an: lines.A },
+    ];
+    if (ml && lineAll) {
+      defs.push({ key: 'OV', label: `Plus de ${lineTxt} ${unit}`, p: pOver, pb: bOver, main: o.main && o.main.over[String(ml.line)], avg: lineAll.o, an: lines.T, line: ml.line });
+      defs.push({ key: 'UN', label: `Moins de ${lineTxt} ${unit}`, p: pOver == null ? null : 1 - pOver, pb: 1 - bOver, main: o.main && o.main.under[String(ml.line)], avg: lineAll.u, an: lines.T, line: ml.line });
+    }
+    const cands = defs.map((d) => {
+      const pFinal = d.p != null ? 0.5 * d.p + 0.5 * d.pb : d.pb * 0.97;
+      const odd = round(d.main || d.avg, 2);
+      const oddSource = d.main ? 'Winamax' : 'Moyenne FR';
+      const value = d.p != null ? round(pFinal * odd - 1, 3) : null;
+      return {
+        key: d.key, matchId: match.id, label: d.label, pFinal, value, odd, oddSource, oddApprox: false,
+        build: (type) => ({
+          id: `${match.id}-${d.key}`, type, matchId: match.id, sport, date: today, kickoff: ev.commence_time,
+          competition: code, competitionName: C.name,
+          home: { name: H, fullName: H, crest: null }, away: { name: A, fullName: A, crest: null },
+          market: d.key, line: d.line, label: d.label, odd, oddOpen: odd, oddSource, oddApprox: false,
+          prob: round(pFinal, 3), pModel: d.p != null ? round(d.p, 3) : null, value,
+          confidence: confidence(pFinal), analysis: d.an(), status: 'pending',
+        }),
+      };
+    });
+    console.log(`  ${H} - ${A} → ${cands.slice().sort((a, b) => b.pFinal - a.pFinal)[0].label} (${th && ta ? 'stats + cotes' : 'cotes seules'})`);
+    out.push({ match, cands });
+  }
+  return out;
+}
+
+// Résultat d'un match de la nuit (sources gratuites)
+async function nightResult(p, cache) {
+  const d = etDate(p.kickoff);
+  if (p.sport === 'nhl') {
+    const k = 'nhl_' + d;
+    if (!cache[k]) cache[k] = (((await getJSON(`https://api-web.nhle.com/v1/score/${d}`)) || {}).games || []).map((g) => ({
+      home: `${(g.homeTeam.placeName || {}).default || ''} ${g.homeTeam.name.default}`, away: `${(g.awayTeam.placeName || {}).default || ''} ${g.awayTeam.name.default}`,
+      hs: g.homeTeam.score, as: g.awayTeam.score, done: ['OFF', 'FINAL'].includes(g.gameState),
+    }));
+    return cache[k];
+  }
+  const k = 'nba_' + d;
+  if (!cache[k]) cache[k] = (((await getJSON(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${d.replace(/-/g, '')}`)) || {}).events || []).map((e) => {
+    const c = e.competitions[0].competitors;
+    const h = c.find((x) => x.homeAway === 'home'), a = c.find((x) => x.homeAway === 'away');
+    return { home: h.team.displayName, away: a.team.displayName, hs: Number(h.score), as: Number(a.score), done: !!e.status.type.completed };
+  });
+  return cache[k];
+}
+
 // ----------------------------- Sélection -----------------------------
 function selectSafe(all) {
   const best = [];
@@ -621,7 +808,7 @@ function selectOthers(all, usedMatchIds) {
 
 // ----------------------------- Étapes -----------------------------
 async function generatePicks(today) {
-  const codes = Object.keys(COMPETITIONS).filter((c) => !COMPETITIONS[c].oddsOnly).join(',');
+  const codes = Object.keys(COMPETITIONS).filter((c) => !COMPETITIONS[c].oddsOnly && !COMPETITIONS[c].night).join(',');
   const json = await fd(`/matches?competitions=${codes}&dateFrom=${today}&dateTo=${addDays(today, 1)}`);
   const matches = (json.matches || [])
     .filter((m) => parisDate(new Date(m.utcDate)) === today && ['SCHEDULED', 'TIMED'].includes(m.status))
@@ -662,8 +849,13 @@ async function generatePicks(today) {
     try { all.push(...(await analyseOddsOnly(code, today))); } catch (e) { console.log(`${code} : ${e.message}`); }
   }
 
+  // 🌙 NBA / NHL de la nuit
+  for (const code of Object.keys(COMPETITIONS).filter((c) => COMPETITIONS[c].night)) {
+    try { all.push(...(await analyseNight(code, today))); } catch (e) { console.log(`${code} : ${e.message}`); }
+  }
+
   const res = { version: 5, date: today, analysedMatches: all.length, safe: [], grosse: [], combos: [], others: [], counts: {} };
-  for (const uni of ['europe', 'autres']) {
+  for (const uni of UNIVERSES) {
     const part = all.filter(({ match }) => uniOf(match.competition.code) === uni);
     const safeCands = selectSafe(part);
     const safeTop = safeCands.slice(0, CONFIG.maxSafe);
@@ -682,7 +874,7 @@ async function generatePicks(today) {
 // Rafraîchit les cotes des pronos du jour (matchs pas encore commencés)
 async function refreshOdds(picksData, today) {
   const items = [...picksData.safe, ...picksData.grosse, ...picksData.others, ...picksData.combos.flatMap((c) => c.legs)]
-    .filter((p) => new Date(p.kickoff) > new Date() && MARKETS[p.market].api);
+    .filter((p) => new Date(p.kickoff) > new Date() && MARKETS[p.market] && MARKETS[p.market].api);
   if (!items.length) { console.log('Aucune cote à rafraîchir.'); return false; }
 
   const byComp = {};
@@ -712,8 +904,12 @@ async function refreshOdds(picksData, today) {
   return changed;
 }
 
-function settle(market, h, a) {
+function settle(market, h, a, line) {
   switch (market) {
+    case 'H': return h > a;
+    case 'A': return a > h;
+    case 'OV': return h + a > line;
+    case 'UN': return h + a < line;
     case '1': return h > a;
     case 'X': return h === a;
     case '2': return a > h;
@@ -729,6 +925,14 @@ function settle(market, h, a) {
 
 async function resolveOne(p, cache) {
   if (p.status !== 'pending') return;
+  if (p.sport) {
+    const games = await nightResult(p, cache);
+    const g = games.find((x) => nameSim({ name: x.home }, p.home.name) >= 0.5 && nameSim({ name: x.away }, p.away.name) >= 0.5);
+    if (!g || !g.done || isNaN(g.hs)) return;
+    p.score = `${g.hs}-${g.as}`;
+    p.status = settle(p.market, g.hs, g.as, p.line) ? 'won' : 'lost';
+    return;
+  }
   if (String(p.matchId).startsWith('oa_')) {
     const sport = await sportKey(p.competition);
     if (!cache['sc_' + sport]) cache['sc_' + sport] = await fetchScores(sport);
@@ -738,7 +942,7 @@ async function resolveOne(p, cache) {
     const h = sc(ev.home_team), a = sc(ev.away_team);
     if (isNaN(h) || isNaN(a)) return;
     p.score = `${h}-${a}`;
-    p.status = settle(p.market, h, a) ? 'won' : 'lost';
+    p.status = settle(p.market, h, a, p.line) ? 'won' : 'lost';
     return;
   }
   if (!cache[p.matchId]) { const j = await fd(`/matches/${p.matchId}`); cache[p.matchId] = j.match || j; }
@@ -747,7 +951,7 @@ async function resolveOne(p, cache) {
     const s = (m.score && (m.score.regularTime || m.score.fullTime)) || {};
     if (s.home == null) return;
     p.score = `${s.home}-${s.away}`;
-    p.status = settle(p.market, s.home, s.away) ? 'won' : 'lost';
+    p.status = settle(p.market, s.home, s.away, p.line) ? 'won' : 'lost';
   } else if (['POSTPONED', 'CANCELLED', 'SUSPENDED', 'AWARDED'].includes(m.status)) {
     p.status = 'void';
   }
@@ -756,7 +960,7 @@ async function resolveOne(p, cache) {
 async function resolvePending(history, today) {
   const cache = {};
   const now = Date.now();
-  const due = (p) => p.status === 'pending' && new Date(p.kickoff).getTime() + 105 * 60e3 < now;
+  const due = (p) => p.status === 'pending' && new Date(p.kickoff).getTime() + (p.sport ? 200 : 105) * 60e3 < now;
   for (const p of history.picks.filter(due)) {
     try { await resolveOne(p, cache); if (p.status !== 'pending') console.log(`${p.home.name} - ${p.away.name} ${p.score || ''} → ${p.status}`); }
     catch (e) { console.log(`Impossible de vérifier ${p.id} : ${e.message}`); }
@@ -812,8 +1016,13 @@ async function notifyTelegram(d) {
     for (const p of grosse) lines.push(`• ${p.home.name} – ${p.away.name} : ${p.label} @${f(p.odd)}`);
   }
   if (combos.length) lines.push('', '🔗 Combinés : ' + combos.map((c) => `${c.name.replace('Combiné ', '')} @${f(c.odd)}`).join(' · '));
-  const nAutres = d.safe.length - safe.length + d.grosse.length - grosse.length;
-  if (nAutres) lines.push('', `🌍 + ${nAutres} prono(s) dans les autres championnats sur le site`);
+  const nt = (p) => uniOf(p.competition) === 'nuit';
+  const ns = d.safe.filter(nt), ng = d.grosse.filter(nt);
+  if (ns.length || ng.length) {
+    lines.push('', '🌙 Paris de la nuit (NBA · NHL)');
+    for (const p of ns) lines.push(`🛡️ ${p.home.name} – ${p.away.name} : ${p.label} @${f(p.odd)}`);
+    for (const p of ng) lines.push(`💥 ${p.home.name} – ${p.away.name} : ${p.label} @${f(p.odd)}`);
+  }
   if (url) lines.push('', `👉 ${url}`);
   lines.push('', '18+ · Jouer comporte des risques · 09 74 75 13 13');
   try {
@@ -873,7 +1082,7 @@ async function main() {
       const legs = history.combos.flatMap((c) => c.legs).concat(history.picks);
       for (const o of picksData.others) {
         const same = legs.find((x) => x.matchId === o.matchId && x.score);
-        if (same) { o.score = same.score; const [h, a] = same.score.split('-').map(Number); o.status = settle(o.market, h, a) ? 'won' : 'lost'; }
+        if (same) { o.score = same.score; const [h, a] = same.score.split('-').map(Number); o.status = settle(o.market, h, a, o.line) ? 'won' : 'lost'; }
       }
     }
   }

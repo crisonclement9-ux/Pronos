@@ -22,10 +22,16 @@ let PICKS = null, HIST = { picks: [], combos: [] };
 
 // ---------- Choix des compétitions (🏆 Europe ou 🌍 autres) ----------
 const EUROPE = new Set(['FL1', 'PL', 'PD', 'SA', 'BL1', 'CL', 'EL', 'UECL']);
-const UNI_LABEL = { europe: '🏆 Europe', autres: '🌍 Autres championnats' };
+const NIGHT = new Set(['NBA', 'NHL']);
+const UNI_LABEL = { europe: '🏆 Europe', nuit: '🌙 Paris de la nuit', autres: '🌍 Autres' };
 let UNI = 'europe';
 try { UNI = localStorage.getItem('uni') || 'europe'; } catch {}
-const uniOf = (p) => (p.universe || (EUROPE.has(p.competition || (p.legs && p.legs[0] && p.legs[0].competition)) ? 'europe' : 'autres'));
+const uniOf = (p) => {
+  if (p.universe) return p.universe;
+  const c = p.competition || (p.legs && p.legs[0] && p.legs[0].competition);
+  return EUROPE.has(c) ? 'europe' : NIGHT.has(c) ? 'nuit' : 'autres';
+};
+if (!UNI_LABEL[UNI] || UNI === 'autres') UNI = 'europe';
 const inUni = (p) => uniOf(p) === UNI;
 const T = { safe: () => PICKS.safe.filter(inUni), grosse: () => PICKS.grosse.filter(inUni), combos: () => PICKS.combos.filter(inUni), others: () => PICKS.others.filter(inUni) };
 
@@ -106,7 +112,7 @@ function gainHTML(type, todayItems, what) {
 function head(p) {
   return `<div class="pick-head">
       <span class="league">${esc(p.competitionName)}</span>
-      ${p.status && p.status !== 'pending' ? `<span class="badge ${p.status}">${STATUS[p.status]}</span>` : `<span class="time">${hour(p.kickoff)}</span>`}
+      ${p.status && p.status !== 'pending' ? `<span class="badge ${p.status}">${STATUS[p.status]}</span>` : `<span class="time">${p.sport ? '🌙 ' : ''}${hour(p.kickoff)}</span>`}
     </div>`;
 }
 
@@ -195,7 +201,7 @@ function renderToday() {
   const safe = T.safe(), grosse = T.grosse();
   $('#safe').innerHTML = safe.length
     ? safe.map((p, i) => pickCard(p, i)).join('')
-    : emptyBig('🛑', 'Aucun pari safe aujourd\'hui', `${nMatches() ? `${nMatches()} match(s) analysé(s), aucun ne passe nos critères.` : 'Pas de match aujourd\'hui dans ces compétitions.'} Parfois, le meilleur pari, c'est de ne pas parier.`);
+    : emptyBig('🛑', 'Aucun pari safe aujourd\'hui', `${nMatches() ? `${nMatches()} match(s) analysé(s), aucun ne passe nos critères.` : (UNI === 'nuit' ? 'Pas de match NBA ou NHL cette nuit.' : 'Pas de match aujourd\'hui dans ces compétitions.')} Parfois, le meilleur pari, c'est de ne pas parier.`);
   $('#grosse').innerHTML = grosse.length
     ? grosse.map((p, i) => pickCard(p, i, true)).join('') + '<p class="warn">⚠️ Paris risqués : ils seront perdus plus souvent qu\'ils ne seront gagnés. Petites mises seulement.</p>'
     : '<div class="small-empty">Pas de grosse cote crédible aujourd\'hui.</div>';
@@ -376,7 +382,7 @@ function statsView(type, period) {
 }
 
 function openStats(type, period = 'all') {
-  $('#sheet-title').textContent = `${TYPE_NAMES[type]} · ${UNI === 'europe' ? 'Europe' : 'Autres'}`;
+  $('#sheet-title').textContent = `${TYPE_NAMES[type]} · ${UNI === 'nuit' ? 'Nuit' : 'Europe'}`;
   $('#sheet-body').innerHTML = statsView(type, period);
   $('#sheet').classList.remove('hidden');
   document.body.classList.add('no-scroll');
@@ -481,6 +487,7 @@ document.addEventListener('click', (e) => {
 
 function renderAll() {
   $('#uni-btn').innerHTML = `${UNI_LABEL[UNI]} <span>▾</span>`;
+  $('.logo').textContent = UNI === 'nuit' ? '🏀' : '⚽';
   document.querySelectorAll('[data-uni]').forEach((b) => b.classList.toggle('on', b.dataset.uni === UNI));
   ['#st-rate', '#st-total', '#st-profit'].forEach((x) => { $(x).textContent = '–'; $(x).className = ''; });
   renderTopStats();
