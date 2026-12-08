@@ -361,3 +361,5 @@ body.no-scroll { overflow: hidden; }
 }
 .day-pick select option { background: var(--card-2); color: var(--text); }
 .day-title b { font-family: Sora, sans-serif; }
+.bar-row.stack { grid-template-columns: 1fr; gap: 3px; }
+.bar-row.stack .bar { grid-column: 1; }

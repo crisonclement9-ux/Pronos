@@ -18,7 +18,7 @@ const pct = (x) => (x == null || isNaN(x) ? '–' : Math.round(x * 100) + ' %');
 const started = (p) => new Date(p.kickoff) <= new Date();
 const SITE_URL = location.href.split('#')[0].split('?')[0];
 
-let PICKS = null, HIST = { picks: [], combos: [] };
+let PICKS = null, HIST = { picks: [], combos: [] }, META = {};
 
 // ---------- Choix des compétitions (🏆 Europe ou 🌍 autres) ----------
 const EUROPE = new Set(['FL1', 'PL', 'PD', 'SA', 'BL1', 'CL', 'EL', 'UECL']);
@@ -338,6 +338,29 @@ function breakdownHTML(title, settled, keyFn) {
   }).join('')}</div>`;
 }
 
+// 🎯 Fiabilité : % annoncé par le site comparé au % réellement gagné
+function calibrationHTML(list) {
+  if (list.length < 5) return '';
+  const buckets = [[0, 0.45, 'moins de 45 %'], [0.45, 0.6, '45 à 60 %'], [0.6, 0.7, '60 à 70 %'], [0.7, 0.8, '70 à 80 %'], [0.8, 1.01, '80 % et plus']];
+  const rows = buckets.map(([a, b, label]) => {
+    const l = list.filter((p) => p.prob >= a && p.prob < b);
+    if (!l.length) return '';
+    const real = l.filter((p) => p.status === 'won').length / l.length;
+    const ann = l.reduce((t, p) => t + p.prob, 0) / l.length;
+    const diff = Math.round((real - ann) * 100);
+    const verdict = Math.abs(diff) <= 5 ? '✅ fiable' : diff > 0 ? '👍 mieux que prévu' : '⚠️ trop optimiste';
+    return `<div class="bar-row stack"><span><b>Annoncé ${label}</b> → réel <b>${pct(real)}</b> · ${verdict}</span><span class="n">moyenne annoncée ${pct(ann)} · ${l.length} paris</span>
+      <div class="bar"><i class="${real >= ann - 0.05 ? '' : 'low'}" style="width:${Math.round(real * 100)}%"></i></div></div>`;
+  }).join('');
+  return `<div class="breakdown"><h3>🎯 Les % annoncés sont-ils fiables ?</h3>${rows}<p class="tip" style="margin:4px 0 0">Si le site annonce 75 %, il devrait gagner environ 3 paris sur 4. Il faut au moins une vingtaine de paris par ligne pour que ce soit parlant.</p></div>`;
+}
+// 🧠 Ajustements automatiques (calculés par le robot)
+function adjustmentsHTML() {
+  const list = (META.calibration || []);
+  if (!list.length) return `<div class="breakdown"><h3>🧠 Le site apprend</h3><p class="muted small">Dès qu'un type de pari ou un championnat aura au moins 15 résultats, le site ajustera tout seul sa confiance là où il se trompe trop souvent.</p></div>`;
+  return `<div class="breakdown"><h3>🧠 Ajustements automatiques</h3>${list.map((g) => `<div class="bar-row stack"><span><b>${esc(g.name)}</b> · ${g.factor < 1 ? '🔻 plus prudent' : '🔺 un peu plus confiant'}</span><span class="n">${pct(g.rate)} réel pour ${pct(g.expected)} annoncé · ${g.n} paris</span></div>`).join('')}</div>`;
+}
+
 // 📅 Jour par jour : bilan de chaque journée, clic pour voir les paris
 function dayByDayHTML(settled) {
   const byDay = {};
@@ -377,6 +400,8 @@ function statsView(type, period) {
       html += breakdownHTML('Value ou pas', singles, (p) => (p.value != null && p.value >= 0.05 ? '💎 Paris value' : 'Autres paris'));
     }
   }
+  html += calibrationHTML(st.settled.filter((p) => p.type !== 'combo' && p.prob));
+  if (type === 'all') html += adjustmentsHTML();
   html += '<p class="tip">Vert = au moins 65 % de réussite · orange = entre 45 et 65 % · rouge = moins de 45 %. Attends au moins 20 paris avant de tirer des conclusions.</p>';
   return html;
 }
@@ -511,6 +536,7 @@ document.addEventListener('click', (e) => { if (!e.target.closest('.uni-wrap')) 
 (async () => {
   $('#today-date').textContent = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Paris' });
   const [picks, hist, meta] = await Promise.all([load('picks.json'), load('history.json'), load('meta.json')]);
+  META = meta || {};
   [PICKS, HIST] = normalize(picks, hist);
   renderAll();
   if (meta && meta.odds && meta.odds.remaining != null) $('#credits').textContent = `Crédits de cotes restants ce mois-ci : ${meta.odds.remaining} / 500`;

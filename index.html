@@ -6,7 +6,19 @@
   <title>Pronos du Jour — les pronos foot les plus sûrs</title>
   <meta name="description" content="Chaque jour, au maximum 5 pronostics foot analysés sur la Ligue 1, la Premier League, la Liga, la Serie A, la Bundesliga et la Ligue des champions.">
   <meta name="theme-color" content="#0a0c10">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Pronos">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pronos du Jour ⚽🏀 — les pronos les plus sûrs, chaque jour">
+  <meta property="og:description" content="Paris safe, grosses cotes et combinés analysés chaque matin : Ligue 1, Premier League, Liga, Serie A, Bundesliga, coupes d'Europe, NBA et NHL. 18+">
+  <meta property="og:image" content="https://crisonclement9-ux.github.io/Pronos/icons/og.png">
+  <meta property="og:url" content="https://crisonclement9-ux.github.io/Pronos/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icons/icon-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -109,5 +121,6 @@
   </div>
 
   <script src="app.js"></script>
+  <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
 </body>
 </html>

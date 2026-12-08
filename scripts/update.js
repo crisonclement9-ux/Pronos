@@ -27,6 +27,8 @@ const CONFIG = {
   grosseMaxOdd: 5.5,       // grosse cote : cote maximum (au-delà c'est du loto)
   grosseMinProb: 0.30,     // grosse cote : au moins 30 % de chances
   maxGrosse: 3,            // nombre de grosses cotes par jour
+  grosseMinValue: 1.0,     // grosse cote : chances × cote ≥ 1 (pas de pari perdant sur le long terme)
+  learnMinBets: 15,        // auto-ajustement : nombre de paris minimum avant d'ajuster un type de pari ou un championnat
   comboTarget: 2.0,        // combiné : cote visée
   comboMinLegOdd: 1.3,     // combiné : cote minimum de chaque sélection
   bookmaker: 'winamax_fr', // bookmaker affiché en priorité
@@ -712,6 +714,48 @@ async function nightResult(p, cache) {
   return cache[k];
 }
 
+// ============================ 🧠 Auto-ajustement ============================
+const FAMILY = { '1': 'Victoire', '2': 'Victoire', 'H': 'Victoire', 'A': 'Victoire', '1X': 'Double chance', 'X2': 'Double chance', 'X': 'Match nul',
+  'O15': '+1,5 but', 'O25': '+2,5 buts', 'U35': '-3,5 buts', 'BTTS': 'Les deux marquent', 'OV': 'Plus de (NBA/NHL)', 'UN': 'Moins de (NBA/NHL)' };
+// Compare, pour chaque type de pari et chaque championnat, les % annoncés aux résultats réels
+function buildCalibration(history) {
+  const settled = (history.picks || []).filter((p) => (p.status === 'won' || p.status === 'lost') && p.prob);
+  const groups = {};
+  const add = (kind, name, p) => {
+    const k = kind + '|' + name;
+    const g = (groups[k] = groups[k] || { kind, name, n: 0, won: 0, expected: 0 });
+    g.n++; g.won += p.status === 'won' ? 1 : 0; g.expected += p.prob;
+  };
+  for (const p of settled) {
+    if (FAMILY[p.market]) add('market', FAMILY[p.market], p);
+    add('competition', p.competition, p);
+  }
+  const out = {};
+  for (const [k, g] of Object.entries(groups)) {
+    if (g.n < CONFIG.learnMinBets) continue;
+    const ratio = g.won / g.expected;           // > 1 : le site est trop prudent ; < 1 : trop optimiste
+    const w = g.n / (g.n + 30);                  // plus il y a de paris, plus on fait confiance aux résultats
+    g.factor = Math.round(clamp(1 + w * (ratio - 1), 0.85, 1.03) * 1000) / 1000;
+    g.rate = g.won / g.n; g.expectedRate = g.expected / g.n;
+    out[k] = g;
+  }
+  return out;
+}
+function applyCalibration(all, cal) {
+  if (!Object.keys(cal).length) return;
+  for (const { cands } of all) {
+    for (const c of cands) {
+      const comp = c.build('x').competition;
+      const f = ((cal['market|' + FAMILY[c.key]] || {}).factor || 1) * ((cal['competition|' + comp] || {}).factor || 1);
+      if (f === 1) continue;
+      c.pFinal = clamp(c.pFinal * f, 0.01, 0.99);
+      if (c.value != null) c.value = round(c.pFinal * c.odd - 1, 3);
+      const orig = c.build;
+      c.build = (type) => ({ ...orig(type), prob: round(c.pFinal, 3), confidence: confidence(c.pFinal), value: c.value, adjusted: round(f, 3) });
+    }
+  }
+}
+
 // ----------------------------- Sélection -----------------------------
 function selectSafe(all) {
   const best = [];
@@ -730,6 +774,7 @@ function selectGrosse(all) {
     for (const c of cands) {
       if (!GROSSE_MARKETS.includes(c.key) || c.oddApprox) continue;
       if (c.odd < CONFIG.grosseMinOdd || c.odd > CONFIG.grosseMaxOdd || c.pFinal < CONFIG.grosseMinProb) continue;
+      if (c.pFinal * c.odd < CONFIG.grosseMinValue) continue; // la cote doit payer au moins ce que vaut le pari
       list.push({ c, score: c.pFinal * c.odd });
     }
   }
@@ -854,6 +899,7 @@ async function generatePicks(today) {
     try { all.push(...(await analyseNight(code, today))); } catch (e) { console.log(`${code} : ${e.message}`); }
   }
 
+  applyCalibration(all, CAL);
   const res = { version: 5, date: today, analysedMatches: all.length, safe: [], grosse: [], combos: [], others: [], counts: {} };
   for (const uni of UNIVERSES) addUniverse(res, all.filter(({ match }) => uniOf(match.competition.code) === uni), today, uni);
   return res;
@@ -879,6 +925,7 @@ async function generateNightOnly(picksData, history, today) {
   for (const code of Object.keys(COMPETITIONS).filter((c) => COMPETITIONS[c].night)) {
     try { all.push(...(await analyseNight(code, today))); } catch (e) { console.log(`${code} : ${e.message}`); }
   }
+  applyCalibration(all, CAL);
   const pd = picksData || { version: 5, date: today, analysedMatches: 0, safe: [], grosse: [], combos: [], others: [], counts: {} };
   if (!pd.counts) pd.counts = { europe: pd.analysedMatches || 0 };
   const notNight = (p) => uniOf(p.competition) !== 'nuit';
@@ -1058,12 +1105,19 @@ async function notifyTelegram(d) {
   } catch (e) { console.log('Telegram indisponible :', e.message); }
 }
 
+let CAL = {};
 async function main() {
   const today = parisDate();
   console.log(`=== Mise à jour du ${today} (mode ${MODE}) ===`);
   const history = readJSON(HISTORY_FILE, {});
   history.picks = (history.picks || []).map((p) => ({ type: 'safe', ...p }));
   history.combos = history.combos || [];
+  CAL = buildCalibration(history);
+  meta.calibration = Object.values(CAL).filter((g) => g.factor !== 1).map((g) => ({
+    kind: g.kind, name: g.kind === 'competition' ? ((COMPETITIONS[g.name] || {}).name || g.name) : g.name,
+    n: g.n, rate: round(g.rate, 3), expected: round(g.expectedRate, 3), factor: g.factor,
+  }));
+  if (meta.calibration.length) console.log('Auto-ajustement :', JSON.stringify(meta.calibration));
 
   let picksData = readJSON(PICKS_FILE, null);
   if (picksData && (picksData.version || 0) < 3) picksData = null; // très ancien format → on régénère
