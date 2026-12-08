@@ -1,12 +1,17 @@
 /*
- * Pronos du Jour — script de mise à jour quotidienne
+ * Pronos du Jour — script de mise à jour (version 2)
  * --------------------------------------------------
- * 1. Vérifie les pronos d'hier (gagné / perdu) et met à jour l'historique
- * 2. Récupère les matchs du jour (L1, PL, Liga, Serie A, Bundesliga, LDC)
- * 3. Analyse chaque match : forme récente, classement, face-à-face, domicile/extérieur
- * 4. Garde au maximum 5 pronos, les plus probables
+ * Modes (choisis automatiquement par .github/workflows/update.yml) :
+ *   full    (le matin)      : vérifie les résultats d'hier + crée les pronos du jour
+ *   odds    (midi, 17 h)    : rafraîchit les cotes des pronos du jour (si assez de crédits)
+ *   resolve (le soir)       : vérifie les résultats et met à jour l'historique
  *
- * Lancé automatiquement par GitHub Actions (voir .github/workflows/update.yml).
+ * Pronos du jour :
+ *   🛡️ Paris safe   : jusqu'à 5 pronos, les plus probables
+ *   💥 Grosse cote  : 1 pari à grosse cote mais crédible (meilleure "valeur")
+ *   🔗 Combinés     : 3 combinés proposés (sûr, du jour, audacieux)
+ *   + autres pronos : pour composer ses propres combinés sur le site
+ *
  * Aucune dépendance à installer : Node 20 suffit.
  */
 'use strict';
@@ -15,10 +20,16 @@ const path = require('path');
 
 // ======================= RÉGLAGES (tu peux modifier) =======================
 const CONFIG = {
-  maxPicks: 5,            // nombre max de pronos par jour
-  minProb: 0.62,          // probabilité minimum pour qu'un prono soit retenu (62 %)
-  minOdd: 1.25,           // cote minimum (en dessous, ça ne vaut pas le coup)
-  maxMatchesAnalysed: 30, // sécurité pour ne pas dépasser les limites de l'API
+  maxSafe: 5,              // nombre max de paris safe
+  minProb: 0.62,           // probabilité minimum d'un pari safe (62 %)
+  minOdd: 1.25,            // cote minimum d'un pari safe
+  grosseMinOdd: 2.3,       // grosse cote : cote minimum
+  grosseMaxOdd: 5.5,       // grosse cote : cote maximum (au-delà c'est du loto)
+  grosseMinProb: 0.30,     // grosse cote : au moins 30 % de chances
+  comboTarget: 2.0,        // combiné : cote visée
+  comboMinLegOdd: 1.3,     // combiné : cote minimum de chaque sélection
+  bookmaker: 'winamax_fr', // bookmaker affiché en priorité
+  maxMatchesAnalysed: 30,
 };
 
 const COMPETITIONS = {
@@ -29,14 +40,19 @@ const COMPETITIONS = {
   BL1: { name: 'Bundesliga', odds: 'soccer_germany_bundesliga' },
   CL:  { name: 'Ligue des champions', odds: 'soccer_uefa_champs_league' },
 };
+// Bookmakers français utilisés pour la cote moyenne (jusqu'à 10 = 1 seul crédit par marché)
+const BOOKMAKERS = ['winamax_fr', 'betclic_fr', 'unibet_fr', 'pmu_fr', 'netbet_fr'];
+// Crédits gardés de côté pour les matins restants du mois (les rafraîchissements passent après)
+const RESERVE_PER_DAY = 9;
 // ==========================================================================
 
 const FD_KEY = process.env.FOOTBALL_DATA_KEY || '';
 const ODDS_KEY = process.env.ODDS_API_KEY || '';
-const MODE = process.env.MODE || 'full'; // 'full' = tout, 'resolve' = seulement vérifier les résultats
+const MODE = process.env.MODE || 'full';
 const DATA_DIR = path.join(__dirname, '..', 'data');
 const PICKS_FILE = path.join(DATA_DIR, 'picks.json');
 const HISTORY_FILE = path.join(DATA_DIR, 'history.json');
+const META_FILE = path.join(DATA_DIR, 'meta.json');
 
 // ----------------------------- Outils -----------------------------
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -53,6 +69,10 @@ function addDays(iso, n) {
   const d = new Date(iso + 'T12:00:00Z');
   d.setUTCDate(d.getUTCDate() + n);
   return d.toISOString().slice(0, 10);
+}
+function daysLeftInMonth(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y, m, 0)).getUTCDate() - d; // jours restants après aujourd'hui
 }
 function readJSON(file, fallback) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; }
@@ -71,9 +91,7 @@ async function fd(endpoint) {
     const wait = 6500 - (Date.now() - lastCall);
     if (wait > 0) await sleep(wait);
     lastCall = Date.now();
-    const res = await fetch('https://api.football-data.org/v4' + endpoint, {
-      headers: { 'X-Auth-Token': FD_KEY },
-    });
+    const res = await fetch('https://api.football-data.org/v4' + endpoint, { headers: { 'X-Auth-Token': FD_KEY } });
     if (res.status === 429) { console.log('Limite API atteinte, pause de 61 s…'); await sleep(61000); continue; }
     if (!res.ok) throw new Error(`football-data ${res.status} sur ${endpoint} : ${(await res.text()).slice(0, 200)}`);
     return res.json();
@@ -81,18 +99,33 @@ async function fd(endpoint) {
   throw new Error('football-data : trop de tentatives sur ' + endpoint);
 }
 
-// ------------------ API The Odds API (cotes, optionnel) ------------------
-async function fetchOdds(sportKey) {
+// ------------------ API The Odds API (cotes) + gestion des crédits ------------------
+const meta = readJSON(META_FILE, {});
+function creditsOK(cost, reserve) {
+  const month = parisDate().slice(0, 7);
+  const o = meta.odds;
+  if (!o || o.month !== month || o.remaining == null) return true; // nouveau mois : crédits rechargés
+  return o.remaining - cost >= reserve;
+}
+async function fetchOdds(sportKey, markets, reserve = 0) {
   if (!ODDS_KEY) return [];
-  const url = `https://api.the-odds-api.com/v4/sports/${sportKey}/odds?regions=eu&markets=h2h,totals&oddsFormat=decimal&dateFormat=iso&apiKey=${ODDS_KEY}`;
+  const cost = markets.length; // 1 crédit par marché (5 bookmakers = 1 "région")
+  if (!creditsOK(cost, reserve)) {
+    console.log(`Cotes ${sportKey} non récupérées : crédits gardés pour la suite du mois (${meta.odds.remaining} restants).`);
+    return null;
+  }
+  const url = `https://api.the-odds-api.com/v4/sports/${sportKey}/odds?bookmakers=${BOOKMAKERS.join(',')}` +
+    `&markets=${markets.join(',')}&oddsFormat=decimal&dateFormat=iso&apiKey=${ODDS_KEY}`;
   try {
     const res = await fetch(url);
-    if (!res.ok) { console.log(`Odds API ${res.status} pour ${sportKey}`); return []; }
-    console.log(`Cotes ${sportKey} OK — crédits restants : ${res.headers.get('x-requests-remaining')}`);
+    const remaining = res.headers.get('x-requests-remaining');
+    if (remaining != null) meta.odds = { remaining: Number(remaining), month: parisDate().slice(0, 7), updatedAt: new Date().toISOString() };
+    if (!res.ok) { console.log(`Odds API ${res.status} pour ${sportKey}`); return null; }
+    console.log(`Cotes ${sportKey} (${markets.join('+')}) OK — crédits restants : ${remaining}`);
     return await res.json();
   } catch (e) {
     console.log('Odds API indisponible :', e.message);
-    return [];
+    return null;
   }
 }
 
@@ -102,10 +135,12 @@ function median(arr) {
   const m = Math.floor(s.length / 2);
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
 }
-
-function summarizeOdds(ev) {
+function collectOdds(ev, keep) {
   const acc = { home: [], draw: [], away: [], over: {}, under: {} };
+  let n = 0;
   for (const b of ev.bookmakers || []) {
+    if (!keep(b)) continue;
+    n++;
     for (const m of b.markets || []) {
       if (m.key === 'h2h') {
         for (const o of m.outcomes) {
@@ -116,16 +151,19 @@ function summarizeOdds(ev) {
       } else if (m.key === 'totals') {
         for (const o of m.outcomes) {
           const side = o.name === 'Over' ? 'over' : o.name === 'Under' ? 'under' : null;
-          if (!side) continue;
-          (acc[side][o.point] = acc[side][o.point] || []).push(o.price);
+          if (side) (acc[side][o.point] = acc[side][o.point] || []).push(o.price);
         }
       }
     }
   }
+  if (!n) return null;
   const out = { home: median(acc.home), draw: median(acc.draw), away: median(acc.away), over: {}, under: {} };
   for (const k in acc.over) out.over[k] = median(acc.over[k]);
   for (const k in acc.under) out.under[k] = median(acc.under[k]);
   return out;
+}
+function summarizeOdds(ev) {
+  return { all: collectOdds(ev, () => true), main: collectOdds(ev, (b) => b.key === CONFIG.bookmaker) };
 }
 
 // Les deux API n'écrivent pas les noms pareil ("Man United" / "Manchester United")
@@ -138,7 +176,7 @@ function tokens(s) {
 function nameSim(team, oddsName) {
   const b = tokens(oddsName);
   let best = 0;
-  for (const v of [team.name, team.shortName].filter(Boolean)) {
+  for (const v of [team.name, team.shortName, team.fullName].filter(Boolean)) {
     const a = tokens(v);
     if (!a.length || !b.length) continue;
     const [s, l] = a.length <= b.length ? [a, b] : [b, a];
@@ -147,14 +185,54 @@ function nameSim(team, oddsName) {
   }
   return best;
 }
-function findOddsEvent(match, events) {
+function findOddsEvent(home, away, kickoff, events) {
   let best = null, bestScore = 0;
-  for (const ev of events) {
-    if (Math.abs(new Date(ev.commence_time) - new Date(match.utcDate)) > 3 * 3600e3) continue;
-    const h = nameSim(match.homeTeam, ev.home_team), a = nameSim(match.awayTeam, ev.away_team);
+  for (const ev of events || []) {
+    if (Math.abs(new Date(ev.commence_time) - new Date(kickoff)) > 3 * 3600e3) continue;
+    const h = nameSim(home, ev.home_team), a = nameSim(away, ev.away_team);
     if (h >= 0.5 && a >= 0.5 && h + a > bestScore) { best = ev; bestScore = h + a; }
   }
   return best ? summarizeOdds(best) : null;
+}
+
+// ----------------------------- Marchés -----------------------------
+const dc = (a, b) => (a && b ? 1 / (1 / a + 1 / b) : null);
+const MARKETS = {
+  '1':   { label: (H) => `Victoire ${H}`, p: (r) => r.pH, get: (s) => s.home, book: (b) => b.H, api: 'h2h' },
+  'X':   { label: () => 'Match nul', p: (r) => r.pD, get: (s) => s.draw, book: (b) => b.D, api: 'h2h' },
+  '2':   { label: (H, A) => `Victoire ${A}`, p: (r) => r.pA, get: (s) => s.away, book: (b) => b.A, api: 'h2h' },
+  '1X':  { label: (H) => `${H} ou nul`, p: (r) => r.pH + r.pD, get: (s) => dc(s.home, s.draw), book: (b) => (b.H != null ? b.H + b.D : null), api: 'h2h', derived: true },
+  'X2':  { label: (H, A) => `Nul ou ${A}`, p: (r) => r.pA + r.pD, get: (s) => dc(s.away, s.draw), book: (b) => (b.A != null ? b.A + b.D : null), api: 'h2h', derived: true },
+  'O15': { label: () => 'Plus de 1,5 but', p: (r) => r.o15, get: (s) => s.over['1.5'], book: (b) => b.t['1.5'] && b.t['1.5'].pO, api: 'totals' },
+  'O25': { label: () => 'Plus de 2,5 buts', p: (r) => r.o25, get: (s) => s.over['2.5'], book: (b) => b.t['2.5'] && b.t['2.5'].pO, api: 'totals' },
+  'U35': { label: () => 'Moins de 3,5 buts', p: (r) => r.u35, get: (s) => s.under['3.5'], book: (b) => b.t['3.5'] && b.t['3.5'].pU, api: 'totals' },
+  'BTTS': { label: () => 'Les deux équipes marquent', p: (r) => r.btts, get: () => null, book: () => null, api: null },
+};
+const SAFE_MARKETS = ['1', '2', '1X', 'X2', 'O15', 'O25', 'U35', 'BTTS'];
+const GROSSE_MARKETS = ['1', 'X', '2', 'O25', 'BTTS'];
+
+function bookProbs(all) {
+  const b = { t: {} };
+  if (!all) return b;
+  if (all.home && all.draw && all.away) {
+    const s = 1 / all.home + 1 / all.draw + 1 / all.away;
+    b.H = 1 / all.home / s; b.D = 1 / all.draw / s; b.A = 1 / all.away / s;
+  }
+  for (const pt of Object.keys(all.over)) {
+    const o = all.over[pt], u = all.under[pt];
+    if (o && u) { const s = 1 / o + 1 / u; b.t[pt] = { pO: 1 / o / s, pU: 1 / u / s }; }
+  }
+  return b;
+}
+
+// Cote affichée : Winamax si dispo, sinon moyenne des bookmakers FR, sinon estimation
+function displayOdd(key, odds, p) {
+  const m = MARKETS[key];
+  const main = odds && odds.main && m.get(odds.main);
+  if (main) return { odd: round(main, 2), oddSource: 'Winamax', oddApprox: !!m.derived };
+  const avg = odds && odds.all && m.get(odds.all);
+  if (avg) return { odd: round(avg, 2), oddSource: 'Moyenne FR', oddApprox: !!m.derived };
+  return { odd: round(0.95 / p, 2), oddSource: 'Estimée', oddApprox: true };
 }
 
 // ----------------------------- Analyse -----------------------------
@@ -177,9 +255,7 @@ function parseStandings(json) {
   };
   const leagueAvg = avg(tables.TOTAL) || 1.4;
   return {
-    byTeam,
-    size: tables.TOTAL.length,
-    leagueAvg,
+    byTeam, size: tables.TOTAL.length, leagueAvg,
     homeAvg: avg(tables.HOME) || leagueAvg * 1.12,
     awayAvg: avg(tables.AWAY) || leagueAvg * 0.88,
   };
@@ -226,7 +302,6 @@ function computeH2H(json, homeId, currentId) {
   return r;
 }
 
-// Ratio attaque/défense lissé (peu de matchs = on reste proche de la moyenne)
 function ratio(goals, played, avg) {
   if (!played || !avg) return 1;
   const w = played / (played + 4);
@@ -244,15 +319,12 @@ function expectedGoals(homeId, awayId, st, formH, formA, h2h) {
 
   let lh = st.homeAvg * hAtt * aDef;
   let la = st.awayAvg * aAtt * hDef;
-
   if (formH.n && formA.n) { const f = 1 + 0.12 * (formH.score - formA.score); lh *= f; la /= f; }
   if (h.TOTAL && a.TOTAL && st.size > 1) { const d = (a.TOTAL.pos - h.TOTAL.pos) / st.size; lh *= 1 + 0.1 * d; la *= 1 - 0.1 * d; }
   if (h2h.n >= 3) { const d = (h2h.homeWins - h2h.awayWins) / h2h.n; lh *= 1 + 0.06 * d; la *= 1 - 0.06 * d; }
-
   return { lh: clamp(lh, 0.2, 4), la: clamp(la, 0.2, 4) };
 }
 
-// Loi de Poisson : probabilité de chaque score possible
 function poissonProbs(lh, la) {
   const pmf = (l, k) => { let p = Math.exp(-l); for (let i = 1; i <= k; i++) p *= l / i; return p; };
   const r = { pH: 0, pD: 0, pA: 0, o15: 0, o25: 0, u35: 0, btts: 0 };
@@ -269,43 +341,6 @@ function poissonProbs(lh, la) {
   return r;
 }
 
-// Construit les paris possibles avec leur probabilité et leur cote
-function buildCandidates(match, probs, odds) {
-  const H = teamName(match.homeTeam), A = teamName(match.awayTeam);
-  const book = {};
-  if (odds && odds.home && odds.draw && odds.away) {
-    const s = 1 / odds.home + 1 / odds.draw + 1 / odds.away;
-    book.H = 1 / odds.home / s; book.D = 1 / odds.draw / s; book.A = 1 / odds.away / s;
-  }
-  const totals = (pt) => {
-    const o = odds && odds.over[pt], u = odds && odds.under[pt];
-    if (!o || !u) return {};
-    const s = 1 / o + 1 / u;
-    return { o, u, pO: 1 / o / s, pU: 1 / u / s };
-  };
-  const t15 = totals('1.5'), t25 = totals('2.5'), t35 = totals('3.5');
-  const dc = (a, b) => (a && b ? 1 / (1 / a + 1 / b) : null);
-
-  const list = [
-    { key: '1', label: `Victoire ${H}`, p: probs.pH, odd: odds && odds.home, real: true, pb: book.H },
-    { key: '2', label: `Victoire ${A}`, p: probs.pA, odd: odds && odds.away, real: true, pb: book.A },
-    { key: '1X', label: `${H} ou nul`, p: probs.pH + probs.pD, odd: dc(odds && odds.home, odds && odds.draw), real: false, pb: book.H != null ? book.H + book.D : undefined },
-    { key: 'X2', label: `Nul ou ${A}`, p: probs.pA + probs.pD, odd: dc(odds && odds.away, odds && odds.draw), real: false, pb: book.A != null ? book.A + book.D : undefined },
-    { key: 'O15', label: 'Plus de 1,5 but', p: probs.o15, odd: t15.o, real: true, pb: t15.pO },
-    { key: 'O25', label: 'Plus de 2,5 buts', p: probs.o25, odd: t25.o, real: true, pb: t25.pO },
-    { key: 'U35', label: 'Moins de 3,5 buts', p: probs.u35, odd: t35.u, real: true, pb: t35.pU },
-    { key: 'BTTS', label: 'Les deux équipes marquent', p: probs.btts, odd: null, real: false },
-  ];
-
-  return list.map((c) => {
-    let pFinal, odd = c.odd, real = !!(c.odd && c.real);
-    if (c.pb != null) pFinal = 0.5 * c.p + 0.5 * c.pb;   // on mélange notre modèle et l'avis des bookmakers
-    else pFinal = c.p * 0.96;                            // sans bookmaker : petite prudence
-    if (!odd) { odd = 0.95 / c.p; real = false; }        // cote estimée (marge bookmaker ~5 %)
-    return { ...c, pFinal, odd: round(odd, 2), real };
-  });
-}
-
 function confidence(p) {
   if (p >= 0.78) return 5;
   if (p >= 0.73) return 4;
@@ -314,15 +349,15 @@ function confidence(p) {
   return 1;
 }
 
-function writeAnalysis(match, c, ctx) {
+function writeAnalysis(match, key, ctx) {
   const H = teamName(match.homeTeam), A = teamName(match.awayTeam);
   const { formH, formA, stH, stA, h2h, lh, la } = ctx;
   const rk = (s) => (s && s.TOTAL ? ` (${s.TOTAL.pos === 1 ? '1er' : s.TOTAL.pos + 'e'})` : '');
   const form = (f) => (f.n ? `${f.wins} victoire${f.wins > 1 ? 's' : ''} sur ses ${f.n} derniers matchs` : 'forme récente inconnue');
-  const rec = (s) => (s ? `${s.won}V-${s.draw}N-${s.lost}D` : null);
+  const rec = (s) => `${s.won}V-${s.draw}N-${s.lost}D`;
   const h2hTxt = (who, wins) => (h2h.n ? `${who} a gagné ${wins} des ${h2h.n} derniers face-à-face` : 'pas de face-à-face récent');
 
-  switch (c.key) {
+  switch (key) {
     case '1':
     case '1X': {
       const home = stH && stH.HOME ? `, ${rec(stH.HOME)} à domicile` : '';
@@ -333,6 +368,11 @@ function writeAnalysis(match, c, ctx) {
       const away = stA && stA.AWAY ? `, ${rec(stA.AWAY)} à l'extérieur` : '';
       return [`${A}${rk(stA)} : ${form(formA)}${away}.`, `${H}${rk(stH)} : ${form(formH)} ; ${h2hTxt(A, h2h.awayWins)}.`];
     }
+    case 'X':
+      return [
+        `Match serré : ${fr1(lh)} but(s) attendu(s) pour ${H} contre ${fr1(la)} pour ${A}.`,
+        `${H}${rk(stH)} et ${A}${rk(stA)} ; ${h2h.n ? `${h2h.draws} nul(s) sur les ${h2h.n} derniers face-à-face` : 'pas de face-à-face récent'}.`,
+      ];
     case 'U35':
       return [
         `${H} encaisse ${fr1(formH.gaAvg)} et ${A} ${fr1(formA.gaAvg)} but(s) par match sur leurs 5 derniers.`,
@@ -343,7 +383,7 @@ function writeAnalysis(match, c, ctx) {
         `${H} marque ${fr1(formH.gfAvg)} et ${A} ${fr1(formA.gfAvg)} but(s) par match sur leurs 5 derniers.`,
         `Buts attendus : ${fr1(lh)} pour ${H}, ${fr1(la)} pour ${A}${h2h.n ? ` ; les deux ont marqué dans ${h2h.btts}/${h2h.n} face-à-face` : ''}.`,
       ];
-    default: // O15, O25
+    default:
       return [
         `${H} marque ${fr1(formH.gfAvg)} et ${A} ${fr1(formA.gfAvg)} but(s) par match sur leurs 5 derniers.`,
         `Total attendu ≈ ${fr1(lh + la)} buts${h2h.n ? ` ; ${h2h.over25}/${h2h.n} face-à-face à 3 buts ou plus` : ''}.`,
@@ -351,37 +391,128 @@ function writeAnalysis(match, c, ctx) {
   }
 }
 
-// Analyse un match et renvoie le meilleur pari possible (ou null)
+// Analyse un match : renvoie tous les paris possibles avec probabilité et cote
 function analyseMatch(match, st, formH, formA, h2h, odds) {
   const { lh, la } = expectedGoals(match.homeTeam.id, match.awayTeam.id, st, formH, formA, h2h);
   const probs = poissonProbs(lh, la);
-  const cands = buildCandidates(match, probs, odds)
-    .filter((c) => c.odd >= CONFIG.minOdd && c.pFinal >= CONFIG.minProb)
-    .sort((a, b) => b.pFinal - a.pFinal);
-  if (!cands.length) return null;
-  const c = cands[0];
-  const code = match.competition.code;
-  return {
-    id: `${match.id}-${c.key}`,
-    matchId: match.id,
-    date: parisDate(new Date(match.utcDate)),
-    kickoff: match.utcDate,
-    competition: code,
-    competitionName: (COMPETITIONS[code] || {}).name || match.competition.name,
-    home: { name: teamName(match.homeTeam), crest: match.homeTeam.crest || null },
-    away: { name: teamName(match.awayTeam), crest: match.awayTeam.crest || null },
-    market: c.key,
-    label: c.label,
-    odd: c.odd,
-    oddReal: c.real,
-    prob: round(c.pFinal, 3),
-    confidence: confidence(c.pFinal),
-    analysis: writeAnalysis(match, c, {
-      formH, formA, h2h, lh, la,
-      stH: st.byTeam[match.homeTeam.id], stA: st.byTeam[match.awayTeam.id],
-    }),
-    status: 'pending',
+  const book = bookProbs(odds && odds.all);
+  const ctx = { formH, formA, h2h, lh, la, stH: st.byTeam[match.homeTeam.id], stA: st.byTeam[match.awayTeam.id] };
+  const H = teamName(match.homeTeam), A = teamName(match.awayTeam);
+
+  return Object.keys(MARKETS).map((key) => {
+    const m = MARKETS[key];
+    const p = m.p(probs);
+    const pb = m.book(book);
+    const pFinal = pb != null ? 0.5 * p + 0.5 * pb : p * 0.96; // modèle + avis des bookmakers
+    const o = displayOdd(key, odds, p);
+    return {
+      key, matchId: match.id, label: m.label(H, A), pFinal, ...o,
+      build: (type) => ({
+        id: `${match.id}-${key}`,
+        type,
+        matchId: match.id,
+        date: parisDate(new Date(match.utcDate)),
+        kickoff: match.utcDate,
+        competition: match.competition.code,
+        competitionName: (COMPETITIONS[match.competition.code] || {}).name || match.competition.name,
+        home: { name: H, fullName: match.homeTeam.name, crest: match.homeTeam.crest || null },
+        away: { name: A, fullName: match.awayTeam.name, crest: match.awayTeam.crest || null },
+        market: key,
+        label: m.label(H, A),
+        odd: o.odd,
+        oddOpen: o.odd,
+        oddSource: o.oddSource,
+        oddApprox: o.oddApprox,
+        prob: round(pFinal, 3),
+        confidence: confidence(pFinal),
+        analysis: writeAnalysis(match, key, ctx),
+        status: 'pending',
+      }),
+    };
+  });
+}
+
+// ----------------------------- Sélection -----------------------------
+function selectSafe(all) {
+  const best = [];
+  for (const { cands } of all) {
+    const c = cands
+      .filter((x) => SAFE_MARKETS.includes(x.key) && x.odd >= CONFIG.minOdd && x.pFinal >= CONFIG.minProb)
+      .sort((a, b) => b.pFinal - a.pFinal)[0];
+    if (c) best.push(c);
+  }
+  return best.sort((a, b) => b.pFinal - a.pFinal);
+}
+
+function selectGrosse(all) {
+  const list = [];
+  for (const { cands } of all) {
+    for (const c of cands) {
+      if (!GROSSE_MARKETS.includes(c.key) || c.oddApprox) continue;
+      if (c.odd < CONFIG.grosseMinOdd || c.odd > CONFIG.grosseMaxOdd || c.pFinal < CONFIG.grosseMinProb) continue;
+      list.push({ c, value: c.pFinal * c.odd });
+    }
+  }
+  list.sort((a, b) => b.value - a.value || b.c.pFinal - a.c.pFinal);
+  return list.length ? list[0].c : null;
+}
+
+// Meilleur combiné (probabilité max) parmi `pool`, avec `sizes` sélections et une cote ≥ target
+function bestCombo(pool, sizes, target, mustInclude = null) {
+  let best = null;
+  const pick = (start, legs) => {
+    if (sizes.includes(legs.length)) {
+      if (!mustInclude || legs.includes(mustInclude)) {
+        const odd = legs.reduce((s, c) => s * c.odd, 1);
+        const prob = legs.reduce((s, c) => s * c.pFinal, 1);
+        if (odd >= target && (!best || prob > best.prob)) best = { legs, odd, prob };
+      }
+    }
+    if (legs.length >= Math.max(...sizes)) return;
+    for (let i = start; i < pool.length; i++) {
+      if (legs.some((l) => l.matchId === pool[i].matchId)) continue; // 1 seule sélection par match
+      pick(i + 1, [...legs, pool[i]]);
+    }
   };
+  pick(0, []);
+  return best;
+}
+
+function selectCombos(safeCands, grosse, today) {
+  const pool = safeCands.filter((c) => c.odd >= CONFIG.comboMinLegOdd).slice(0, 7);
+  const defs = [
+    { slug: 'sur', name: 'Combiné sûr', icon: '🛡️', r: bestCombo(pool, [2], 1.8) },
+    { slug: 'jour', name: 'Combiné du jour', icon: '🔗', r: bestCombo(pool, [3], 2.5) || bestCombo(pool, [2, 3], CONFIG.comboTarget) },
+    { slug: 'audace', name: 'Combiné audacieux', icon: '💥', r: grosse ? bestCombo([grosse, ...pool], [3], 4, grosse) : null },
+  ];
+  const seen = new Set();
+  const out = [];
+  for (const d of defs) {
+    if (!d.r) continue;
+    const sig = d.r.legs.map((l) => l.key + l.matchId).sort().join('|');
+    if (seen.has(sig)) continue;
+    seen.add(sig);
+    const legs = d.r.legs.map((c) => c.build('leg'));
+    out.push({
+      id: `combo-${today}-${d.slug}`, type: 'combo', name: d.name, icon: d.icon, date: today,
+      kickoff: legs.map((l) => l.kickoff).sort()[0], legs,
+      odd: round(d.r.odd, 2), oddOpen: round(d.r.odd, 2), prob: round(d.r.prob, 3), status: 'pending',
+    });
+  }
+  return out;
+}
+
+// Autres pronos (matchs sans pari safe) pour construire ses propres combinés
+function selectOthers(all, usedMatchIds) {
+  const out = [];
+  for (const { match, cands } of all) {
+    if (usedMatchIds.has(match.id)) continue;
+    const c = cands
+      .filter((x) => SAFE_MARKETS.includes(x.key) && x.oddSource !== 'Estimée' && x.odd >= 1.2 && x.pFinal >= 0.55)
+      .sort((a, b) => b.pFinal - a.pFinal)[0];
+    if (c) out.push(c);
+  }
+  return out.sort((a, b) => b.pFinal - a.pFinal).slice(0, 10).map((c) => c.build('option'));
 }
 
 // ----------------------------- Étapes -----------------------------
@@ -394,7 +525,7 @@ async function generatePicks(today) {
   console.log(`${matches.length} match(s) aujourd'hui (${today}).`);
 
   const standings = {}, forms = {}, oddsByComp = {};
-  const results = [];
+  const all = [];
 
   for (const m of matches) {
     const code = m.competition.code;
@@ -403,31 +534,72 @@ async function generatePicks(today) {
         try { standings[code] = parseStandings(await fd(`/competitions/${code}/standings`)); }
         catch (e) { console.log(`Classement ${code} indisponible : ${e.message}`); standings[code] = parseStandings(null); }
       }
-      if (!oddsByComp[code]) oddsByComp[code] = await fetchOdds(COMPETITIONS[code].odds);
+      if (!(code in oddsByComp)) oddsByComp[code] = await fetchOdds(COMPETITIONS[code].odds, ['h2h', 'totals']);
       for (const t of [m.homeTeam, m.awayTeam]) {
         if (!forms[t.id]) forms[t.id] = computeForm(t.id, await fd(`/teams/${t.id}/matches?status=FINISHED`));
       }
       const h2h = computeH2H(await fd(`/matches/${m.id}/head2head?limit=6`), m.homeTeam.id, m.id);
-      const odds = findOddsEvent(m, oddsByComp[code]);
-      const pick = analyseMatch(m, standings[code], forms[m.homeTeam.id], forms[m.awayTeam.id], h2h, odds);
-      console.log(`  ${teamName(m.homeTeam)} - ${teamName(m.awayTeam)} → ${pick ? `${pick.label} (${Math.round(pick.prob * 100)} %, cote ${pick.odd})` : "rien d'assez sûr"}`);
-      if (pick) results.push(pick);
+      const odds = findOddsEvent(m.homeTeam, m.awayTeam, m.utcDate, oddsByComp[code]);
+      const cands = analyseMatch(m, standings[code], forms[m.homeTeam.id], forms[m.awayTeam.id], h2h, odds);
+      all.push({ match: m, cands });
+      const top = cands.filter((c) => SAFE_MARKETS.includes(c.key)).sort((a, b) => b.pFinal - a.pFinal)[0];
+      console.log(`  ${teamName(m.homeTeam)} - ${teamName(m.awayTeam)} → meilleur : ${top.label} (${Math.round(top.pFinal * 100)} %, cote ${top.odd} ${top.oddSource})`);
     } catch (e) {
       console.log(`  Erreur sur le match ${m.id} : ${e.message}`);
     }
   }
 
-  results.sort((a, b) => b.prob - a.prob);
-  return {
-    date: today,
-    analysedMatches: matches.length,
-    picks: results.slice(0, CONFIG.maxPicks),
-  };
+  const safeCands = selectSafe(all);
+  const safeTop = safeCands.slice(0, CONFIG.maxSafe);
+  const safe = safeTop.map((c) => c.build('safe'));
+  const g = selectGrosse(all);
+  const grosse = g ? g.build('grosse') : null;
+  const combos = selectCombos(safeCands, g, today);
+  const used = new Set(safeTop.map((c) => c.matchId));
+  if (g) used.add(g.matchId);
+  const others = selectOthers(all, used);
+
+  console.log(`→ ${safe.length} safe, grosse cote : ${grosse ? grosse.label + ' @' + grosse.odd : 'aucune'}, ${combos.length} combiné(s), ${others.length} autre(s) prono(s)`);
+  return { version: 3, date: today, analysedMatches: matches.length, safe, grosse, combos, others };
+}
+
+// Rafraîchit les cotes des pronos du jour (matchs pas encore commencés)
+async function refreshOdds(picksData, today) {
+  const items = [...picksData.safe, ...(picksData.grosse ? [picksData.grosse] : []), ...picksData.others, ...picksData.combos.flatMap((c) => c.legs)]
+    .filter((p) => new Date(p.kickoff) > new Date() && MARKETS[p.market].api);
+  if (!items.length) { console.log('Aucune cote à rafraîchir.'); return false; }
+
+  const byComp = {};
+  for (const p of items) {
+    byComp[p.competition] = byComp[p.competition] || new Set();
+    byComp[p.competition].add(MARKETS[p.market].api);
+  }
+  const reserve = daysLeftInMonth(today) * RESERVE_PER_DAY;
+  let changed = false;
+  for (const code of Object.keys(byComp)) {
+    const events = await fetchOdds(COMPETITIONS[code].odds, [...byComp[code]], reserve);
+    if (!events) continue;
+    for (const p of items.filter((x) => x.competition === code)) {
+      const odds = findOddsEvent(p.home, p.away, p.kickoff, events);
+      if (!odds) continue;
+      const m = MARKETS[p.market];
+      const v = (odds.main && m.get(odds.main)) || (odds.all && m.get(odds.all));
+      if (!v) continue;
+      p.odd = round(v, 2);
+      p.oddSource = odds.main && m.get(odds.main) ? 'Winamax' : 'Moyenne FR';
+      p.oddUpdatedAt = new Date().toISOString();
+      changed = true;
+    }
+  }
+  for (const c of picksData.combos) c.odd = round(c.legs.reduce((s, l) => s * l.odd, 1), 2);
+  if (changed) picksData.oddsUpdatedAt = new Date().toISOString();
+  return changed;
 }
 
 function settle(market, h, a) {
   switch (market) {
     case '1': return h > a;
+    case 'X': return h === a;
     case '2': return a > h;
     case '1X': return h >= a;
     case 'X2': return a >= h;
@@ -439,76 +611,124 @@ function settle(market, h, a) {
   }
 }
 
+async function resolveOne(p, cache) {
+  if (p.status !== 'pending') return;
+  if (!cache[p.matchId]) { const j = await fd(`/matches/${p.matchId}`); cache[p.matchId] = j.match || j; }
+  const m = cache[p.matchId];
+  if (m.status === 'FINISHED') {
+    const s = (m.score && (m.score.regularTime || m.score.fullTime)) || {};
+    if (s.home == null) return;
+    p.score = `${s.home}-${s.away}`;
+    p.status = settle(p.market, s.home, s.away) ? 'won' : 'lost';
+  } else if (['POSTPONED', 'CANCELLED', 'SUSPENDED', 'AWARDED'].includes(m.status)) {
+    p.status = 'void';
+  }
+}
+
 async function resolvePending(history, today) {
-  const pending = history.picks.filter((p) => p.status === 'pending' && p.date <= today);
   const cache = {};
-  for (const p of pending) {
-    try {
-      if (!cache[p.matchId]) { const j = await fd(`/matches/${p.matchId}`); cache[p.matchId] = j.match || j; }
-      const m = cache[p.matchId];
-      if (m.status === 'FINISHED') {
-        const s = (m.score && (m.score.regularTime || m.score.fullTime)) || {};
-        if (s.home == null) continue;
-        p.score = `${s.home}-${s.away}`;
-        p.status = settle(p.market, s.home, s.away) ? 'won' : 'lost';
-        console.log(`Résultat ${p.home.name} - ${p.away.name} ${p.score} → ${p.status === 'won' ? 'GAGNÉ' : 'perdu'}`);
-      } else if (['POSTPONED', 'CANCELLED', 'SUSPENDED', 'AWARDED'].includes(m.status)) {
-        p.status = 'void';
-      }
-    } catch (e) {
-      console.log(`Impossible de vérifier ${p.id} : ${e.message}`);
+  const now = Date.now();
+  const due = (p) => p.status === 'pending' && new Date(p.kickoff).getTime() + 105 * 60e3 < now;
+  for (const p of history.picks.filter(due)) {
+    try { await resolveOne(p, cache); if (p.status !== 'pending') console.log(`${p.home.name} - ${p.away.name} ${p.score || ''} → ${p.status}`); }
+    catch (e) { console.log(`Impossible de vérifier ${p.id} : ${e.message}`); }
+  }
+  for (const c of history.combos.filter((x) => x.status === 'pending')) {
+    for (const l of c.legs.filter(due)) {
+      try { await resolveOne(l, cache); } catch (e) { console.log(`Combiné ${c.id} : ${e.message}`); }
+    }
+    const legs = c.legs.filter((l) => l.status !== 'void');
+    if (legs.some((l) => l.status === 'lost')) c.status = 'lost';
+    else if (legs.every((l) => l.status === 'won')) {
+      c.status = legs.length ? 'won' : 'void';
+      c.odd = round(legs.reduce((s, l) => s * l.odd, 1), 2); // une sélection annulée compte à 1,00
     }
   }
 }
 
-function computeStats(picks) {
-  const settled = picks.filter((p) => p.status === 'won' || p.status === 'lost');
+function computeStats(items) {
+  const settled = items.filter((p) => p.status === 'won' || p.status === 'lost');
   const won = settled.filter((p) => p.status === 'won').length;
   const profit = settled.reduce((s, p) => s + (p.status === 'won' ? p.odd - 1 : -1), 0);
-  let streak = 0;
-  const sorted = [...settled].sort((a, b) => (a.kickoff < b.kickoff ? 1 : -1));
-  for (const p of sorted) { if (p.status === 'won') streak++; else break; }
   return {
-    total: settled.length,
-    won,
-    lost: settled.length - won,
+    total: settled.length, won, lost: settled.length - won,
     rate: settled.length ? round(won / settled.length, 3) : null,
     profit: round(profit, 2),
     roi: settled.length ? round(profit / settled.length, 3) : null,
-    streak,
   };
+}
+
+// Recopie les infos à jour (cotes, statut, score) dans le fichier du jour et l'historique
+function syncInto(target, source) {
+  for (const k of ['odd', 'oddSource', 'oddUpdatedAt', 'status', 'score']) if (source[k] !== undefined) target[k] = source[k];
 }
 
 async function main() {
   const today = parisDate();
   console.log(`=== Mise à jour du ${today} (mode ${MODE}) ===`);
-  const history = readJSON(HISTORY_FILE, { picks: [] });
-  history.picks = history.picks || [];
-
-  await resolvePending(history, today);
+  const history = readJSON(HISTORY_FILE, {});
+  history.picks = (history.picks || []).map((p) => ({ type: 'safe', ...p }));
+  history.combos = history.combos || [];
 
   let picksData = readJSON(PICKS_FILE, null);
-  if (MODE !== 'resolve' && (!picksData || picksData.date !== today)) {
-    picksData = await generatePicks(today);
-    for (const p of picksData.picks) if (!history.picks.some((h) => h.id === p.id)) history.picks.push({ ...p });
-  }
-  if (picksData && picksData.picks) {
-    for (const p of picksData.picks) {
-      const h = history.picks.find((x) => x.id === p.id);
-      if (h) { p.status = h.status; p.score = h.score; }
+  if (picksData && picksData.version !== 3) picksData = null; // ancien format → on régénère
+
+  if (MODE === 'odds') {
+    if (picksData && picksData.date === today && await refreshOdds(picksData, today)) {
+      for (const p of [...picksData.safe, ...(picksData.grosse ? [picksData.grosse] : [])]) {
+        const h = history.picks.find((x) => x.id === p.id && x.type === p.type);
+        if (h) syncInto(h, p);
+      }
+      for (const c of picksData.combos) {
+        const hc = history.combos.find((x) => x.id === c.id);
+        if (hc) { hc.odd = c.odd; hc.legs = c.legs.map((l) => ({ ...l })); }
+      }
     }
-    picksData.updatedAt = new Date().toISOString();
-    writeJSON(PICKS_FILE, picksData);
+  } else {
+    await resolvePending(history, today);
+    if (MODE !== 'resolve' && (!picksData || picksData.date !== today)) {
+      picksData = await generatePicks(today);
+      for (const p of [...picksData.safe, ...(picksData.grosse ? [picksData.grosse] : [])]) {
+        if (!history.picks.some((h) => h.id === p.id && h.type === p.type)) history.picks.push({ ...p });
+      }
+      for (const c of picksData.combos) {
+        if (!history.combos.some((x) => x.id === c.id)) history.combos.push(JSON.parse(JSON.stringify(c)));
+      }
+    }
+    if (picksData) {
+      for (const p of [...picksData.safe, ...(picksData.grosse ? [picksData.grosse] : [])]) {
+        const h = history.picks.find((x) => x.id === p.id && x.type === p.type);
+        if (h) syncInto(p, h);
+      }
+      for (const c of picksData.combos) {
+        const hc = history.combos.find((x) => x.id === c.id);
+        if (hc) { c.status = hc.status; c.odd = hc.odd; c.legs = hc.legs.map((l) => ({ ...l })); }
+      }
+      // résultats des "autres pronos" (affichage seulement, pas dans les stats)
+      const legs = history.combos.flatMap((c) => c.legs).concat(history.picks);
+      for (const o of picksData.others) {
+        const same = legs.find((x) => x.matchId === o.matchId && x.score);
+        if (same) { o.score = same.score; const [h, a] = same.score.split('-').map(Number); o.status = settle(o.market, h, a) ? 'won' : 'lost'; }
+      }
+    }
   }
 
-  history.stats = computeStats(history.picks);
+  if (picksData) { picksData.updatedAt = new Date().toISOString(); writeJSON(PICKS_FILE, picksData); }
+  history.stats = {
+    safe: computeStats(history.picks.filter((p) => p.type === 'safe')),
+    grosse: computeStats(history.picks.filter((p) => p.type === 'grosse')),
+    combo: computeStats(history.combos),
+  };
+  const s = history.stats;
+  history.stats.all = { profit: round(s.safe.profit + s.grosse.profit + s.combo.profit, 2) };
   history.updatedAt = new Date().toISOString();
   writeJSON(HISTORY_FILE, history);
-  console.log('Terminé ✔', history.stats);
+  writeJSON(META_FILE, meta);
+  console.log('Terminé ✔', JSON.stringify(history.stats));
 }
 
 if (require.main === module) {
   main().catch((e) => { console.error('ERREUR :', e.message); process.exit(1); });
 }
 
-module.exports = { main, parseStandings, computeForm, computeH2H, analyseMatch, poissonProbs, nameSim, settle, computeStats, findOddsEvent };
+module.exports = { main, poissonProbs, nameSim, settle, computeStats, bestCombo, daysLeftInMonth };

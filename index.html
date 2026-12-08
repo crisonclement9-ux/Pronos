@@ -24,27 +24,59 @@
   </header>
 
   <section class="stats" id="stats" aria-label="Statistiques">
-    <div class="stat"><b id="st-rate">–</b><span>Réussite</span></div>
-    <div class="stat"><b id="st-total">–</b><span>Pronos joués</span></div>
-    <div class="stat"><b id="st-profit">–</b><span>Bénéfice</span></div>
+    <div class="stat"><b id="st-rate">–</b><span>Réussite safe</span></div>
+    <div class="stat"><b id="st-total">–</b><span>Safe gagnés</span></div>
+    <div class="stat"><b id="st-profit">–</b><span>Bénéfice total</span></div>
   </section>
 
   <nav class="tabs" role="tablist">
-    <button class="tab active" data-tab="today" role="tab">Aujourd'hui</button>
+    <button class="tab active" data-tab="today" role="tab">Pronos</button>
+    <button class="tab" data-tab="combo-tab" role="tab">Combiné</button>
     <button class="tab" data-tab="history" role="tab">Historique</button>
   </nav>
 
   <main>
     <section id="today" class="panel">
-      <div id="picks" class="picks"><div class="loader"></div></div>
+      <div class="sec-head"><h2>🛡️ Paris safe</h2><span class="hint">les plus probables</span></div>
+      <div id="gain-safe" class="gain"></div>
+      <div id="safe" class="picks"><div class="loader"></div></div>
+
+      <div class="sec-head"><h2>💥 Grosse cote</h2><span class="hint risk">risque élevé</span></div>
+      <div id="gain-grosse" class="gain"></div>
+      <div id="grosse" class="picks"></div>
+
       <p id="picks-meta" class="muted small center"></p>
     </section>
 
+    <section id="combo-tab" class="panel hidden">
+      <div class="sec-head"><h2>🔗 Combinés proposés</h2><span class="hint">cotes Winamax</span></div>
+      <div id="gain-combo" class="gain"></div>
+      <div id="combos" class="picks"></div>
+
+      <div class="sec-head"><h2>🧩 Crée ton combiné</h2><span class="hint">1 choix par match</span></div>
+      <p class="muted small builder-help">Coche les pronos du site : la cote totale et ton gain se calculent tout seuls.</p>
+      <div id="builder"></div>
+    </section>
+
     <section id="history" class="panel hidden">
+      <div id="type-stats" class="type-stats"></div>
       <div id="history-list"></div>
       <button id="more" class="more hidden">Voir plus</button>
     </section>
   </main>
+
+  <div id="slip" class="slip hidden">
+    <div class="slip-top">
+      <span id="slip-count">0 sélection</span>
+      <button id="slip-clear" class="slip-clear">Vider</button>
+    </div>
+    <div class="slip-main">
+      <div><span class="muted small">Cote totale</span><b id="slip-odd">–</b></div>
+      <label class="stake"><span class="muted small">Mise</span><span class="stake-in"><input id="slip-stake" type="number" inputmode="decimal" min="0" step="0.5" value="1">€</span></label>
+      <div class="right"><span class="muted small">Gain possible</span><b id="slip-gain" class="pos">–</b></div>
+    </div>
+    <p id="slip-note" class="slip-note"></p>
+  </div>
 
   <footer class="responsible">
     <div class="rj-title"><span class="age">18+</span> Jouer responsable</div>
@@ -52,7 +84,7 @@
       Retrouvez nos conseils sur <a href="https://www.joueurs-info-service.fr" target="_blank" rel="noopener">joueurs-info-service.fr</a>
       ou appelez le <a href="tel:0974751313"><b>09 74 75 13 13</b></a> (appel non surtaxé).</p>
     <p>Ces pronostics sont des analyses statistiques, jamais des certitudes. Ne misez que ce que vous pouvez vous permettre de perdre. Interdit aux mineurs.</p>
-    <p class="muted small">Données : football-data.org · Cotes : The Odds API · Mise à jour automatique chaque jour.</p>
+    <p class="muted small">Données : football-data.org · Cotes : Winamax via The Odds API, mises à jour plusieurs fois par jour (pas en direct) · Mise à jour automatique chaque jour.</p>
   </footer>
 
   <script src="app.js"></script>
