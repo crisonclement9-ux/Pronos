@@ -60,7 +60,10 @@ function normalize(picks, hist) {
   hist.combos = (hist.combos || []).map((c) => ({ ...c, type: 'combo', level: levelOf(c) }));
   return [picks, hist];
 }
-const picksReady = () => PICKS && PICKS.date === todayISO() && (PICKS.version || 0) >= 3;
+// Les pronos d'hier restent affichés jusqu'à midi (matchs de la nuit, résultats du soir)
+const parisHour = () => Number(new Date().toLocaleString('en-GB', { hour: '2-digit', hour12: false, timeZone: 'Europe/Paris' }));
+const picksReady = () => PICKS && (PICKS.version || 0) >= 3 &&
+  (PICKS.date === todayISO() || (PICKS.date === daysAgo(1) && parisHour() < 12));
 
 // ----------------------------- Calcul des stats -----------------------------
 function itemsOf(type) {
