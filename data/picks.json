@@ -23,9 +23,9 @@
       },
       "market": "O25",
       "label": "Plus de 2,5 buts",
-      "odd": 1.27,
+      "odd": 1.47,
       "oddOpen": 1.27,
-      "oddSource": "Estimée",
+      "oddSource": "Moyenne FR",
       "oddApprox": true,
       "prob": 0.716,
       "pModel": 0.745,
@@ -35,7 +35,8 @@
         "Real Betis marque 2,2 et Como 1907 1,2 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,9 buts."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-09T17:24:46.114Z"
     },
     {
       "id": "564698-U35",
@@ -265,7 +266,7 @@
       },
       "market": "1",
       "label": "Victoire LASK",
-      "odd": 2.65,
+      "odd": 2.7,
       "oddOpen": 2.65,
       "oddSource": "Winamax",
       "oddApprox": false,
@@ -277,7 +278,8 @@
         "LASK (26e) : 2 victoires sur ses 5 derniers matchs.",
         "Fenerbahçe (18e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-09T17:24:46.116Z"
     },
     {
       "id": "575315-2",
@@ -311,7 +313,8 @@
         "Bodø/Glimt (24e) : 2 victoires sur ses 5 derniers matchs.",
         "RC Lens (35e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-09T17:24:46.116Z"
     },
     {
       "id": "575422-2",
@@ -333,7 +336,7 @@
       },
       "market": "2",
       "label": "Victoire Como 1907",
-      "odd": 2.4,
+      "odd": 2.35,
       "oddOpen": 2.4,
       "oddSource": "Winamax",
       "oddApprox": false,
@@ -345,7 +348,8 @@
         "Como 1907 (4e) : 3 victoires sur ses 5 derniers matchs.",
         "Real Betis (6e) : 3 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-09T17:24:46.116Z"
     },
     {
       "id": "nhl_7d0518c089c23ed9ebc53e6595221fd4-A",
@@ -484,7 +488,7 @@
           },
           "market": "X2",
           "label": "Nul ou Bodø/Glimt",
-          "odd": 1.5,
+          "odd": 1.52,
           "oddOpen": 1.5,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -496,7 +500,8 @@
             "Bodø/Glimt (24e) : 2 victoires sur ses 5 derniers matchs.",
             "RC Lens (35e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-09T17:24:46.118Z"
         },
         {
           "id": "575317-1X",
@@ -518,7 +523,7 @@
           },
           "market": "1X",
           "label": "LASK ou nul",
-          "odd": 1.53,
+          "odd": 1.59,
           "oddOpen": 1.53,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -530,10 +535,11 @@
             "LASK (26e) : 2 victoires sur ses 5 derniers matchs.",
             "Fenerbahçe (18e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-09T17:24:46.118Z"
         }
       ],
-      "odd": 2.3,
+      "odd": 2.42,
       "oddOpen": 2.3,
       "prob": 0.445,
       "status": "pending"
@@ -568,7 +574,7 @@
           },
           "market": "U35",
           "label": "Moins de 3,5 buts",
-          "odd": 1.62,
+          "odd": 1.6,
           "oddOpen": 1.62,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -580,7 +586,8 @@
             "PSV encaisse 1,8 et Atleti 2,0 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 2,4 buts ; 0/1 face-à-face à 2 buts ou moins."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-09T17:24:46.118Z"
         },
         {
           "id": "575422-X2",
@@ -602,7 +609,7 @@
           },
           "market": "X2",
           "label": "Nul ou Como 1907",
-          "odd": 1.43,
+          "odd": 1.42,
           "oddOpen": 1.43,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -614,7 +621,8 @@
             "Como 1907 (4e) : 3 victoires sur ses 5 derniers matchs.",
             "Real Betis (6e) : 3 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-09T17:24:46.119Z"
         },
         {
           "id": "575280-O25",
@@ -636,7 +644,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.57,
+          "odd": 1.52,
           "oddOpen": 1.57,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -648,10 +656,11 @@
             "Arsenal marque 1,4 et Real Madrid 2,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,6 buts ; 2/2 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-09T17:24:46.119Z"
         }
       ],
-      "odd": 3.64,
+      "odd": 3.45,
       "oddOpen": 3.64,
       "prob": 0.272,
       "status": "pending"
@@ -686,7 +695,7 @@
           },
           "market": "X2",
           "label": "Nul ou Porto",
-          "odd": 2.42,
+          "odd": 2.28,
           "oddOpen": 2.42,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -698,7 +707,8 @@
             "Porto (27e) : 4 victoires sur ses 5 derniers matchs.",
             "Liverpool (5e) : 3 victoires sur ses 5 derniers matchs ; Porto a gagné 0 des 2 derniers face-à-face."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-09T17:24:46.119Z"
         },
         {
           "id": "575286-U35",
@@ -720,7 +730,7 @@
           },
           "market": "U35",
           "label": "Moins de 3,5 buts",
-          "odd": 1.59,
+          "odd": 1.56,
           "oddOpen": 1.59,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -732,7 +742,8 @@
             "Dortmund encaisse 0,8 et Inter 1,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 2,9 buts ; 1/1 face-à-face à 2 buts ou moins."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-09T17:24:46.119Z"
         },
         {
           "id": "575322-1",
@@ -754,7 +765,7 @@
           },
           "market": "1",
           "label": "Victoire Stuttgart",
-          "odd": 1.84,
+          "odd": 1.95,
           "oddOpen": 1.84,
           "oddSource": "Winamax",
           "oddApprox": false,
@@ -766,10 +777,11 @@
             "Stuttgart (19e) : 1 victoire sur ses 5 derniers matchs.",
             "Lille (30e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-09T17:24:46.120Z"
         }
       ],
-      "odd": 7.08,
+      "odd": 6.94,
       "oddOpen": 7.08,
       "prob": 0.12,
       "status": "pending"
@@ -882,7 +894,7 @@
       },
       "market": "1X",
       "label": "Stuttgart ou nul",
-      "odd": 1.24,
+      "odd": 1.29,
       "oddOpen": 1.24,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -894,7 +906,8 @@
         "Stuttgart (19e) : 1 victoire sur ses 5 derniers matchs.",
         "Lille (30e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-09T17:24:46.116Z"
     },
     {
       "id": "575290-X2",
@@ -916,7 +929,7 @@
       },
       "market": "X2",
       "label": "Nul ou Atleti",
-      "odd": 1.22,
+      "odd": 1.21,
       "oddOpen": 1.22,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -928,7 +941,8 @@
         "Atleti (20e) : 3 victoires sur ses 5 derniers matchs.",
         "PSV (31e) : 4 victoires sur ses 5 derniers matchs ; Atleti a gagné 1 des 1 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-09T17:24:46.117Z"
     },
     {
       "id": "575286-1X",
@@ -950,7 +964,7 @@
       },
       "market": "1X",
       "label": "Dortmund ou nul",
-      "odd": 1.44,
+      "odd": 1.54,
       "oddOpen": 1.44,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -962,7 +976,8 @@
         "Dortmund (11e) : 3 victoires sur ses 5 derniers matchs.",
         "Inter (13e) : 3 victoires sur ses 5 derniers matchs ; Dortmund a gagné 0 des 1 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-09T17:24:46.117Z"
     },
     {
       "id": "575280-1X",
@@ -984,7 +999,7 @@
       },
       "market": "1X",
       "label": "Arsenal ou nul",
-      "odd": 1.38,
+      "odd": 1.39,
       "oddOpen": 1.38,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -996,12 +1011,14 @@
         "Arsenal (7e) : 0 victoire sur ses 5 derniers matchs.",
         "Real Madrid (2e) : 3 victoires sur ses 5 derniers matchs ; Arsenal a gagné 2 des 2 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-09T17:24:46.117Z"
     }
   ],
   "counts": {
     "europe": 10,
     "nuit": 3
   },
-  "updatedAt": "2026-12-09T09:36:59.145Z"
+  "updatedAt": "2026-12-09T17:24:46.161Z",
+  "oddsUpdatedAt": "2026-12-09T17:24:46.161Z"
 }
