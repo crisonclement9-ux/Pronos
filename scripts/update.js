@@ -789,7 +789,7 @@ function selectGrosse(all) {
 }
 
 // Meilleur combiné (probabilité max) parmi `pool`, avec `sizes` sélections et une cote ≥ target
-function bestCombo(pool, sizes, target, mustInclude = null, avoid = null) {
+function bestCombo(pool, sizes, target, mustInclude = null, avoid = null, maxOdd = Infinity) {
   let best = null;
   const pick = (start, legs) => {
     if (sizes.includes(legs.length)) {
@@ -797,7 +797,7 @@ function bestCombo(pool, sizes, target, mustInclude = null, avoid = null) {
       if ((!mustInclude || legs.includes(mustInclude)) && !(avoid && avoid.has(sig))) {
         const odd = legs.reduce((s, c) => s * c.odd, 1);
         const prob = legs.reduce((s, c) => s * c.pFinal, 1);
-        if (odd >= target && (!best || prob > best.prob)) best = { legs, odd, prob };
+        if (odd >= target && odd <= maxOdd && (!best || prob > best.prob)) best = { legs, odd, prob };
       }
     }
     if (legs.length >= Math.max(...sizes)) return;
@@ -811,7 +811,7 @@ function bestCombo(pool, sizes, target, mustInclude = null, avoid = null) {
 }
 
 const COMBO_LEVELS = [
-  { level: 'safe',   name: 'Combiné safe',   icon: '🛡️', minProb: 0.62, target: 1,   max: 12 },
+  { level: 'safe',   name: 'Combiné safe',   icon: '🛡️', minProb: 0.62, target: 2,   max: 12 }, // cote entre 2 et 3
   { level: 'moyen',  name: 'Combiné moyen',  icon: '⚖️', minProb: 0.50, target: 3.5, max: 18 },
   { level: 'risque', name: 'Combiné risqué', icon: '🔥', minProb: 0.30, target: 7,   max: 22 },
 ];
@@ -829,8 +829,10 @@ function selectCombos(all, today, universe = 'europe') {
     const pool = Object.values(byMatch)
       .map((list) => list.sort((a, b) => b.pFinal - a.pFinal).slice(0, 3))
       .sort((a, b) => b[0].pFinal - a[0].pFinal).slice(0, 12).flat();
-    const r = bestCombo(pool, [3], L.target, null, seen) || bestCombo(pool, [3], L.target * 0.8, null, seen) ||
-      (L.level === 'safe' ? bestCombo(pool, [2], 1, null, seen) : null);
+    const r = L.level === 'safe'
+      // Safe : petite cote entre 2 et 3, avec 2 ou 3 matchs
+      ? bestCombo(pool, [2, 3], 2, null, seen, 3) || bestCombo(pool, [2], 1.7, null, seen, 3.2)
+      : bestCombo(pool, [3], L.target, null, seen) || bestCombo(pool, [3], L.target * 0.8, null, seen);
     if (!r) continue;
     const sig = r.legs.map((l) => l.key + l.matchId).sort().join('|');
     if (seen.has(sig)) continue;
