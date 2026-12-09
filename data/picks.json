@@ -1,1248 +1,1048 @@
 {
   "version": 5,
-  "date": "2026-12-08",
-  "analysedMatches": 9,
+  "date": "2026-12-09",
+  "analysedMatches": 13,
   "safe": [
     {
-      "id": "575415-1X",
+      "id": "575422-O25",
       "type": "safe",
-      "matchId": 575415,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
+      "matchId": 575422,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T17:45:00Z",
       "competition": "CL",
       "competitionName": "Ligue des champions",
       "home": {
-        "name": "Barça",
-        "fullName": "FC Barcelona",
-        "crest": "https://crests.football-data.org/81.png"
+        "name": "Real Betis",
+        "fullName": "Real Betis Balompié",
+        "crest": "https://crests.football-data.org/90.png"
       },
       "away": {
-        "name": "Man City",
-        "fullName": "Manchester City FC",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "market": "1X",
-      "label": "Barça ou nul",
-      "odd": 1.32,
-      "oddOpen": 1.32,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.763,
-      "confidence": 4,
-      "analysis": [
-        "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
-        "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
-      ],
-      "status": "won",
-      "oddUpdatedAt": "2026-12-08T17:05:55.447Z",
-      "score": "2-1"
-    },
-    {
-      "id": "575414-1X",
-      "type": "safe",
-      "matchId": 575414,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T17:45:00Z",
-      "competition": "CL",
-      "competitionName": "Ligue des champions",
-      "home": {
-        "name": "Viking",
-        "fullName": "Viking FK",
-        "crest": "https://crests.football-data.org/5720.png"
-      },
-      "away": {
-        "name": "Feyenoord",
-        "fullName": "Feyenoord Rotterdam",
-        "crest": "https://crests.football-data.org/675.png"
-      },
-      "market": "1X",
-      "label": "Viking ou nul",
-      "odd": 1.38,
-      "oddOpen": 1.33,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.753,
-      "confidence": 4,
-      "analysis": [
-        "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
-        "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
-      ],
-      "status": "won",
-      "oddUpdatedAt": "2026-12-08T17:05:55.447Z",
-      "score": "3-2"
-    },
-    {
-      "id": "575416-X2",
-      "type": "safe",
-      "matchId": 575416,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "competition": "CL",
-      "competitionName": "Ligue des champions",
-      "home": {
-        "name": "Aston Villa",
-        "fullName": "Aston Villa FC",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "away": {
-        "name": "PSG",
-        "fullName": "Paris Saint-Germain FC",
-        "crest": "https://crests.football-data.org/524.png"
-      },
-      "market": "X2",
-      "label": "Nul ou PSG",
-      "odd": 1.26,
-      "oddOpen": 1.26,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.727,
-      "confidence": 3,
-      "analysis": [
-        "PSG (2e) : 4 victoires sur ses 5 derniers matchs.",
-        "Aston Villa (11e) : 1 victoire sur ses 5 derniers matchs ; PSG a gagné 1 des 2 derniers face-à-face."
-      ],
-      "status": "won",
-      "oddUpdatedAt": "2026-12-08T17:05:55.447Z",
-      "score": "1-1"
-    },
-    {
-      "id": "575420-1X",
-      "type": "safe",
-      "matchId": 575420,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "competition": "CL",
-      "competitionName": "Ligue des champions",
-      "home": {
-        "name": "Man United",
-        "fullName": "Manchester United FC",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "name": "RB Leipzig",
-        "fullName": "RB Leipzig",
-        "crest": "https://crests.football-data.org/721.png"
-      },
-      "market": "1X",
-      "label": "Man United ou nul",
-      "odd": 1.31,
-      "oddOpen": 1.31,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.717,
-      "confidence": 3,
-      "analysis": [
-        "Man United (19e) : 1 victoire sur ses 5 derniers matchs.",
-        "RB Leipzig (23e) : 3 victoires sur ses 5 derniers matchs ; Man United a gagné 1 des 2 derniers face-à-face."
-      ],
-      "status": "won",
-      "oddUpdatedAt": "2026-12-08T17:05:55.448Z",
-      "score": "1-1"
-    },
-    {
-      "id": "575417-O25",
-      "type": "safe",
-      "matchId": 575417,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "competition": "CL",
-      "competitionName": "Ligue des champions",
-      "home": {
-        "name": "Bayern",
-        "fullName": "FC Bayern München",
-        "crest": "https://crests.football-data.org/5.png"
-      },
-      "away": {
-        "name": "Slavia Praha",
-        "fullName": "SK Slavia Praha",
-        "crest": "https://crests.football-data.org/930.png"
+        "name": "Como 1907",
+        "fullName": "Como 1907",
+        "crest": "https://crests.football-data.org/7397.png"
       },
       "market": "O25",
       "label": "Plus de 2,5 buts",
-      "odd": 1.28,
-      "oddOpen": 1.28,
+      "odd": 1.27,
+      "oddOpen": 1.27,
       "oddSource": "Estimée",
       "oddApprox": true,
-      "prob": 0.715,
+      "prob": 0.716,
+      "pModel": 0.745,
+      "value": null,
       "confidence": 3,
       "analysis": [
-        "Bayern marque 1,0 et Slavia Praha 1,0 but(s) par match sur leurs 5 derniers.",
+        "Real Betis marque 2,2 et Como 1907 1,2 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,9 buts."
-      ],
-      "status": "won",
-      "score": "3-5"
-    },
-    {
-      "id": "nhl_682ca3a3a3b46db5ab6ffa4da19bf056-H",
-      "type": "safe",
-      "matchId": "nhl_682ca3a3a3b46db5ab6ffa4da19bf056",
-      "sport": "nhl",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:07:00Z",
-      "competition": "NHL",
-      "competitionName": "NHL",
-      "home": {
-        "name": "Carolina Hurricanes",
-        "fullName": "Carolina Hurricanes",
-        "crest": null
-      },
-      "away": {
-        "name": "New York Rangers",
-        "fullName": "New York Rangers",
-        "crest": null
-      },
-      "market": "H",
-      "label": "Victoire Carolina Hurricanes",
-      "odd": 1.39,
-      "oddOpen": 1.39,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.785,
-      "pModel": 0.773,
-      "value": 0.091,
-      "confidence": 5,
-      "analysis": [
-        "Carolina Hurricanes (22-4-3, 10-2-2 à domicile) : 4,0 buts marqués, 2,1 encaissés ; 10 derniers : 8-1-1.",
-        "New York Rangers (15-13-2, 4-8-1 à l'extérieur) : 2,1 buts marqués, 3,2 encaissés ; 10 derniers : 4-5-1."
       ],
       "status": "pending"
     },
     {
-      "id": "nhl_76e070f14b38ca2efb76f51e4b074571-H",
+      "id": "564698-U35",
       "type": "safe",
-      "matchId": "nhl_76e070f14b38ca2efb76f51e4b074571",
+      "matchId": 564698,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T19:00:00Z",
+      "competition": "PD",
+      "competitionName": "Liga",
+      "home": {
+        "name": "Rayo Vallecano",
+        "fullName": "Rayo Vallecano de Madrid",
+        "crest": "https://crests.football-data.org/87.png"
+      },
+      "away": {
+        "name": "Athletic",
+        "fullName": "Athletic Club",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "market": "U35",
+      "label": "Moins de 3,5 buts",
+      "odd": 1.28,
+      "oddOpen": 1.28,
+      "oddSource": "Estimée",
+      "oddApprox": true,
+      "prob": 0.712,
+      "pModel": 0.741,
+      "value": null,
+      "confidence": 3,
+      "analysis": [
+        "Rayo Vallecano encaisse 0,6 et Athletic 1,4 but(s) par match sur leurs 5 derniers.",
+        "Total attendu ≈ 2,6 buts ; 3/5 face-à-face à 2 buts ou moins."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575317-O25",
+      "type": "safe",
+      "matchId": 575317,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "LASK",
+        "fullName": "LASK Linz",
+        "crest": "https://crests.football-data.org/2016.png"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "fullName": "Fenerbahçe SK",
+        "crest": "https://crests.football-data.org/613.png"
+      },
+      "market": "O25",
+      "label": "Plus de 2,5 buts",
+      "odd": 1.29,
+      "oddOpen": 1.29,
+      "oddSource": "Estimée",
+      "oddApprox": true,
+      "prob": 0.705,
+      "pModel": 0.735,
+      "value": null,
+      "confidence": 3,
+      "analysis": [
+        "LASK marque 2,0 et Fenerbahçe 1,4 but(s) par match sur leurs 5 derniers.",
+        "Total attendu ≈ 3,8 buts."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575423-U35",
+      "type": "safe",
+      "matchId": 575423,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T17:45:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "Sl. Bratislava",
+        "fullName": "ŠK Slovan Bratislava",
+        "crest": "https://crests.football-data.org/7509.png"
+      },
+      "away": {
+        "name": "Shaktar",
+        "fullName": "FK Shakhtar Donetsk",
+        "crest": "https://crests.football-data.org/1887.png"
+      },
+      "market": "U35",
+      "label": "Moins de 3,5 buts",
+      "odd": 1.29,
+      "oddOpen": 1.29,
+      "oddSource": "Estimée",
+      "oddApprox": true,
+      "prob": 0.705,
+      "pModel": 0.734,
+      "value": null,
+      "confidence": 3,
+      "analysis": [
+        "Sl. Bratislava encaisse 3,8 et Shaktar 1,0 but(s) par match sur leurs 5 derniers.",
+        "Total attendu ≈ 2,6 buts."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575295-BTTS",
+      "type": "safe",
+      "matchId": 575295,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "Liverpool",
+        "fullName": "Liverpool FC",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "away": {
+        "name": "Porto",
+        "fullName": "FC Porto",
+        "crest": "https://crests.football-data.org/503.png"
+      },
+      "market": "BTTS",
+      "label": "Les deux équipes marquent",
+      "odd": 1.34,
+      "oddOpen": 1.34,
+      "oddSource": "Estimée",
+      "oddApprox": true,
+      "prob": 0.678,
+      "pModel": 0.706,
+      "value": null,
+      "confidence": 2,
+      "analysis": [
+        "Liverpool marque 2,0 et Porto 2,2 but(s) par match sur leurs 5 derniers.",
+        "Buts attendus : 2,7 pour Liverpool, 1,4 pour Porto ; les deux ont marqué dans 1/2 face-à-face."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_1d1338a5a4c07d81b0447543512eebc0-H",
+      "type": "safe",
+      "matchId": "nhl_1d1338a5a4c07d81b0447543512eebc0",
       "sport": "nhl",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:40:00Z",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T00:10:00Z",
       "competition": "NHL",
       "competitionName": "NHL",
       "home": {
-        "name": "Pittsburgh Penguins",
-        "fullName": "Pittsburgh Penguins",
+        "name": "New Jersey Devils",
+        "fullName": "New Jersey Devils",
         "crest": null
       },
       "away": {
-        "name": "Chicago Blackhawks",
-        "fullName": "Chicago Blackhawks",
+        "name": "Detroit Red Wings",
+        "fullName": "Detroit Red Wings",
         "crest": null
       },
       "market": "H",
-      "label": "Victoire Pittsburgh Penguins",
-      "odd": 1.66,
-      "oddOpen": 1.66,
+      "label": "Victoire New Jersey Devils",
+      "odd": 1.68,
+      "oddOpen": 1.68,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.63,
-      "pModel": 0.57,
-      "value": 0.046,
+      "prob": 0.688,
+      "pModel": 0.709,
+      "value": 0.155,
+      "confidence": 3,
+      "analysis": [
+        "New Jersey Devils (23-8-0, 13-3-0 à domicile) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
+        "Detroit Red Wings (10-16-3, 5-6-2 à l'extérieur) : 2,5 buts marqués, 3,0 encaissés ; 10 derniers : 3-7-0."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-H",
+      "type": "safe",
+      "matchId": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346",
+      "sport": "nhl",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T02:40:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Los Angeles Kings",
+        "fullName": "Los Angeles Kings",
+        "crest": null
+      },
+      "away": {
+        "name": "San Jose Sharks",
+        "fullName": "San Jose Sharks",
+        "crest": null
+      },
+      "market": "H",
+      "label": "Victoire Los Angeles Kings",
+      "odd": 1.7,
+      "oddOpen": 1.7,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.639,
+      "pModel": 0.62,
+      "value": 0.086,
       "confidence": 1,
       "analysis": [
-        "Pittsburgh Penguins (11-17-2, 6-8-1 à domicile) : 2,9 buts marqués, 3,7 encaissés ; 10 derniers : 4-6-0.",
-        "Chicago Blackhawks (12-17-2, 4-10-1 à l'extérieur) : 2,2 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
+        "Los Angeles Kings (12-13-2, 5-9-0 à domicile) : 2,9 buts marqués, 3,5 encaissés ; 10 derniers : 7-3-0.",
+        "San Jose Sharks (14-17-3, 6-10-2 à l'extérieur) : 2,7 buts marqués, 4,4 encaissés ; 10 derniers : 4-5-1."
       ],
       "status": "pending"
     }
   ],
   "grosse": [
     {
-      "id": "575418-2",
+      "id": "575317-1",
       "type": "grosse",
-      "matchId": 575418,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
+      "matchId": 575317,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
       "competition": "CL",
       "competitionName": "Ligue des champions",
       "home": {
-        "name": "Napoli",
-        "fullName": "SSC Napoli",
-        "crest": "https://crests.football-data.org/113.png"
+        "name": "LASK",
+        "fullName": "LASK Linz",
+        "crest": "https://crests.football-data.org/2016.png"
       },
       "away": {
-        "name": "Club Brugge",
-        "fullName": "Club Brugge KV",
-        "crest": "https://crests.football-data.org/851.png"
+        "name": "Fenerbahçe",
+        "fullName": "Fenerbahçe SK",
+        "crest": "https://crests.football-data.org/613.png"
+      },
+      "market": "1",
+      "label": "Victoire LASK",
+      "odd": 2.65,
+      "oddOpen": 2.65,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.442,
+      "pModel": 0.549,
+      "value": 0.17,
+      "confidence": 1,
+      "analysis": [
+        "LASK (26e) : 2 victoires sur ses 5 derniers matchs.",
+        "Fenerbahçe (18e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575315-2",
+      "type": "grosse",
+      "matchId": 575315,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "RC Lens",
+        "fullName": "Racing Club de Lens",
+        "crest": "https://crests.football-data.org/546.png"
+      },
+      "away": {
+        "name": "Bodø/Glimt",
+        "fullName": "FK Bodø/Glimt",
+        "crest": "https://crests.football-data.org/5721.png"
       },
       "market": "2",
-      "label": "Victoire Club Brugge",
-      "odd": 3.4,
-      "oddOpen": 3.4,
+      "label": "Victoire Bodø/Glimt",
+      "odd": 2.5,
+      "oddOpen": 2.5,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.374,
+      "prob": 0.432,
+      "pModel": 0.512,
+      "value": 0.08,
       "confidence": 1,
       "analysis": [
-        "Club Brugge (13e) : 3 victoires sur ses 5 derniers matchs.",
-        "Napoli (28e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
-      ],
-      "status": "lost",
-      "oddUpdatedAt": "2026-12-08T17:05:55.448Z",
-      "score": "2-1"
-    },
-    {
-      "id": "nba_c3b57d1696c9a70238a581ec77f73205-H",
-      "type": "grosse",
-      "matchId": "nba_c3b57d1696c9a70238a581ec77f73205",
-      "sport": "nba",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T02:40:00Z",
-      "competition": "NBA",
-      "competitionName": "NBA",
-      "home": {
-        "name": "Memphis Grizzlies",
-        "fullName": "Memphis Grizzlies",
-        "crest": null
-      },
-      "away": {
-        "name": "San Antonio Spurs",
-        "fullName": "San Antonio Spurs",
-        "crest": null
-      },
-      "market": "H",
-      "label": "Victoire Memphis Grizzlies",
-      "odd": 3.7,
-      "oddOpen": 3.7,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.373,
-      "pModel": 0.501,
-      "value": 0.379,
-      "confidence": 1,
-      "analysis": [
-        "Memphis Grizzlies (16-8, 5-5 à domicile) : 115,8 pts marqués, 108,5 encaissés par match ; 10 derniers : 6-4.",
-        "San Antonio Spurs (19-5, 9-2 à l'extérieur) : 117,8 pts marqués, 107,4 encaissés par match ; 10 derniers : 7-3."
+        "Bodø/Glimt (24e) : 2 victoires sur ses 5 derniers matchs.",
+        "RC Lens (35e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
       "status": "pending"
     },
     {
-      "id": "nhl_76e070f14b38ca2efb76f51e4b074571-A",
+      "id": "575422-2",
       "type": "grosse",
-      "matchId": "nhl_76e070f14b38ca2efb76f51e4b074571",
-      "sport": "nhl",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:40:00Z",
-      "competition": "NHL",
-      "competitionName": "NHL",
+      "matchId": 575422,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T17:45:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
       "home": {
-        "name": "Pittsburgh Penguins",
-        "fullName": "Pittsburgh Penguins",
-        "crest": null
+        "name": "Real Betis",
+        "fullName": "Real Betis Balompié",
+        "crest": "https://crests.football-data.org/90.png"
       },
       "away": {
-        "name": "Chicago Blackhawks",
-        "fullName": "Chicago Blackhawks",
-        "crest": null
+        "name": "Como 1907",
+        "fullName": "Como 1907",
+        "crest": "https://crests.football-data.org/7397.png"
       },
-      "market": "A",
-      "label": "Victoire Chicago Blackhawks",
-      "odd": 3.7,
-      "oddOpen": 3.7,
+      "market": "2",
+      "label": "Victoire Como 1907",
+      "odd": 2.4,
+      "oddOpen": 2.4,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.37,
-      "pModel": 0.43,
-      "value": 0.369,
+      "prob": 0.42,
+      "pModel": 0.474,
+      "value": 0.007,
       "confidence": 1,
       "analysis": [
-        "Chicago Blackhawks (12-17-2, 4-10-1 à l'extérieur) : 2,2 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0.",
-        "Pittsburgh Penguins (11-17-2, 6-8-1 à domicile) : 2,9 buts marqués, 3,7 encaissés ; 10 derniers : 4-6-0."
+        "Como 1907 (4e) : 3 victoires sur ses 5 derniers matchs.",
+        "Real Betis (6e) : 3 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
       "status": "pending"
     },
     {
-      "id": "nhl_e511295228a2fac13688589fc8d92ba4-A",
+      "id": "nhl_7d0518c089c23ed9ebc53e6595221fd4-A",
       "type": "grosse",
-      "matchId": "nhl_e511295228a2fac13688589fc8d92ba4",
+      "matchId": "nhl_7d0518c089c23ed9ebc53e6595221fd4",
       "sport": "nhl",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T01:08:00Z",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T00:40:00Z",
       "competition": "NHL",
       "competitionName": "NHL",
       "home": {
-        "name": "Minnesota Wild",
-        "fullName": "Minnesota Wild",
+        "name": "Dallas Stars",
+        "fullName": "Dallas Stars",
         "crest": null
       },
       "away": {
-        "name": "Edmonton Oilers",
-        "fullName": "Edmonton Oilers",
+        "name": "Toronto Maple Leafs",
+        "fullName": "Toronto Maple Leafs",
         "crest": null
       },
       "market": "A",
-      "label": "Victoire Edmonton Oilers",
-      "odd": 2.85,
-      "oddOpen": 2.85,
+      "label": "Victoire Toronto Maple Leafs",
+      "odd": 3.05,
+      "oddOpen": 3.05,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.462,
-      "pModel": 0.513,
-      "value": 0.316,
+      "prob": 0.433,
+      "pModel": 0.497,
+      "value": 0.32,
       "confidence": 1,
       "analysis": [
-        "Edmonton Oilers (21-7-4, 12-2-2 à l'extérieur) : 4,1 buts marqués, 2,6 encaissés ; 10 derniers : 5-4-1.",
-        "Minnesota Wild (21-5-6, 7-1-3 à domicile) : 3,6 buts marqués, 2,6 encaissés ; 10 derniers : 6-2-2."
+        "Toronto Maple Leafs (11-15-5, 6-4-3 à l'extérieur) : 3,9 buts marqués, 3,4 encaissés ; 10 derniers : 3-4-3.",
+        "Dallas Stars (18-9-2, 10-6-0 à domicile) : 2,8 buts marqués, 2,8 encaissés ; 10 derniers : 7-3-0."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-A",
+      "type": "grosse",
+      "matchId": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346",
+      "sport": "nhl",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T02:40:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Los Angeles Kings",
+        "fullName": "Los Angeles Kings",
+        "crest": null
+      },
+      "away": {
+        "name": "San Jose Sharks",
+        "fullName": "San Jose Sharks",
+        "crest": null
+      },
+      "market": "A",
+      "label": "Victoire San Jose Sharks",
+      "odd": 3.25,
+      "oddOpen": 3.25,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.361,
+      "pModel": 0.38,
+      "value": 0.173,
+      "confidence": 1,
+      "analysis": [
+        "San Jose Sharks (14-17-3, 6-10-2 à l'extérieur) : 2,7 buts marqués, 4,4 encaissés ; 10 derniers : 4-5-1.",
+        "Los Angeles Kings (12-13-2, 5-9-0 à domicile) : 2,9 buts marqués, 3,5 encaissés ; 10 derniers : 7-3-0."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_1d1338a5a4c07d81b0447543512eebc0-A",
+      "type": "grosse",
+      "matchId": "nhl_1d1338a5a4c07d81b0447543512eebc0",
+      "sport": "nhl",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T00:10:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "New Jersey Devils",
+        "fullName": "New Jersey Devils",
+        "crest": null
+      },
+      "away": {
+        "name": "Detroit Red Wings",
+        "fullName": "Detroit Red Wings",
+        "crest": null
+      },
+      "market": "A",
+      "label": "Victoire Detroit Red Wings",
+      "odd": 3.35,
+      "oddOpen": 3.35,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.312,
+      "pModel": 0.291,
+      "value": 0.047,
+      "confidence": 1,
+      "analysis": [
+        "Detroit Red Wings (10-16-3, 5-6-2 à l'extérieur) : 2,5 buts marqués, 3,0 encaissés ; 10 derniers : 3-7-0.",
+        "New Jersey Devils (23-8-0, 13-3-0 à domicile) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0."
       ],
       "status": "pending"
     }
   ],
   "combos": [
     {
-      "id": "combo-2026-12-08-sur",
+      "id": "combo-2026-12-09-safe",
       "type": "combo",
-      "name": "Combiné sûr",
+      "level": "safe",
+      "universe": "europe",
+      "name": "Combiné safe",
       "icon": "🛡️",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
       "legs": [
         {
-          "id": "575415-1X",
+          "id": "575290-U35",
           "type": "leg",
-          "matchId": 575415,
-          "date": "2026-12-08",
-          "kickoff": "2026-12-08T20:00:00Z",
+          "matchId": 575290,
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00Z",
           "competition": "CL",
           "competitionName": "Ligue des champions",
           "home": {
-            "name": "Barça",
-            "fullName": "FC Barcelona",
-            "crest": "https://crests.football-data.org/81.png"
+            "name": "PSV",
+            "fullName": "PSV",
+            "crest": "https://crests.football-data.org/674.png"
           },
           "away": {
-            "name": "Man City",
-            "fullName": "Manchester City FC",
-            "crest": "https://crests.football-data.org/65.png"
+            "name": "Atleti",
+            "fullName": "Club Atlético de Madrid",
+            "crest": "https://crests.football-data.org/78.png"
           },
-          "market": "1X",
-          "label": "Barça ou nul",
-          "odd": 1.32,
-          "oddOpen": 1.32,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.763,
-          "confidence": 4,
-          "analysis": [
-            "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
-            "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
-          ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
-          "score": "2-1"
-        },
-        {
-          "id": "575421-X2",
-          "type": "leg",
-          "matchId": 575421,
-          "date": "2026-12-08",
-          "kickoff": "2026-12-08T20:00:00Z",
-          "competition": "CL",
-          "competitionName": "Ligue des champions",
-          "home": {
-            "name": "PAE AEK",
-            "fullName": "PAE AEK",
-            "crest": "https://crests.football-data.org/1899.png"
-          },
-          "away": {
-            "name": "Galatasaray",
-            "fullName": "Galatasaray SK",
-            "crest": "https://crests.football-data.org/610.png"
-          },
-          "market": "X2",
-          "label": "Nul ou Galatasaray",
-          "odd": 1.5,
-          "oddOpen": 1.51,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.677,
-          "confidence": 2,
-          "analysis": [
-            "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
-            "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
-          ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
-          "score": "3-3"
-        }
-      ],
-      "odd": 1.98,
-      "oddOpen": 1.99,
-      "prob": 0.517,
-      "status": "won"
-    },
-    {
-      "id": "combo-2026-12-08-jour",
-      "type": "combo",
-      "name": "Combiné du jour",
-      "icon": "🔗",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T17:45:00Z",
-      "legs": [
-        {
-          "id": "575415-1X",
-          "type": "leg",
-          "matchId": 575415,
-          "date": "2026-12-08",
-          "kickoff": "2026-12-08T20:00:00Z",
-          "competition": "CL",
-          "competitionName": "Ligue des champions",
-          "home": {
-            "name": "Barça",
-            "fullName": "FC Barcelona",
-            "crest": "https://crests.football-data.org/81.png"
-          },
-          "away": {
-            "name": "Man City",
-            "fullName": "Manchester City FC",
-            "crest": "https://crests.football-data.org/65.png"
-          },
-          "market": "1X",
-          "label": "Barça ou nul",
-          "odd": 1.32,
-          "oddOpen": 1.32,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.763,
-          "confidence": 4,
-          "analysis": [
-            "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
-            "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
-          ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
-          "score": "2-1"
-        },
-        {
-          "id": "575414-1X",
-          "type": "leg",
-          "matchId": 575414,
-          "date": "2026-12-08",
-          "kickoff": "2026-12-08T17:45:00Z",
-          "competition": "CL",
-          "competitionName": "Ligue des champions",
-          "home": {
-            "name": "Viking",
-            "fullName": "Viking FK",
-            "crest": "https://crests.football-data.org/5720.png"
-          },
-          "away": {
-            "name": "Feyenoord",
-            "fullName": "Feyenoord Rotterdam",
-            "crest": "https://crests.football-data.org/675.png"
-          },
-          "market": "1X",
-          "label": "Viking ou nul",
-          "odd": 1.38,
-          "oddOpen": 1.33,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.753,
-          "confidence": 4,
-          "analysis": [
-            "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
-            "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
-          ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
-          "score": "3-2"
-        },
-        {
-          "id": "575421-X2",
-          "type": "leg",
-          "matchId": 575421,
-          "date": "2026-12-08",
-          "kickoff": "2026-12-08T20:00:00Z",
-          "competition": "CL",
-          "competitionName": "Ligue des champions",
-          "home": {
-            "name": "PAE AEK",
-            "fullName": "PAE AEK",
-            "crest": "https://crests.football-data.org/1899.png"
-          },
-          "away": {
-            "name": "Galatasaray",
-            "fullName": "Galatasaray SK",
-            "crest": "https://crests.football-data.org/610.png"
-          },
-          "market": "X2",
-          "label": "Nul ou Galatasaray",
-          "odd": 1.5,
-          "oddOpen": 1.51,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.677,
-          "confidence": 2,
-          "analysis": [
-            "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
-            "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
-          ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-08T17:05:55.449Z",
-          "score": "3-3"
-        }
-      ],
-      "odd": 2.73,
-      "oddOpen": 2.65,
-      "prob": 0.389,
-      "status": "won"
-    },
-    {
-      "id": "combo-2026-12-08-audace",
-      "type": "combo",
-      "name": "Combiné audacieux",
-      "icon": "💥",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T17:45:00Z",
-      "legs": [
-        {
-          "id": "575418-2",
-          "type": "leg",
-          "matchId": 575418,
-          "date": "2026-12-08",
-          "kickoff": "2026-12-08T20:00:00Z",
-          "competition": "CL",
-          "competitionName": "Ligue des champions",
-          "home": {
-            "name": "Napoli",
-            "fullName": "SSC Napoli",
-            "crest": "https://crests.football-data.org/113.png"
-          },
-          "away": {
-            "name": "Club Brugge",
-            "fullName": "Club Brugge KV",
-            "crest": "https://crests.football-data.org/851.png"
-          },
-          "market": "2",
-          "label": "Victoire Club Brugge",
-          "odd": 3.4,
-          "oddOpen": 3.4,
-          "oddSource": "Winamax",
+          "market": "U35",
+          "label": "Moins de 3,5 buts",
+          "odd": 1.62,
+          "oddOpen": 1.62,
+          "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.374,
-          "confidence": 1,
+          "prob": 0.666,
+          "pModel": 0.789,
+          "value": 0.08,
+          "confidence": 2,
           "analysis": [
-            "Club Brugge (13e) : 3 victoires sur ses 5 derniers matchs.",
-            "Napoli (28e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+            "PSV encaisse 1,8 et Atleti 2,0 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 2,4 buts ; 0/1 face-à-face à 2 buts ou moins."
           ],
-          "status": "lost",
-          "oddUpdatedAt": "2026-12-08T17:05:55.450Z",
-          "score": "2-1"
+          "status": "pending"
         },
         {
-          "id": "575415-1X",
+          "id": "575317-1X",
           "type": "leg",
-          "matchId": 575415,
-          "date": "2026-12-08",
-          "kickoff": "2026-12-08T20:00:00Z",
+          "matchId": 575317,
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00Z",
           "competition": "CL",
           "competitionName": "Ligue des champions",
           "home": {
-            "name": "Barça",
-            "fullName": "FC Barcelona",
-            "crest": "https://crests.football-data.org/81.png"
+            "name": "LASK",
+            "fullName": "LASK Linz",
+            "crest": "https://crests.football-data.org/2016.png"
           },
           "away": {
-            "name": "Man City",
-            "fullName": "Manchester City FC",
-            "crest": "https://crests.football-data.org/65.png"
+            "name": "Fenerbahçe",
+            "fullName": "Fenerbahçe SK",
+            "crest": "https://crests.football-data.org/613.png"
           },
           "market": "1X",
-          "label": "Barça ou nul",
-          "odd": 1.32,
-          "oddOpen": 1.32,
+          "label": "LASK ou nul",
+          "odd": 1.53,
+          "oddOpen": 1.53,
           "oddSource": "Winamax",
           "oddApprox": true,
-          "prob": 0.763,
-          "confidence": 4,
+          "prob": 0.666,
+          "pModel": 0.748,
+          "value": 0.019,
+          "confidence": 2,
           "analysis": [
-            "Barça (4e) : 5 victoires sur ses 5 derniers matchs.",
-            "Man City (8e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+            "LASK (26e) : 2 victoires sur ses 5 derniers matchs.",
+            "Fenerbahçe (18e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-08T17:05:55.450Z",
-          "score": "2-1"
+          "status": "pending"
         },
         {
-          "id": "575414-1X",
+          "id": "575315-X2",
           "type": "leg",
-          "matchId": 575414,
-          "date": "2026-12-08",
-          "kickoff": "2026-12-08T17:45:00Z",
+          "matchId": 575315,
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00Z",
           "competition": "CL",
           "competitionName": "Ligue des champions",
           "home": {
-            "name": "Viking",
-            "fullName": "Viking FK",
-            "crest": "https://crests.football-data.org/5720.png"
+            "name": "RC Lens",
+            "fullName": "Racing Club de Lens",
+            "crest": "https://crests.football-data.org/546.png"
           },
           "away": {
-            "name": "Feyenoord",
-            "fullName": "Feyenoord Rotterdam",
-            "crest": "https://crests.football-data.org/675.png"
+            "name": "Bodø/Glimt",
+            "fullName": "FK Bodø/Glimt",
+            "crest": "https://crests.football-data.org/5721.png"
           },
-          "market": "1X",
-          "label": "Viking ou nul",
-          "odd": 1.38,
-          "oddOpen": 1.33,
+          "market": "X2",
+          "label": "Nul ou Bodø/Glimt",
+          "odd": 1.5,
+          "oddOpen": 1.5,
           "oddSource": "Winamax",
           "oddApprox": true,
-          "prob": 0.753,
-          "confidence": 4,
+          "prob": 0.662,
+          "pModel": 0.727,
+          "value": -0.007,
+          "confidence": 2,
           "analysis": [
-            "Viking (27e) : 1 victoire sur ses 5 derniers matchs.",
-            "Feyenoord (32e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+            "Bodø/Glimt (24e) : 2 victoires sur ses 5 derniers matchs.",
+            "RC Lens (35e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-08T17:05:55.450Z",
-          "score": "3-2"
+          "status": "pending"
         }
       ],
-      "odd": 6.19,
-      "oddOpen": 5.97,
-      "prob": 0.215,
-      "status": "lost"
+      "odd": 3.72,
+      "oddOpen": 3.72,
+      "prob": 0.294,
+      "status": "pending"
     },
     {
-      "id": "combo-2026-12-08-nuit-safe",
+      "id": "combo-2026-12-09-nuit-safe",
       "type": "combo",
       "level": "safe",
       "universe": "nuit",
       "name": "Combiné safe",
       "icon": "🛡️",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:07:00Z",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T00:10:00Z",
       "legs": [
         {
-          "id": "nhl_682ca3a3a3b46db5ab6ffa4da19bf056-H",
+          "id": "nhl_1d1338a5a4c07d81b0447543512eebc0-H",
           "type": "leg",
-          "matchId": "nhl_682ca3a3a3b46db5ab6ffa4da19bf056",
+          "matchId": "nhl_1d1338a5a4c07d81b0447543512eebc0",
           "sport": "nhl",
-          "date": "2026-12-08",
-          "kickoff": "2026-12-09T00:07:00Z",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-10T00:10:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Carolina Hurricanes",
-            "fullName": "Carolina Hurricanes",
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
             "crest": null
           },
           "away": {
-            "name": "New York Rangers",
-            "fullName": "New York Rangers",
+            "name": "Detroit Red Wings",
+            "fullName": "Detroit Red Wings",
             "crest": null
           },
           "market": "H",
-          "label": "Victoire Carolina Hurricanes",
-          "odd": 1.39,
-          "oddOpen": 1.39,
+          "label": "Victoire New Jersey Devils",
+          "odd": 1.68,
+          "oddOpen": 1.68,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.785,
-          "pModel": 0.773,
-          "value": 0.091,
-          "confidence": 5,
+          "prob": 0.688,
+          "pModel": 0.709,
+          "value": 0.155,
+          "confidence": 3,
           "analysis": [
-            "Carolina Hurricanes (22-4-3, 10-2-2 à domicile) : 4,0 buts marqués, 2,1 encaissés ; 10 derniers : 8-1-1.",
-            "New York Rangers (15-13-2, 4-8-1 à l'extérieur) : 2,1 buts marqués, 3,2 encaissés ; 10 derniers : 4-5-1."
+            "New Jersey Devils (23-8-0, 13-3-0 à domicile) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
+            "Detroit Red Wings (10-16-3, 5-6-2 à l'extérieur) : 2,5 buts marqués, 3,0 encaissés ; 10 derniers : 3-7-0."
           ],
           "status": "pending"
         },
         {
-          "id": "nhl_76e070f14b38ca2efb76f51e4b074571-H",
+          "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-H",
           "type": "leg",
-          "matchId": "nhl_76e070f14b38ca2efb76f51e4b074571",
+          "matchId": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346",
           "sport": "nhl",
-          "date": "2026-12-08",
-          "kickoff": "2026-12-09T00:40:00Z",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-10T02:40:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Pittsburgh Penguins",
-            "fullName": "Pittsburgh Penguins",
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
             "crest": null
           },
           "away": {
-            "name": "Chicago Blackhawks",
-            "fullName": "Chicago Blackhawks",
+            "name": "San Jose Sharks",
+            "fullName": "San Jose Sharks",
             "crest": null
           },
           "market": "H",
-          "label": "Victoire Pittsburgh Penguins",
-          "odd": 1.66,
-          "oddOpen": 1.66,
+          "label": "Victoire Los Angeles Kings",
+          "odd": 1.7,
+          "oddOpen": 1.7,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.63,
-          "pModel": 0.57,
-          "value": 0.046,
+          "prob": 0.639,
+          "pModel": 0.62,
+          "value": 0.086,
           "confidence": 1,
           "analysis": [
-            "Pittsburgh Penguins (11-17-2, 6-8-1 à domicile) : 2,9 buts marqués, 3,7 encaissés ; 10 derniers : 4-6-0.",
-            "Chicago Blackhawks (12-17-2, 4-10-1 à l'extérieur) : 2,2 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
+            "Los Angeles Kings (12-13-2, 5-9-0 à domicile) : 2,9 buts marqués, 3,5 encaissés ; 10 derniers : 7-3-0.",
+            "San Jose Sharks (14-17-3, 6-10-2 à l'extérieur) : 2,7 buts marqués, 4,4 encaissés ; 10 derniers : 4-5-1."
           ],
           "status": "pending"
         }
       ],
-      "odd": 2.31,
-      "oddOpen": 2.31,
-      "prob": 0.495,
+      "odd": 2.86,
+      "oddOpen": 2.86,
+      "prob": 0.439,
       "status": "pending"
     },
     {
-      "id": "combo-2026-12-08-nuit-moyen",
+      "id": "combo-2026-12-09-nuit-moyen",
       "type": "combo",
       "level": "moyen",
       "universe": "nuit",
       "name": "Combiné moyen",
       "icon": "⚖️",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:07:00Z",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T00:10:00Z",
       "legs": [
         {
-          "id": "nhl_682ca3a3a3b46db5ab6ffa4da19bf056-H",
+          "id": "nhl_1d1338a5a4c07d81b0447543512eebc0-H",
           "type": "leg",
-          "matchId": "nhl_682ca3a3a3b46db5ab6ffa4da19bf056",
+          "matchId": "nhl_1d1338a5a4c07d81b0447543512eebc0",
           "sport": "nhl",
-          "date": "2026-12-08",
-          "kickoff": "2026-12-09T00:07:00Z",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-10T00:10:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Carolina Hurricanes",
-            "fullName": "Carolina Hurricanes",
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
             "crest": null
           },
           "away": {
-            "name": "New York Rangers",
-            "fullName": "New York Rangers",
+            "name": "Detroit Red Wings",
+            "fullName": "Detroit Red Wings",
             "crest": null
           },
           "market": "H",
-          "label": "Victoire Carolina Hurricanes",
-          "odd": 1.39,
-          "oddOpen": 1.39,
+          "label": "Victoire New Jersey Devils",
+          "odd": 1.68,
+          "oddOpen": 1.68,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.785,
-          "pModel": 0.773,
-          "value": 0.091,
-          "confidence": 5,
+          "prob": 0.688,
+          "pModel": 0.709,
+          "value": 0.155,
+          "confidence": 3,
           "analysis": [
-            "Carolina Hurricanes (22-4-3, 10-2-2 à domicile) : 4,0 buts marqués, 2,1 encaissés ; 10 derniers : 8-1-1.",
-            "New York Rangers (15-13-2, 4-8-1 à l'extérieur) : 2,1 buts marqués, 3,2 encaissés ; 10 derniers : 4-5-1."
+            "New Jersey Devils (23-8-0, 13-3-0 à domicile) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
+            "Detroit Red Wings (10-16-3, 5-6-2 à l'extérieur) : 2,5 buts marqués, 3,0 encaissés ; 10 derniers : 3-7-0."
           ],
           "status": "pending"
         },
         {
-          "id": "nhl_76e070f14b38ca2efb76f51e4b074571-H",
+          "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-H",
           "type": "leg",
-          "matchId": "nhl_76e070f14b38ca2efb76f51e4b074571",
+          "matchId": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346",
           "sport": "nhl",
-          "date": "2026-12-08",
-          "kickoff": "2026-12-09T00:40:00Z",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-10T02:40:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Pittsburgh Penguins",
-            "fullName": "Pittsburgh Penguins",
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
             "crest": null
           },
           "away": {
-            "name": "Chicago Blackhawks",
-            "fullName": "Chicago Blackhawks",
+            "name": "San Jose Sharks",
+            "fullName": "San Jose Sharks",
             "crest": null
           },
           "market": "H",
-          "label": "Victoire Pittsburgh Penguins",
-          "odd": 1.66,
-          "oddOpen": 1.66,
+          "label": "Victoire Los Angeles Kings",
+          "odd": 1.7,
+          "oddOpen": 1.7,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.63,
-          "pModel": 0.57,
-          "value": 0.046,
+          "prob": 0.639,
+          "pModel": 0.62,
+          "value": 0.086,
           "confidence": 1,
           "analysis": [
-            "Pittsburgh Penguins (11-17-2, 6-8-1 à domicile) : 2,9 buts marqués, 3,7 encaissés ; 10 derniers : 4-6-0.",
-            "Chicago Blackhawks (12-17-2, 4-10-1 à l'extérieur) : 2,2 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
+            "Los Angeles Kings (12-13-2, 5-9-0 à domicile) : 2,9 buts marqués, 3,5 encaissés ; 10 derniers : 7-3-0.",
+            "San Jose Sharks (14-17-3, 6-10-2 à l'extérieur) : 2,7 buts marqués, 4,4 encaissés ; 10 derniers : 4-5-1."
           ],
           "status": "pending"
         },
         {
-          "id": "nhl_ff2137dfd6aad32ac9b777e5ae5fafad-H",
+          "id": "nhl_7d0518c089c23ed9ebc53e6595221fd4-OV",
           "type": "leg",
-          "matchId": "nhl_ff2137dfd6aad32ac9b777e5ae5fafad",
+          "matchId": "nhl_7d0518c089c23ed9ebc53e6595221fd4",
           "sport": "nhl",
-          "date": "2026-12-08",
-          "kickoff": "2026-12-09T00:10:00Z",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-10T00:40:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Ottawa Senators",
-            "fullName": "Ottawa Senators",
+            "name": "Dallas Stars",
+            "fullName": "Dallas Stars",
             "crest": null
           },
           "away": {
-            "name": "Anaheim Ducks",
-            "fullName": "Anaheim Ducks",
+            "name": "Toronto Maple Leafs",
+            "fullName": "Toronto Maple Leafs",
             "crest": null
           },
-          "market": "H",
-          "label": "Victoire Ottawa Senators",
-          "odd": 1.8,
-          "oddOpen": 1.8,
-          "oddSource": "Winamax",
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.55,
+          "oddOpen": 1.55,
+          "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.615,
-          "pModel": 0.592,
-          "value": 0.106,
+          "prob": 0.577,
+          "pModel": 0.621,
+          "value": -0.106,
           "confidence": 1,
           "analysis": [
-            "Ottawa Senators (20-9-3, 10-3-2 à domicile) : 3,3 buts marqués, 2,9 encaissés ; 10 derniers : 6-3-1.",
-            "Anaheim Ducks (14-15-2, 7-8-0 à l'extérieur) : 3,5 buts marqués, 3,7 encaissés ; 10 derniers : 3-6-1."
+            "Buts attendus : 3,2 pour Dallas Stars, 3,2 pour Toronto Maple Leafs.",
+            "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
           ],
           "status": "pending"
         }
       ],
-      "odd": 4.15,
-      "oddOpen": 4.15,
-      "prob": 0.304,
+      "odd": 4.43,
+      "oddOpen": 4.43,
+      "prob": 0.253,
       "status": "pending"
     },
     {
-      "id": "combo-2026-12-08-nuit-risque",
+      "id": "combo-2026-12-09-nuit-risque",
       "type": "combo",
       "level": "risque",
       "universe": "nuit",
       "name": "Combiné risqué",
       "icon": "🔥",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:07:00Z",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-10T00:10:00Z",
       "legs": [
         {
-          "id": "nhl_682ca3a3a3b46db5ab6ffa4da19bf056-H",
+          "id": "nhl_1d1338a5a4c07d81b0447543512eebc0-H",
           "type": "leg",
-          "matchId": "nhl_682ca3a3a3b46db5ab6ffa4da19bf056",
+          "matchId": "nhl_1d1338a5a4c07d81b0447543512eebc0",
           "sport": "nhl",
-          "date": "2026-12-08",
-          "kickoff": "2026-12-09T00:07:00Z",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-10T00:10:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Carolina Hurricanes",
-            "fullName": "Carolina Hurricanes",
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
             "crest": null
           },
           "away": {
-            "name": "New York Rangers",
-            "fullName": "New York Rangers",
+            "name": "Detroit Red Wings",
+            "fullName": "Detroit Red Wings",
             "crest": null
           },
           "market": "H",
-          "label": "Victoire Carolina Hurricanes",
-          "odd": 1.39,
-          "oddOpen": 1.39,
+          "label": "Victoire New Jersey Devils",
+          "odd": 1.68,
+          "oddOpen": 1.68,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.785,
-          "pModel": 0.773,
-          "value": 0.091,
-          "confidence": 5,
+          "prob": 0.688,
+          "pModel": 0.709,
+          "value": 0.155,
+          "confidence": 3,
           "analysis": [
-            "Carolina Hurricanes (22-4-3, 10-2-2 à domicile) : 4,0 buts marqués, 2,1 encaissés ; 10 derniers : 8-1-1.",
-            "New York Rangers (15-13-2, 4-8-1 à l'extérieur) : 2,1 buts marqués, 3,2 encaissés ; 10 derniers : 4-5-1."
+            "New Jersey Devils (23-8-0, 13-3-0 à domicile) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
+            "Detroit Red Wings (10-16-3, 5-6-2 à l'extérieur) : 2,5 buts marqués, 3,0 encaissés ; 10 derniers : 3-7-0."
           ],
           "status": "pending"
         },
         {
-          "id": "nhl_a9d633ad4335af2e4abfae217304bf20-H",
+          "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-H",
           "type": "leg",
-          "matchId": "nhl_a9d633ad4335af2e4abfae217304bf20",
+          "matchId": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346",
           "sport": "nhl",
-          "date": "2026-12-08",
-          "kickoff": "2026-12-09T00:10:00Z",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-10T02:40:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Winnipeg Jets",
-            "fullName": "Winnipeg Jets",
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
             "crest": null
           },
           "away": {
-            "name": "Philadelphia Flyers",
-            "fullName": "Philadelphia Flyers",
+            "name": "San Jose Sharks",
+            "fullName": "San Jose Sharks",
             "crest": null
           },
           "market": "H",
-          "label": "Victoire Winnipeg Jets",
-          "odd": 2.2,
-          "oddOpen": 2.2,
+          "label": "Victoire Los Angeles Kings",
+          "odd": 1.7,
+          "oddOpen": 1.7,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.561,
-          "pModel": 0.588,
-          "value": 0.235,
+          "prob": 0.639,
+          "pModel": 0.62,
+          "value": 0.086,
           "confidence": 1,
           "analysis": [
-            "Winnipeg Jets (14-13-5, 7-6-2 à domicile) : 3,0 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
-            "Philadelphia Flyers (10-16-6, 5-9-3 à l'extérieur) : 2,4 buts marqués, 3,3 encaissés ; 10 derniers : 4-6-0."
+            "Los Angeles Kings (12-13-2, 5-9-0 à domicile) : 2,9 buts marqués, 3,5 encaissés ; 10 derniers : 7-3-0.",
+            "San Jose Sharks (14-17-3, 6-10-2 à l'extérieur) : 2,7 buts marqués, 4,4 encaissés ; 10 derniers : 4-5-1."
           ],
           "status": "pending"
         },
         {
-          "id": "nhl_443f8097c737c5ca213de8f2bca0ff15-A",
+          "id": "nhl_7d0518c089c23ed9ebc53e6595221fd4-A",
           "type": "leg",
-          "matchId": "nhl_443f8097c737c5ca213de8f2bca0ff15",
+          "matchId": "nhl_7d0518c089c23ed9ebc53e6595221fd4",
           "sport": "nhl",
-          "date": "2026-12-08",
-          "kickoff": "2026-12-09T00:09:00Z",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-10T00:40:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Montréal Canadiens",
-            "fullName": "Montréal Canadiens",
+            "name": "Dallas Stars",
+            "fullName": "Dallas Stars",
             "crest": null
           },
           "away": {
-            "name": "Vegas Golden Knights",
-            "fullName": "Vegas Golden Knights",
+            "name": "Toronto Maple Leafs",
+            "fullName": "Toronto Maple Leafs",
             "crest": null
           },
           "market": "A",
-          "label": "Victoire Vegas Golden Knights",
-          "odd": 2.3,
-          "oddOpen": 2.3,
+          "label": "Victoire Toronto Maple Leafs",
+          "odd": 3.05,
+          "oddOpen": 3.05,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.552,
-          "pModel": 0.602,
-          "value": 0.271,
+          "prob": 0.433,
+          "pModel": 0.497,
+          "value": 0.32,
           "confidence": 1,
           "analysis": [
-            "Vegas Golden Knights (18-7-6, 8-3-3 à l'extérieur) : 3,1 buts marqués, 2,9 encaissés ; 10 derniers : 5-2-3.",
-            "Montréal Canadiens (15-11-5, 6-7-3 à domicile) : 2,8 buts marqués, 3,3 encaissés ; 10 derniers : 3-6-1."
+            "Toronto Maple Leafs (11-15-5, 6-4-3 à l'extérieur) : 3,9 buts marqués, 3,4 encaissés ; 10 derniers : 3-4-3.",
+            "Dallas Stars (18-9-2, 10-6-0 à domicile) : 2,8 buts marqués, 2,8 encaissés ; 10 derniers : 7-3-0."
           ],
           "status": "pending"
         }
       ],
-      "odd": 7.03,
-      "oddOpen": 7.03,
-      "prob": 0.243,
+      "odd": 8.71,
+      "oddOpen": 8.71,
+      "prob": 0.19,
       "status": "pending"
     }
   ],
   "others": [
     {
-      "id": "575421-X2",
+      "id": "575322-1X",
       "type": "option",
-      "matchId": 575421,
-      "date": "2026-12-08",
-      "kickoff": "2026-12-08T20:00:00Z",
+      "matchId": 575322,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
       "competition": "CL",
       "competitionName": "Ligue des champions",
       "home": {
-        "name": "PAE AEK",
-        "fullName": "PAE AEK",
-        "crest": "https://crests.football-data.org/1899.png"
+        "name": "Stuttgart",
+        "fullName": "VfB Stuttgart",
+        "crest": "https://crests.football-data.org/10.png"
       },
       "away": {
-        "name": "Galatasaray",
-        "fullName": "Galatasaray SK",
-        "crest": "https://crests.football-data.org/610.png"
+        "name": "Lille",
+        "fullName": "Lille OSC",
+        "crest": "https://crests.football-data.org/521.png"
       },
-      "market": "X2",
-      "label": "Nul ou Galatasaray",
-      "odd": 1.5,
-      "oddOpen": 1.51,
+      "market": "1X",
+      "label": "Stuttgart ou nul",
+      "odd": 1.24,
+      "oddOpen": 1.24,
       "oddSource": "Winamax",
       "oddApprox": true,
-      "prob": 0.677,
+      "prob": 0.771,
+      "pModel": 0.809,
+      "value": -0.044,
+      "confidence": 4,
+      "analysis": [
+        "Stuttgart (19e) : 1 victoire sur ses 5 derniers matchs.",
+        "Lille (30e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575290-X2",
+      "type": "option",
+      "matchId": 575290,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "PSV",
+        "fullName": "PSV",
+        "crest": "https://crests.football-data.org/674.png"
+      },
+      "away": {
+        "name": "Atleti",
+        "fullName": "Club Atlético de Madrid",
+        "crest": "https://crests.football-data.org/78.png"
+      },
+      "market": "X2",
+      "label": "Nul ou Atleti",
+      "odd": 1.22,
+      "oddOpen": 1.22,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.717,
+      "pModel": 0.698,
+      "value": -0.125,
+      "confidence": 3,
+      "analysis": [
+        "Atleti (20e) : 3 victoires sur ses 5 derniers matchs.",
+        "PSV (31e) : 4 victoires sur ses 5 derniers matchs ; Atleti a gagné 1 des 1 derniers face-à-face."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "575286-1X",
+      "type": "option",
+      "matchId": 575286,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
+      "home": {
+        "name": "Dortmund",
+        "fullName": "Borussia Dortmund",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "name": "Inter",
+        "fullName": "FC Internazionale Milano",
+        "crest": "https://crests.football-data.org/108.png"
+      },
+      "market": "1X",
+      "label": "Dortmund ou nul",
+      "odd": 1.44,
+      "oddOpen": 1.44,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.647,
+      "pModel": 0.66,
+      "value": -0.069,
       "confidence": 2,
       "analysis": [
-        "Galatasaray (14e) : 3 victoires sur ses 5 derniers matchs.",
-        "PAE AEK (31e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
-      ],
-      "status": "won",
-      "oddUpdatedAt": "2026-12-08T17:05:55.448Z",
-      "score": "3-3"
-    },
-    {
-      "id": "nhl_ff2137dfd6aad32ac9b777e5ae5fafad-H",
-      "type": "option",
-      "matchId": "nhl_ff2137dfd6aad32ac9b777e5ae5fafad",
-      "sport": "nhl",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:10:00Z",
-      "competition": "NHL",
-      "competitionName": "NHL",
-      "home": {
-        "name": "Ottawa Senators",
-        "fullName": "Ottawa Senators",
-        "crest": null
-      },
-      "away": {
-        "name": "Anaheim Ducks",
-        "fullName": "Anaheim Ducks",
-        "crest": null
-      },
-      "market": "H",
-      "label": "Victoire Ottawa Senators",
-      "odd": 1.8,
-      "oddOpen": 1.8,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.615,
-      "pModel": 0.592,
-      "value": 0.106,
-      "confidence": 1,
-      "analysis": [
-        "Ottawa Senators (20-9-3, 10-3-2 à domicile) : 3,3 buts marqués, 2,9 encaissés ; 10 derniers : 6-3-1.",
-        "Anaheim Ducks (14-15-2, 7-8-0 à l'extérieur) : 3,5 buts marqués, 3,7 encaissés ; 10 derniers : 3-6-1."
+        "Dortmund (11e) : 3 victoires sur ses 5 derniers matchs.",
+        "Inter (13e) : 3 victoires sur ses 5 derniers matchs ; Dortmund a gagné 0 des 1 derniers face-à-face."
       ],
       "status": "pending"
     },
     {
-      "id": "nhl_5af846c4533434d95cd21fcf1cd0956d-A",
+      "id": "575280-1X",
       "type": "option",
-      "matchId": "nhl_5af846c4533434d95cd21fcf1cd0956d",
-      "sport": "nhl",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T01:10:00Z",
-      "competition": "NHL",
-      "competitionName": "NHL",
+      "matchId": 575280,
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "competition": "CL",
+      "competitionName": "Ligue des champions",
       "home": {
-        "name": "Calgary Flames",
-        "fullName": "Calgary Flames",
-        "crest": null
+        "name": "Arsenal",
+        "fullName": "Arsenal FC",
+        "crest": "https://crests.football-data.org/57.png"
       },
       "away": {
-        "name": "Nashville Predators",
-        "fullName": "Nashville Predators",
-        "crest": null
+        "name": "Real Madrid",
+        "fullName": "Real Madrid CF",
+        "crest": "https://crests.football-data.org/86.png"
       },
-      "market": "A",
-      "label": "Victoire Nashville Predators",
-      "odd": 2,
-      "oddOpen": 2,
+      "market": "1X",
+      "label": "Arsenal ou nul",
+      "odd": 1.38,
+      "oddOpen": 1.38,
       "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.585,
-      "pModel": 0.59,
-      "value": 0.169,
+      "oddApprox": true,
+      "prob": 0.634,
+      "pModel": 0.608,
+      "value": -0.125,
       "confidence": 1,
       "analysis": [
-        "Nashville Predators (15-8-7, 7-3-4 à l'extérieur) : 2,9 buts marqués, 3,1 encaissés ; 10 derniers : 4-4-2.",
-        "Calgary Flames (12-17-2, 6-8-1 à domicile) : 2,7 buts marqués, 3,9 encaissés ; 10 derniers : 3-6-1."
-      ],
-      "status": "pending"
-    },
-    {
-      "id": "nhl_a9d633ad4335af2e4abfae217304bf20-H",
-      "type": "option",
-      "matchId": "nhl_a9d633ad4335af2e4abfae217304bf20",
-      "sport": "nhl",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:10:00Z",
-      "competition": "NHL",
-      "competitionName": "NHL",
-      "home": {
-        "name": "Winnipeg Jets",
-        "fullName": "Winnipeg Jets",
-        "crest": null
-      },
-      "away": {
-        "name": "Philadelphia Flyers",
-        "fullName": "Philadelphia Flyers",
-        "crest": null
-      },
-      "market": "H",
-      "label": "Victoire Winnipeg Jets",
-      "odd": 2.2,
-      "oddOpen": 2.2,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.561,
-      "pModel": 0.588,
-      "value": 0.235,
-      "confidence": 1,
-      "analysis": [
-        "Winnipeg Jets (14-13-5, 7-6-2 à domicile) : 3,0 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
-        "Philadelphia Flyers (10-16-6, 5-9-3 à l'extérieur) : 2,4 buts marqués, 3,3 encaissés ; 10 derniers : 4-6-0."
-      ],
-      "status": "pending"
-    },
-    {
-      "id": "nba_d227a4aed470de9d15141e0e5fd3191e-A",
-      "type": "option",
-      "matchId": "nba_d227a4aed470de9d15141e0e5fd3191e",
-      "sport": "nba",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:10:00Z",
-      "competition": "NBA",
-      "competitionName": "NBA",
-      "home": {
-        "name": "Atlanta Hawks",
-        "fullName": "Atlanta Hawks",
-        "crest": null
-      },
-      "away": {
-        "name": "Boston Celtics",
-        "fullName": "Boston Celtics",
-        "crest": null
-      },
-      "market": "A",
-      "label": "Victoire Boston Celtics",
-      "odd": 1.46,
-      "oddOpen": 1.46,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.553,
-      "pModel": 0.469,
-      "value": -0.193,
-      "confidence": 1,
-      "analysis": [
-        "Boston Celtics (15-8, 8-6 à l'extérieur) : 111,3 pts marqués, 103,0 encaissés par match ; 10 derniers : 4-6.",
-        "Atlanta Hawks (14-8, 6-4 à domicile) : 115,0 pts marqués, 111,6 encaissés par match ; 10 derniers : 7-3."
-      ],
-      "status": "pending"
-    },
-    {
-      "id": "nhl_443f8097c737c5ca213de8f2bca0ff15-A",
-      "type": "option",
-      "matchId": "nhl_443f8097c737c5ca213de8f2bca0ff15",
-      "sport": "nhl",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:09:00Z",
-      "competition": "NHL",
-      "competitionName": "NHL",
-      "home": {
-        "name": "Montréal Canadiens",
-        "fullName": "Montréal Canadiens",
-        "crest": null
-      },
-      "away": {
-        "name": "Vegas Golden Knights",
-        "fullName": "Vegas Golden Knights",
-        "crest": null
-      },
-      "market": "A",
-      "label": "Victoire Vegas Golden Knights",
-      "odd": 2.3,
-      "oddOpen": 2.3,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.552,
-      "pModel": 0.602,
-      "value": 0.271,
-      "confidence": 1,
-      "analysis": [
-        "Vegas Golden Knights (18-7-6, 8-3-3 à l'extérieur) : 3,1 buts marqués, 2,9 encaissés ; 10 derniers : 5-2-3.",
-        "Montréal Canadiens (15-11-5, 6-7-3 à domicile) : 2,8 buts marqués, 3,3 encaissés ; 10 derniers : 3-6-1."
+        "Arsenal (7e) : 0 victoire sur ses 5 derniers matchs.",
+        "Real Madrid (2e) : 3 victoires sur ses 5 derniers matchs ; Arsenal a gagné 2 des 2 derniers face-à-face."
       ],
       "status": "pending"
     }
   ],
-  "updatedAt": "2026-12-08T22:47:44.930Z",
-  "oddsUpdatedAt": "2026-12-08T17:05:55.450Z",
   "counts": {
-    "europe": 9,
-    "nuit": 12
-  }
+    "europe": 10,
+    "nuit": 3
+  },
+  "updatedAt": "2026-12-09T07:32:32.492Z"
 }
