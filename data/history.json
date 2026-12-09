@@ -447,7 +447,8 @@
         "Rayo Vallecano encaisse 0,6 et Athletic 1,4 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 2,6 buts ; 3/5 face-à-face à 2 buts ou moins."
       ],
-      "status": "pending"
+      "status": "lost",
+      "score": "0-5"
     },
     {
       "type": "safe",
@@ -481,7 +482,8 @@
         "LASK marque 2,0 et Fenerbahçe 1,4 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,8 buts."
       ],
-      "status": "pending"
+      "status": "won",
+      "score": "2-2"
     },
     {
       "type": "safe",
@@ -515,7 +517,8 @@
         "Sl. Bratislava encaisse 3,8 et Shaktar 1,0 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 2,6 buts."
       ],
-      "status": "pending"
+      "status": "won",
+      "score": "0-3"
     },
     {
       "type": "safe",
@@ -653,8 +656,9 @@
         "LASK (26e) : 2 victoires sur ses 5 derniers matchs.",
         "Fenerbahçe (18e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-09T17:24:46.116Z"
+      "status": "lost",
+      "oddUpdatedAt": "2026-12-09T17:24:46.116Z",
+      "score": "2-2"
     },
     {
       "type": "grosse",
@@ -834,34 +838,34 @@
   ],
   "stats": {
     "safe": {
-      "total": 7,
-      "won": 7,
-      "lost": 0,
-      "rate": 1,
-      "profit": 2.6,
-      "roi": 0.371
+      "total": 10,
+      "won": 9,
+      "lost": 1,
+      "rate": 0.9,
+      "profit": 2.18,
+      "roi": 0.218
     },
     "grosse": {
-      "total": 4,
+      "total": 5,
       "won": 1,
-      "lost": 3,
-      "rate": 0.25,
-      "profit": -1.15,
-      "roi": -0.287
+      "lost": 4,
+      "rate": 0.2,
+      "profit": -2.15,
+      "roi": -0.43
     },
     "combo": {
-      "total": 6,
+      "total": 7,
       "won": 5,
-      "lost": 1,
-      "rate": 0.833,
-      "profit": 12.2,
-      "roi": 2.033
+      "lost": 2,
+      "rate": 0.714,
+      "profit": 11.2,
+      "roi": 1.6
     },
     "all": {
-      "profit": 13.65
+      "profit": 11.23
     }
   },
-  "updatedAt": "2026-12-09T17:24:46.196Z",
+  "updatedAt": "2026-12-09T22:30:19.835Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -1590,8 +1594,9 @@
             "LASK (26e) : 2 victoires sur ses 5 derniers matchs.",
             "Fenerbahçe (18e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-09T17:24:46.118Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-09T17:24:46.118Z",
+          "score": "2-2"
         }
       ],
       "odd": 2.42,
@@ -1797,8 +1802,9 @@
             "Dortmund encaisse 0,8 et Inter 1,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 2,9 buts ; 1/1 face-à-face à 2 buts ou moins."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-09T17:24:46.119Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-09T17:24:46.119Z",
+          "score": "2-1"
         },
         {
           "id": "575322-1",
@@ -1832,14 +1838,15 @@
             "Stuttgart (19e) : 1 victoire sur ses 5 derniers matchs.",
             "Lille (30e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-09T17:24:46.120Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-09T17:24:46.120Z",
+          "score": "0-1"
         }
       ],
       "odd": 6.94,
       "oddOpen": 7.08,
       "prob": 0.12,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-09-nuit-safe",
