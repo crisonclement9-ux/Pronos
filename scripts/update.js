@@ -271,7 +271,7 @@ function bookProbs(all) {
 function displayOdd(key, odds, p) {
   const m = MARKETS[key];
   const main = odds && odds.main && m.get(odds.main);
-  if (main) return { odd: round(main, 2), oddSource: 'Winamax', oddApprox: !!m.derived };
+  if (main) return { odd: round(m.derived ? main * 0.97 : main, 2), oddSource: 'Winamax', oddApprox: !!m.derived }; // double chance calculée depuis les cotes Winamax, -3 % par prudence
   const avg = odds && odds.all && m.get(odds.all);
   if (avg) return { odd: round(avg, 2), oddSource: 'Moyenne FR', oddApprox: !!m.derived };
   return { odd: round(0.95 / p, 2), oddSource: 'Estimée', oddApprox: true };
@@ -761,7 +761,7 @@ function selectSafe(all) {
   const best = [];
   for (const { cands } of all) {
     const c = cands
-      .filter((x) => SAFE_MARKETS.includes(x.key) && x.odd >= CONFIG.minOdd && x.pFinal >= CONFIG.minProb)
+      .filter((x) => SAFE_MARKETS.includes(x.key) && x.oddSource === 'Winamax' && x.odd >= CONFIG.minOdd && x.pFinal >= CONFIG.minProb)
       .sort((a, b) => b.pFinal - a.pFinal)[0];
     if (c) best.push(c);
   }
@@ -827,7 +827,7 @@ function selectCombos(all, today, universe = 'europe') {
     // Jusqu'à 3 sélections par match (pour avoir des cotes variées), sur les 12 matchs les plus fiables
     const byMatch = {};
     // Chaque match ne sert que dans UN seul combiné : si une sélection perd, elle ne fait pas tomber les autres combinés
-    for (const c of cands.filter((x) => x.pFinal >= L.minProb && !usedMatches.has(x.matchId))) (byMatch[c.matchId] = byMatch[c.matchId] || []).push(c);
+    for (const c of cands.filter((x) => x.pFinal >= L.minProb && !usedMatches.has(x.matchId) && (L.level !== 'safe' || x.oddSource === 'Winamax'))) (byMatch[c.matchId] = byMatch[c.matchId] || []).push(c);
     const pool = Object.values(byMatch)
       .map((list) => list.sort((a, b) => b.pFinal - a.pFinal).slice(0, 3))
       .sort((a, b) => b[0].pFinal - a[0].pFinal).slice(0, 12).flat();
