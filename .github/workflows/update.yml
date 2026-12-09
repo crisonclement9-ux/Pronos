@@ -37,7 +37,7 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          MODE: ${{ inputs.mode || ((github.event.schedule == '45 22 * * *' || github.event.schedule == '30 23 * * *') && 'resolve' || (github.event.schedule == '0 16 * * *' && 'odds' || 'full'))) }}
+          MODE: ${{ inputs.mode || ((github.event.schedule == '45 22 * * *' || github.event.schedule == '30 23 * * *') && 'resolve' || (github.event.schedule == '0 16 * * *' && 'odds' || 'full')) }}
         run: node scripts/update.js
       - name: Enregistrer les données (le site se met à jour tout seul)
         run: |
