@@ -531,45 +531,11 @@
             "Fenerbahçe (18e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
           "status": "pending"
-        },
-        {
-          "id": "575286-1X",
-          "type": "leg",
-          "matchId": 575286,
-          "date": "2026-12-09",
-          "kickoff": "2026-12-09T20:00:00Z",
-          "competition": "CL",
-          "competitionName": "Ligue des champions",
-          "home": {
-            "name": "Dortmund",
-            "fullName": "Borussia Dortmund",
-            "crest": "https://crests.football-data.org/4.png"
-          },
-          "away": {
-            "name": "Inter",
-            "fullName": "FC Internazionale Milano",
-            "crest": "https://crests.football-data.org/108.png"
-          },
-          "market": "1X",
-          "label": "Dortmund ou nul",
-          "odd": 1.44,
-          "oddOpen": 1.44,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.647,
-          "pModel": 0.66,
-          "value": -0.069,
-          "confidence": 2,
-          "analysis": [
-            "Dortmund (11e) : 3 victoires sur ses 5 derniers matchs.",
-            "Inter (13e) : 3 victoires sur ses 5 derniers matchs ; Dortmund a gagné 0 des 1 derniers face-à-face."
-          ],
-          "status": "pending"
         }
       ],
-      "odd": 3.57,
-      "oddOpen": 3.57,
-      "prob": 0.287,
+      "odd": 2.48,
+      "oddOpen": 2.48,
+      "prob": 0.444,
       "status": "pending"
     },
     {
@@ -1280,5 +1246,5 @@
     "europe": 10,
     "nuit": 3
   },
-  "updatedAt": "2026-12-09T08:12:32.619Z"
+  "updatedAt": "2026-12-09T08:17:25.802Z"
 }
