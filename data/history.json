@@ -381,8 +381,8 @@
       "score": "1-5"
     },
     {
-      "id": "575422-O25",
       "type": "safe",
+      "id": "575422-O25",
       "matchId": 575422,
       "date": "2026-12-09",
       "kickoff": "2026-12-09T17:45:00Z",
@@ -415,8 +415,8 @@
       "status": "pending"
     },
     {
-      "id": "564698-U35",
       "type": "safe",
+      "id": "564698-U35",
       "matchId": 564698,
       "date": "2026-12-09",
       "kickoff": "2026-12-09T19:00:00Z",
@@ -449,8 +449,8 @@
       "status": "pending"
     },
     {
-      "id": "575317-O25",
       "type": "safe",
+      "id": "575317-O25",
       "matchId": 575317,
       "date": "2026-12-09",
       "kickoff": "2026-12-09T20:00:00Z",
@@ -483,8 +483,8 @@
       "status": "pending"
     },
     {
-      "id": "575423-U35",
       "type": "safe",
+      "id": "575423-U35",
       "matchId": 575423,
       "date": "2026-12-09",
       "kickoff": "2026-12-09T17:45:00Z",
@@ -517,8 +517,8 @@
       "status": "pending"
     },
     {
-      "id": "575295-BTTS",
       "type": "safe",
+      "id": "575295-BTTS",
       "matchId": 575295,
       "date": "2026-12-09",
       "kickoff": "2026-12-09T20:00:00Z",
@@ -551,8 +551,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_1d1338a5a4c07d81b0447543512eebc0-H",
       "type": "safe",
+      "id": "nhl_1d1338a5a4c07d81b0447543512eebc0-H",
       "matchId": "nhl_1d1338a5a4c07d81b0447543512eebc0",
       "sport": "nhl",
       "date": "2026-12-09",
@@ -586,8 +586,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-H",
       "type": "safe",
+      "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-H",
       "matchId": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346",
       "sport": "nhl",
       "date": "2026-12-09",
@@ -621,8 +621,8 @@
       "status": "pending"
     },
     {
-      "id": "575317-1",
       "type": "grosse",
+      "id": "575317-1",
       "matchId": 575317,
       "date": "2026-12-09",
       "kickoff": "2026-12-09T20:00:00Z",
@@ -655,8 +655,8 @@
       "status": "pending"
     },
     {
-      "id": "575315-2",
       "type": "grosse",
+      "id": "575315-2",
       "matchId": 575315,
       "date": "2026-12-09",
       "kickoff": "2026-12-09T20:00:00Z",
@@ -689,8 +689,8 @@
       "status": "pending"
     },
     {
-      "id": "575422-2",
       "type": "grosse",
+      "id": "575422-2",
       "matchId": 575422,
       "date": "2026-12-09",
       "kickoff": "2026-12-09T17:45:00Z",
@@ -723,8 +723,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_7d0518c089c23ed9ebc53e6595221fd4-A",
       "type": "grosse",
+      "id": "nhl_7d0518c089c23ed9ebc53e6595221fd4-A",
       "matchId": "nhl_7d0518c089c23ed9ebc53e6595221fd4",
       "sport": "nhl",
       "date": "2026-12-09",
@@ -758,8 +758,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-A",
       "type": "grosse",
+      "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-A",
       "matchId": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346",
       "sport": "nhl",
       "date": "2026-12-09",
@@ -793,8 +793,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_1d1338a5a4c07d81b0447543512eebc0-A",
       "type": "grosse",
+      "id": "nhl_1d1338a5a4c07d81b0447543512eebc0-A",
       "matchId": "nhl_1d1338a5a4c07d81b0447543512eebc0",
       "sport": "nhl",
       "date": "2026-12-09",
@@ -857,7 +857,7 @@
       "profit": 13.65
     }
   },
-  "updatedAt": "2026-12-09T07:32:32.493Z",
+  "updatedAt": "2026-12-09T08:12:32.620Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -1588,43 +1588,43 @@
           "status": "pending"
         },
         {
-          "id": "575315-X2",
+          "id": "575286-1X",
           "type": "leg",
-          "matchId": 575315,
+          "matchId": 575286,
           "date": "2026-12-09",
           "kickoff": "2026-12-09T20:00:00Z",
           "competition": "CL",
           "competitionName": "Ligue des champions",
           "home": {
-            "name": "RC Lens",
-            "fullName": "Racing Club de Lens",
-            "crest": "https://crests.football-data.org/546.png"
+            "name": "Dortmund",
+            "fullName": "Borussia Dortmund",
+            "crest": "https://crests.football-data.org/4.png"
           },
           "away": {
-            "name": "Bodø/Glimt",
-            "fullName": "FK Bodø/Glimt",
-            "crest": "https://crests.football-data.org/5721.png"
+            "name": "Inter",
+            "fullName": "FC Internazionale Milano",
+            "crest": "https://crests.football-data.org/108.png"
           },
-          "market": "X2",
-          "label": "Nul ou Bodø/Glimt",
-          "odd": 1.5,
-          "oddOpen": 1.5,
+          "market": "1X",
+          "label": "Dortmund ou nul",
+          "odd": 1.44,
+          "oddOpen": 1.44,
           "oddSource": "Winamax",
           "oddApprox": true,
-          "prob": 0.662,
-          "pModel": 0.727,
-          "value": -0.007,
+          "prob": 0.647,
+          "pModel": 0.66,
+          "value": -0.069,
           "confidence": 2,
           "analysis": [
-            "Bodø/Glimt (24e) : 2 victoires sur ses 5 derniers matchs.",
-            "RC Lens (35e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+            "Dortmund (11e) : 3 victoires sur ses 5 derniers matchs.",
+            "Inter (13e) : 3 victoires sur ses 5 derniers matchs ; Dortmund a gagné 0 des 1 derniers face-à-face."
           ],
           "status": "pending"
         }
       ],
-      "odd": 3.72,
-      "oddOpen": 3.72,
-      "prob": 0.294,
+      "odd": 3.57,
+      "oddOpen": 3.57,
+      "prob": 0.287,
       "status": "pending"
     },
     {
@@ -1710,7 +1710,7 @@
       ],
       "odd": 2.86,
       "oddOpen": 2.86,
-      "prob": 0.439,
+      "prob": 0.44,
       "status": "pending"
     },
     {
@@ -1832,7 +1832,7 @@
       ],
       "odd": 4.43,
       "oddOpen": 4.43,
-      "prob": 0.253,
+      "prob": 0.254,
       "status": "pending"
     },
     {
@@ -1954,6 +1954,242 @@
       "odd": 8.71,
       "oddOpen": 8.71,
       "prob": 0.19,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-09-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "europe",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "legs": [
+        {
+          "id": "575290-U35",
+          "type": "leg",
+          "matchId": 575290,
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "PSV",
+            "fullName": "PSV",
+            "crest": "https://crests.football-data.org/674.png"
+          },
+          "away": {
+            "name": "Atleti",
+            "fullName": "Club Atlético de Madrid",
+            "crest": "https://crests.football-data.org/78.png"
+          },
+          "market": "U35",
+          "label": "Moins de 3,5 buts",
+          "odd": 1.62,
+          "oddOpen": 1.62,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.666,
+          "pModel": 0.789,
+          "value": 0.08,
+          "confidence": 2,
+          "analysis": [
+            "PSV encaisse 1,8 et Atleti 2,0 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 2,4 buts ; 0/1 face-à-face à 2 buts ou moins."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "575317-1X",
+          "type": "leg",
+          "matchId": 575317,
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "LASK",
+            "fullName": "LASK Linz",
+            "crest": "https://crests.football-data.org/2016.png"
+          },
+          "away": {
+            "name": "Fenerbahçe",
+            "fullName": "Fenerbahçe SK",
+            "crest": "https://crests.football-data.org/613.png"
+          },
+          "market": "1X",
+          "label": "LASK ou nul",
+          "odd": 1.53,
+          "oddOpen": 1.53,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.666,
+          "pModel": 0.748,
+          "value": 0.019,
+          "confidence": 2,
+          "analysis": [
+            "LASK (26e) : 2 victoires sur ses 5 derniers matchs.",
+            "Fenerbahçe (18e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "575315-X2",
+          "type": "leg",
+          "matchId": 575315,
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "RC Lens",
+            "fullName": "Racing Club de Lens",
+            "crest": "https://crests.football-data.org/546.png"
+          },
+          "away": {
+            "name": "Bodø/Glimt",
+            "fullName": "FK Bodø/Glimt",
+            "crest": "https://crests.football-data.org/5721.png"
+          },
+          "market": "X2",
+          "label": "Nul ou Bodø/Glimt",
+          "odd": 1.5,
+          "oddOpen": 1.5,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.662,
+          "pModel": 0.727,
+          "value": -0.007,
+          "confidence": 2,
+          "analysis": [
+            "Bodø/Glimt (24e) : 2 victoires sur ses 5 derniers matchs.",
+            "RC Lens (35e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 3.72,
+      "oddOpen": 3.72,
+      "prob": 0.294,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-09-risque",
+      "type": "combo",
+      "level": "risque",
+      "universe": "europe",
+      "name": "Combiné risqué",
+      "icon": "🔥",
+      "date": "2026-12-09",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "legs": [
+        {
+          "id": "575290-U35",
+          "type": "leg",
+          "matchId": 575290,
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "PSV",
+            "fullName": "PSV",
+            "crest": "https://crests.football-data.org/674.png"
+          },
+          "away": {
+            "name": "Atleti",
+            "fullName": "Club Atlético de Madrid",
+            "crest": "https://crests.football-data.org/78.png"
+          },
+          "market": "U35",
+          "label": "Moins de 3,5 buts",
+          "odd": 1.62,
+          "oddOpen": 1.62,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.666,
+          "pModel": 0.789,
+          "value": 0.08,
+          "confidence": 2,
+          "analysis": [
+            "PSV encaisse 1,8 et Atleti 2,0 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 2,4 buts ; 0/1 face-à-face à 2 buts ou moins."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "575317-1",
+          "type": "leg",
+          "matchId": 575317,
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "LASK",
+            "fullName": "LASK Linz",
+            "crest": "https://crests.football-data.org/2016.png"
+          },
+          "away": {
+            "name": "Fenerbahçe",
+            "fullName": "Fenerbahçe SK",
+            "crest": "https://crests.football-data.org/613.png"
+          },
+          "market": "1",
+          "label": "Victoire LASK",
+          "odd": 2.65,
+          "oddOpen": 2.65,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.442,
+          "pModel": 0.549,
+          "value": 0.17,
+          "confidence": 1,
+          "analysis": [
+            "LASK (26e) : 2 victoires sur ses 5 derniers matchs.",
+            "Fenerbahçe (18e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "575315-2",
+          "type": "leg",
+          "matchId": 575315,
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00Z",
+          "competition": "CL",
+          "competitionName": "Ligue des champions",
+          "home": {
+            "name": "RC Lens",
+            "fullName": "Racing Club de Lens",
+            "crest": "https://crests.football-data.org/546.png"
+          },
+          "away": {
+            "name": "Bodø/Glimt",
+            "fullName": "FK Bodø/Glimt",
+            "crest": "https://crests.football-data.org/5721.png"
+          },
+          "market": "2",
+          "label": "Victoire Bodø/Glimt",
+          "odd": 2.5,
+          "oddOpen": 2.5,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.432,
+          "pModel": 0.512,
+          "value": 0.08,
+          "confidence": 1,
+          "analysis": [
+            "Bodø/Glimt (24e) : 2 victoires sur ses 5 derniers matchs.",
+            "RC Lens (35e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 10.73,
+      "oddOpen": 10.73,
+      "prob": 0.127,
       "status": "pending"
     }
   ]
