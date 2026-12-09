@@ -126,9 +126,9 @@ function pickCard(p, i, hot = false) {
   <article class="pick ${p.status} ${hot ? 'hot' : ''}" style="animation-delay:${i * 70}ms">
     ${head(p)}
     <div class="teams">
-      <div class="team">${crest(p.home.crest)}<span>${esc(p.home.name)}</span></div>
+      <div class="team ${PICK_SIDE[p.market] === 'home' ? 'picked' : ''}">${crest(p.home.crest)}<span>${esc(p.home.name)}</span></div>
       ${finished && p.score ? `<span class="score">${esc(p.score)}</span>` : '<span class="vs">VS</span>'}
-      <div class="team away"><span>${esc(p.away.name)}</span>${crest(p.away.crest)}</div>
+      <div class="team away ${PICK_SIDE[p.market] === 'away' ? 'picked' : ''}"><span>${esc(p.away.name)}</span>${crest(p.away.crest)}</div>
     </div>
     <div class="bet"><span class="pick-label">${esc(p.label)}${valueBadge(p)}</span>${oddHTML(p)}</div>
     ${hot
@@ -138,10 +138,18 @@ function pickCard(p, i, hot = false) {
   </article>`;
 }
 
+// Équipe choisie par le pari (pour la mettre en évidence)
+const PICK_SIDE = { '1': 'home', 'H': 'home', '1X': 'home', '2': 'away', 'A': 'away', 'X2': 'away' };
+function matchHTML(p) {
+  const side = PICK_SIDE[p.market];
+  const t = (who) => (side === who ? `<b class="picked">${esc(p[who].name)}</b>` : esc(p[who].name));
+  return `${t('home')} – ${t('away')}`;
+}
+
 // ----------------------------- Partage d'un combiné -----------------------------
 function comboText(title, legs, odd, stake) {
   const lines = [`⚽ ${title} — cote ${fmt(odd)}`];
-  for (const l of legs) lines.push(`• ${l.home.name} – ${l.away.name} : ${l.label} @${fmt(l.odd)}`);
+  for (const l of legs) lines.push(`✅ ${l.label} @${fmt(l.odd)}  (${l.home.name} – ${l.away.name})`);
   if (stake) lines.push(`Mise ${eur(stake)} → gain possible ${eur(stake * odd)}`);
   lines.push(`👉 ${SITE_URL}`, '18+ · Jouer comporte des risques');
   return lines.join('\n');
@@ -168,9 +176,9 @@ function comboCard(c, i) {
     <div class="combo-legs">
       ${c.legs.map((l) => `
         <div class="leg ${l.status}">
-          <span class="m">${esc(l.home.name)} – ${esc(l.away.name)}</span>
+          <span class="m pick-first">${esc(l.label)}</span>
           <span class="o">${l.status !== 'pending' ? `<span class="dot ${l.status}"></span>` : ''}${oddHTML(l, false)}</span>
-          <span class="l">${esc(l.label)} · ${l.score ? esc(l.score) : hour(l.kickoff)}</span>
+          <span class="l">${matchHTML(l)} · ${l.score ? esc(l.score) : hour(l.kickoff)}</span>
         </div>`).join('')}
     </div>
     <div class="bet"><span class="pick-label">Cote totale</span>${oddHTML(c, false)}</div>
@@ -264,9 +272,9 @@ function renderBuilder() {
       const sameMatch = !on && takenMatches.has(o.matchId);
       return `<div class="opt ${on ? 'on' : ''} ${off ? 'off' : ''}" data-id="${esc(o.id)}">
         <span class="box">${on ? '✓' : ''}</span>
-        <span class="m">${esc(o.home.name)} – ${esc(o.away.name)}</span>
+        <span class="m pick-first">${esc(o.label)}</span>
         <span class="o"><b>${o.oddApprox ? '≈' : ''}${fmt(o.odd)}</b><span class="src">${esc(o.oddSource || '')}</span></span>
-        <span class="l">${esc(o.label)} · ${off ? (o.status && o.status !== 'pending' ? STATUS[o.status] : 'commencé') : hour(o.kickoff)} · ${pct(o.prob)}${valueBadge(o)}${sameMatch ? ' · remplace ton choix sur ce match' : ''}</span>
+        <span class="l">${matchHTML(o)} · ${off ? (o.status && o.status !== 'pending' ? STATUS[o.status] : 'commencé') : hour(o.kickoff)} · ${pct(o.prob)}${valueBadge(o)}${sameMatch ? ' · remplace ton choix sur ce match' : ''}</span>
       </div>`;
     }).join('');
   }).join('');
@@ -480,7 +488,7 @@ function historyRow(p) {
     </div>`;
   }
   return `<div class="row">
-    <div class="match"><span class="tag ${p.type}">${p.type === 'grosse' ? 'GROSSE' : 'SAFE'}</span>${esc(p.home.name)} – ${esc(p.away.name)}</div>
+    <div class="match"><span class="tag ${p.type}">${p.type === 'grosse' ? 'GROSSE' : 'SAFE'}</span>${matchHTML(p)}</div>
     <div class="right"><span class="badge ${p.status}">${STATUS[p.status]}</span><b>${fmt(p.odd)}</b>${res}</div>
     <div class="sub">${esc(p.label)}${p.score ? ` · ${esc(p.score)}` : ''}${valueBadge(p)}</div>
   </div>`;

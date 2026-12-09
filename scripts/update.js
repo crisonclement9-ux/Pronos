@@ -789,11 +789,12 @@ function selectGrosse(all) {
 }
 
 // Meilleur combiné (probabilité max) parmi `pool`, avec `sizes` sélections et une cote ≥ target
-function bestCombo(pool, sizes, target, mustInclude = null) {
+function bestCombo(pool, sizes, target, mustInclude = null, avoid = null) {
   let best = null;
   const pick = (start, legs) => {
     if (sizes.includes(legs.length)) {
-      if (!mustInclude || legs.includes(mustInclude)) {
+      const sig = legs.map((l) => l.key + l.matchId).sort().join('|');
+      if ((!mustInclude || legs.includes(mustInclude)) && !(avoid && avoid.has(sig))) {
         const odd = legs.reduce((s, c) => s * c.odd, 1);
         const prob = legs.reduce((s, c) => s * c.pFinal, 1);
         if (odd >= target && (!best || prob > best.prob)) best = { legs, odd, prob };
@@ -822,8 +823,14 @@ function selectCombos(all, today, universe = 'europe') {
   const seen = new Set();
   const out = [];
   for (const L of COMBO_LEVELS) {
-    const pool = cands.filter((c) => c.pFinal >= L.minProb).sort((a, b) => b.pFinal - a.pFinal).slice(0, L.max);
-    const r = bestCombo(pool, [3], L.target) || (L.level === 'safe' ? bestCombo(pool, [2], 1) : null);
+    // Jusqu'à 3 sélections par match (pour avoir des cotes variées), sur les 12 matchs les plus fiables
+    const byMatch = {};
+    for (const c of cands.filter((x) => x.pFinal >= L.minProb)) (byMatch[c.matchId] = byMatch[c.matchId] || []).push(c);
+    const pool = Object.values(byMatch)
+      .map((list) => list.sort((a, b) => b.pFinal - a.pFinal).slice(0, 3))
+      .sort((a, b) => b[0].pFinal - a[0].pFinal).slice(0, 12).flat();
+    const r = bestCombo(pool, [3], L.target, null, seen) || bestCombo(pool, [3], L.target * 0.8, null, seen) ||
+      (L.level === 'safe' ? bestCombo(pool, [2], 1, null, seen) : null);
     if (!r) continue;
     const sig = r.legs.map((l) => l.key + l.matchId).sort().join('|');
     if (seen.has(sig)) continue;
@@ -835,6 +842,14 @@ function selectCombos(all, today, universe = 'europe') {
       odd: round(r.odd, 2), oddOpen: round(r.odd, 2), prob: round(r.prob, 3), status: 'pending',
     });
   }
+  // Toujours dans l'ordre : le moins risqué (cote la plus basse) = safe … le plus risqué = risqué
+  out.sort((a, b) => a.odd - b.odd);
+  const levels = out.length === 3 ? COMBO_LEVELS : out.length === 2 ? [COMBO_LEVELS[0], COMBO_LEVELS[2]] : COMBO_LEVELS.slice(0, 1);
+  out.forEach((c, k) => {
+    const L = levels[k];
+    Object.assign(c, { level: L.level, name: L.name, icon: L.icon,
+      id: universe === 'europe' ? `combo-${today}-${L.level}` : `combo-${today}-${universe}-${L.level}` });
+  });
   return out;
 }
 
@@ -917,6 +932,31 @@ function addUniverse(res, part, today, uni) {
   res.counts = res.counts || {};
   res.counts[uni] = part.length;
   console.log(`→ [${uni}] ${part.length} match(s) : ${safeTop.length} safe, ${gs.length} grosse(s) cote(s)`);
+}
+
+// Mode "recombo" : recalcule les combinés à partir des pronos déjà publiés (0 crédit, aucun appel API)
+function recombo(pd, history, today) {
+  const items = {};
+  for (const p of [...pd.safe, ...pd.grosse, ...pd.others, ...pd.combos.flatMap((c) => c.legs)]) {
+    if (p.status === 'pending' && new Date(p.kickoff) > new Date()) items[p.id] = p;
+  }
+  const cands = Object.values(items).map((p) => ({
+    key: p.market, matchId: p.matchId, label: p.label, pFinal: p.prob, odd: p.odd, oddSource: p.oddSource, value: p.value,
+    build: () => ({ ...p, type: 'leg', status: 'pending' }),
+  }));
+  const fresh = [];
+  for (const uni of UNIVERSES) {
+    const part = cands.filter((c) => uniOf(items[c.build().id].competition) === uni);
+    fresh.push(...selectCombos([{ cands: part }], pd.date, uni));
+  }
+  const started = (c) => c.legs.some((l) => new Date(l.kickoff) <= new Date());
+  pd.combos = [...pd.combos.filter(started), ...fresh.filter((c) => !pd.combos.some((o) => o.id === c.id && started(o)))];
+  for (const c of fresh) {
+    const i = history.combos.findIndex((x) => x.id === c.id);
+    if (i >= 0 && history.combos[i].status === 'pending' && !started(history.combos[i])) history.combos[i] = JSON.parse(JSON.stringify(c));
+    else if (i < 0) history.combos.push(JSON.parse(JSON.stringify(c)));
+  }
+  console.log(`Combinés recalculés : ${fresh.map((c) => `${c.universe}/${c.level} @${c.odd}`).join(', ')}`);
 }
 
 // Mode "night" : génère seulement les paris NBA/NHL (sans toucher aux pronos Europe déjà publiés)
@@ -1124,7 +1164,9 @@ async function main() {
   if (picksData && !Array.isArray(picksData.grosse)) picksData.grosse = picksData.grosse ? [picksData.grosse] : [];
   if (picksData) { picksData.combos = picksData.combos || []; picksData.others = picksData.others || []; }
 
-  if (MODE === 'night') {
+  if (MODE === 'recombo') {
+    if (picksData) recombo(picksData, history, today);
+  } else if (MODE === 'night') {
     picksData = await generateNightOnly(picksData, history, today);
   } else if (MODE === 'odds') {
     if (picksData && picksData.date === today && await refreshOdds(picksData, today)) {

@@ -363,3 +363,11 @@ body.no-scroll { overflow: hidden; }
 .day-title b { font-family: Sora, sans-serif; }
 .bar-row.stack { grid-template-columns: 1fr; gap: 3px; }
 .bar-row.stack .bar { grid-column: 1; }
+
+/* Pari mis en avant + équipe choisie surlignée */
+.pick-first { color: var(--accent); font-weight: 700 !important; }
+.pick.hot .pick-first { color: var(--hot); }
+b.picked { color: var(--text); background: var(--accent-dim); border-radius: 5px; padding: 0 4px; }
+.team.picked span { color: var(--accent); }
+.pick.hot .team.picked span { color: var(--hot); }
+.leg .l, .opt .l { color: #aab3c0; }

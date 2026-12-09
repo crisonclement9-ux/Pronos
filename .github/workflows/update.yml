@@ -10,10 +10,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "full = tout · night = seulement NBA/NHL de la nuit · resolve = résultats · odds = cotes"
+        description: "full = tout · night = NBA/NHL de la nuit · resolve = résultats · odds = cotes · recombo = refaire les combinés"
         type: choice
         default: full
-        options: [full, night, resolve, odds]
+        options: [full, night, resolve, odds, recombo]
 
 permissions:
   contents: write
