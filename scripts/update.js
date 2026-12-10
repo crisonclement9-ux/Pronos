@@ -863,6 +863,40 @@ function selectCombos(all, today, universe = 'europe') {
   return out;
 }
 
+// 🎰 Combiné ultra : cote ~100, un pari par match, la combinaison la plus probable possible
+// (programmation dynamique : on maximise les chances pour une cote totale entre 100 et 150)
+function selectUltra(part, today, universe) {
+  const STEP = 0.02, LO = Math.log(100), HI = Math.log(150);
+  const byMatch = part.map(({ cands }) => cands
+    .filter((c) => c.oddSource !== 'Estimée' && c.odd >= 1.2 && c.odd <= 3.5 && c.pFinal >= 0.4)
+    .sort((a, b) => b.pFinal - a.pFinal).slice(0, 4)).filter((l) => l.length);
+  let states = new Map([[0, { lp: 0, lo: 0, legs: [] }]]);
+  for (const options of byMatch) {
+    const next = new Map(states);
+    for (const [k, st] of states) {
+      for (const c of options) {
+        const lo = st.lo + Math.log(c.odd);
+        if (lo > HI) continue;
+        const nk = Math.round(lo / STEP);
+        const lp = st.lp + Math.log(c.pFinal);
+        const cur = next.get(nk);
+        if (!cur || lp > cur.lp) next.set(nk, { lp, lo, legs: [...st.legs, c] });
+      }
+    }
+    states = next;
+  }
+  let best = null;
+  for (const st of states.values()) if (st.lo >= LO && (!best || st.lp > best.lp)) best = st;
+  if (!best) return null;
+  const legs = best.legs.map((c) => c.build('leg'));
+  const odd = legs.reduce((s, l) => s * l.odd, 1), prob = best.legs.reduce((s, c) => s * c.pFinal, 1);
+  return {
+    id: universe === 'europe' ? `combo-${today}-ultra` : `combo-${today}-${universe}-ultra`, type: 'combo', level: 'ultra',
+    name: 'Combiné ultra', icon: '🎰', universe, date: today, kickoff: legs.map((l) => l.kickoff).sort()[0], legs,
+    odd: round(odd, 2), oddOpen: round(odd, 2), prob: round(prob, 4), status: 'pending',
+  };
+}
+
 // Autres pronos (matchs sans pari safe) pour construire ses propres combinés
 function selectOthers(all, usedMatchIds) {
   const out = [];
@@ -949,6 +983,9 @@ function addUniverse(res, part, today, uni) {
   const combos = selectCombos(keepCompatible(part, safeTop), today, uni);
   const legs = combos.flatMap((c) => c.legs.map((l) => ({ matchId: l.matchId, key: l.market, line: l.line })));
   const gs = selectGrosse(keepCompatible(part, [...safeTop, ...legs]));
+  // Le combiné ultra peut reprendre des matchs des autres combinés, mais toujours avec des paris compatibles
+  const ultra = selectUltra(keepCompatible(part, [...safeTop, ...legs, ...gs]), today, uni);
+  if (ultra) combos.push(ultra);
   const used = new Set([...safeTop, ...gs].map((c) => c.matchId));
   res.safe.push(...safeTop.map((c) => c.build('safe')));
   res.grosse.push(...gs.map((c) => c.build('grosse')));

@@ -1,7 +1,7 @@
 // Pronos du Jour — affichage (lit data/picks.json, data/history.json, data/meta.json)
 const STATUS = { won: 'Gagné', lost: 'Perdu', pending: 'En cours', void: 'Annulé' };
 const TYPE_NAMES = { safe: '🛡️ Paris safe', grosse: '💥 Grosses cotes', combo: '🔗 Combinés', all: '📊 Tous les paris' };
-const LEVELS = { safe: '🛡️ Combiné safe', moyen: '⚖️ Combiné moyen', risque: '🔥 Combiné risqué' };
+const LEVELS = { safe: '🛡️ Combiné safe', moyen: '⚖️ Combiné moyen', risque: '🔥 Combiné risqué', ultra: '🎰 Combiné ultra (cote ~100)' };
 const OLD_LEVEL = { sur: 'safe', jour: 'moyen', audace: 'risque' };
 const MARKET_FAMILY = { '1': 'Victoire', '2': 'Victoire', '1X': 'Double chance', 'X2': 'Double chance', 'X': 'Match nul', 'O15': '+1,5 but', 'O25': '+2,5 buts', 'U35': '-3,5 buts', 'BTTS': 'Les deux marquent' };
 const $ = (s) => document.querySelector(s);
@@ -182,7 +182,8 @@ function comboCard(c, i) {
         </div>`).join('')}
     </div>
     <div class="bet"><span class="pick-label">Cote totale</span>${oddHTML(c, false)}</div>
-    <div class="conf"><span>1 € misé → <b>${eur(c.odd)}</b></span><span class="prob">${pct(c.prob)} de chances</span></div>
+    <div class="conf"><span>1 € misé → <b>${eur(c.odd)}</b></span><span class="prob">${c.prob < 0.05 ? `1 chance sur ${Math.round(1 / c.prob)}` : `${pct(c.prob)} de chances`}</span></div>
+    ${c.level === 'ultra' ? '<p class="warn">🎰 Ticket « loto » : il perdra presque toujours. Mise uniquement ce que tu considères comme déjà perdu.</p>' : ''}
     <div class="share-row">
       <button data-copy="${esc(text)}">📋 Copier</button>
       <a class="wa" href="${waLink(text)}" target="_blank" rel="noopener">WhatsApp</a>
@@ -234,7 +235,7 @@ function renderCombos() {
     $('#builder').innerHTML = '';
     return;
   }
-  const order = { safe: 0, moyen: 1, risque: 2 };
+  const order = { safe: 0, moyen: 1, risque: 2, ultra: 3 };
   const combos = T.combos().sort((a, b) => (order[a.level] ?? 9) - (order[b.level] ?? 9));
   $('#combos').innerHTML = combos.length
     ? combos.map(comboCard).join('')
