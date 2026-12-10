@@ -876,9 +876,10 @@
         "Selon les bookmakers : Omonoia FC 31 % · nul 26 % · Celtic 44 %.",
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
-      "status": "pending",
+      "status": "won",
       "light": true,
-      "oddUpdatedAt": "2026-12-10T17:27:01.205Z"
+      "oddUpdatedAt": "2026-12-10T17:27:01.205Z",
+      "score": "2-3"
     },
     {
       "type": "safe",
@@ -912,9 +913,10 @@
         "Selon les bookmakers : Marseille 41 % · nul 26 % · Celta Vigo 32 %.",
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
-      "status": "pending",
+      "status": "won",
       "light": true,
-      "oddUpdatedAt": "2026-12-10T17:27:01.205Z"
+      "oddUpdatedAt": "2026-12-10T17:27:01.205Z",
+      "score": "1-1"
     },
     {
       "type": "safe",
@@ -984,9 +986,10 @@
         "Selon les bookmakers : AZ Alkmaar 67 % · nul 19 % · SK Sturm Graz 15 %.",
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
-      "status": "pending",
+      "status": "won",
       "light": true,
-      "oddUpdatedAt": "2026-12-10T17:27:01.206Z"
+      "oddUpdatedAt": "2026-12-10T17:27:01.206Z",
+      "score": "1-0"
     },
     {
       "type": "safe",
@@ -1020,9 +1023,10 @@
         "Selon les bookmakers : Lech Poznań 34 % · nul 27 % · Ferencváros TC 39 %.",
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
-      "status": "pending",
+      "status": "lost",
       "light": true,
-      "oddUpdatedAt": "2026-12-10T17:27:01.206Z"
+      "oddUpdatedAt": "2026-12-10T17:27:01.206Z",
+      "score": "2-1"
     },
     {
       "type": "safe",
@@ -1307,12 +1311,12 @@
   ],
   "stats": {
     "safe": {
-      "total": 14,
-      "won": 12,
-      "lost": 2,
-      "rate": 0.857,
-      "profit": 2.9,
-      "roi": 0.207
+      "total": 18,
+      "won": 15,
+      "lost": 3,
+      "rate": 0.833,
+      "profit": 3.08,
+      "roi": 0.171
     },
     "grosse": {
       "total": 10,
@@ -1323,18 +1327,18 @@
       "roi": -0.715
     },
     "combo": {
-      "total": 10,
+      "total": 12,
       "won": 7,
-      "lost": 3,
-      "rate": 0.7,
-      "profit": 14.51,
-      "roi": 1.451
+      "lost": 5,
+      "rate": 0.583,
+      "profit": 12.51,
+      "roi": 1.042
     },
     "all": {
-      "profit": 10.26
+      "profit": 8.44
     }
   },
-  "updatedAt": "2026-12-10T17:27:01.360Z",
+  "updatedAt": "2026-12-10T21:54:56.870Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -2451,9 +2455,10 @@
             "Selon les bookmakers : Marseille 41 % · nul 26 % · Celta Vigo 32 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
-          "status": "pending",
+          "status": "won",
           "light": true,
-          "oddUpdatedAt": "2026-12-10T17:27:01.208Z"
+          "oddUpdatedAt": "2026-12-10T17:27:01.208Z",
+          "score": "1-1"
         },
         {
           "id": "oa_41c7087b2fc732932a7f4fb1fbe9c949-1X",
@@ -2523,9 +2528,10 @@
             "Selon les bookmakers : AZ Alkmaar 67 % · nul 19 % · SK Sturm Graz 15 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
-          "status": "pending",
+          "status": "won",
           "light": true,
-          "oddUpdatedAt": "2026-12-10T17:27:01.209Z"
+          "oddUpdatedAt": "2026-12-10T17:27:01.209Z",
+          "score": "1-0"
         }
       ],
       "odd": 2.74,
@@ -2575,9 +2581,10 @@
             "Selon les bookmakers : Hajduk Split 41 % · nul 27 % · FC Nordsjaelland 32 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
-          "status": "pending",
+          "status": "won",
           "light": true,
-          "oddUpdatedAt": "2026-12-10T17:27:01.358Z"
+          "oddUpdatedAt": "2026-12-10T17:27:01.358Z",
+          "score": "0-4"
         },
         {
           "id": "oa_6c9201a6b009c1ef18018ccbaf9c8e58-O25",
@@ -2611,9 +2618,10 @@
             "Selon les bookmakers : Lech Poznań 34 % · nul 27 % · Ferencváros TC 39 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
-          "status": "pending",
+          "status": "won",
           "light": true,
-          "oddUpdatedAt": "2026-12-10T17:27:01.209Z"
+          "oddUpdatedAt": "2026-12-10T17:27:01.209Z",
+          "score": "2-1"
         },
         {
           "id": "oa_d53edd76832cb10e01dc73412241d3f4-2",
@@ -2647,15 +2655,16 @@
             "Selon les bookmakers : NK Celje 16 % · nul 22 % · Olympiakos Piraeus 62 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
-          "status": "pending",
+          "status": "lost",
           "light": true,
-          "oddUpdatedAt": "2026-12-10T17:27:01.210Z"
+          "oddUpdatedAt": "2026-12-10T17:27:01.210Z",
+          "score": "1-1"
         }
       ],
       "odd": 3.05,
       "oddOpen": 3.51,
       "prob": 0.187,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-10-risque",
@@ -2699,9 +2708,10 @@
             "Selon les bookmakers : FC Ararat-Armenia 16 % · nul 18 % · NEC Nijmegen 66 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
-          "status": "pending",
+          "status": "won",
           "light": true,
-          "oddUpdatedAt": "2026-12-10T17:27:01.210Z"
+          "oddUpdatedAt": "2026-12-10T17:27:01.210Z",
+          "score": "2-3"
         },
         {
           "id": "oa_9ed3808ef7c272c73b32dd262d26ce22-1X",
@@ -2735,9 +2745,10 @@
             "Selon les bookmakers : FC Iberia 1999 15 % · nul 20 % · Red Star Belgrade 64 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
-          "status": "pending",
+          "status": "lost",
           "light": true,
-          "oddUpdatedAt": "2026-12-10T17:27:01.358Z"
+          "oddUpdatedAt": "2026-12-10T17:27:01.358Z",
+          "score": "0-1"
         },
         {
           "id": "oa_53c0f3973337086defe6726f48f1cd98-2",
@@ -2771,15 +2782,16 @@
             "Selon les bookmakers : AGF Aarhus 30 % · nul 26 % · FC Twente Enschede 44 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
-          "status": "pending",
+          "status": "lost",
           "light": true,
-          "oddUpdatedAt": "2026-12-10T17:27:01.358Z"
+          "oddUpdatedAt": "2026-12-10T17:27:01.358Z",
+          "score": "1-0"
         }
       ],
       "odd": 9.22,
       "oddOpen": 7.07,
       "prob": 0.095,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-10-nuit-safe",
