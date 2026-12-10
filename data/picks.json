@@ -668,14 +668,15 @@
             "Arsenal marque 1,4 et Real Madrid 2,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,6 buts ; 2/2 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-09T17:24:46.119Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-09T17:24:46.119Z",
+          "score": "2-4"
         }
       ],
       "odd": 3.45,
       "oddOpen": 3.64,
       "prob": 0.272,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-09-risque",
@@ -1028,14 +1029,15 @@
         "Arsenal (7e) : 0 victoire sur ses 5 derniers matchs.",
         "Real Madrid (2e) : 3 victoires sur ses 5 derniers matchs ; Arsenal a gagné 2 des 2 derniers face-à-face."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-09T17:24:46.117Z"
+      "status": "lost",
+      "oddUpdatedAt": "2026-12-09T17:24:46.117Z",
+      "score": "2-4"
     }
   ],
   "counts": {
     "europe": 10,
     "nuit": 3
   },
-  "updatedAt": "2026-12-09T23:44:46.606Z",
+  "updatedAt": "2026-12-10T00:31:51.495Z",
   "oddsUpdatedAt": "2026-12-09T17:24:46.161Z"
 }

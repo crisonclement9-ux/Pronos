@@ -858,18 +858,18 @@
       "roi": -0.593
     },
     "combo": {
-      "total": 8,
-      "won": 5,
+      "total": 9,
+      "won": 6,
       "lost": 3,
-      "rate": 0.625,
-      "profit": 10.2,
-      "roi": 1.275
+      "rate": 0.667,
+      "profit": 12.65,
+      "roi": 1.406
     },
     "all": {
-      "profit": 7.57
+      "profit": 10.02
     }
   },
-  "updatedAt": "2026-12-09T23:44:46.607Z",
+  "updatedAt": "2026-12-10T00:31:51.496Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -1723,14 +1723,15 @@
             "Arsenal marque 1,4 et Real Madrid 2,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,6 buts ; 2/2 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-09T17:24:46.119Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-09T17:24:46.119Z",
+          "score": "2-4"
         }
       ],
       "odd": 3.45,
       "oddOpen": 3.64,
       "prob": 0.272,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-09-risque",
