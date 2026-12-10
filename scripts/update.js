@@ -868,7 +868,7 @@ function selectCombos(all, today, universe = 'europe') {
 function selectUltra(part, today, universe) {
   const STEP = 0.02, LO = Math.log(100), HI = Math.log(150);
   const byMatch = part.map(({ cands }) => cands
-    .filter((c) => c.oddSource !== 'Estimée' && c.odd >= 1.2 && c.odd <= 3.5 && c.pFinal >= 0.4)
+    .filter((c) => c.oddSource !== 'Estimée' && c.odd >= 1.2 && c.odd <= 2.0 && c.pFinal >= 0.5)
     .sort((a, b) => b.pFinal - a.pFinal).slice(0, 4)).filter((l) => l.length);
   let states = new Map([[0, { lp: 0, lo: 0, legs: [] }]]);
   for (const options of byMatch) {
@@ -984,7 +984,7 @@ function addUniverse(res, part, today, uni) {
   const legs = combos.flatMap((c) => c.legs.map((l) => ({ matchId: l.matchId, key: l.market, line: l.line })));
   const gs = selectGrosse(keepCompatible(part, [...safeTop, ...legs]));
   // Le combiné ultra peut reprendre des matchs des autres combinés, mais toujours avec des paris compatibles
-  const ultra = selectUltra(keepCompatible(part, [...safeTop, ...legs, ...gs]), today, uni);
+  const ultra = uni !== 'nuit' ? null : selectUltra(keepCompatible(part, [...safeTop, ...legs, ...gs]), today, uni);
   if (ultra) combos.push(ultra);
   const used = new Set([...safeTop, ...gs].map((c) => c.matchId));
   res.safe.push(...safeTop.map((c) => c.build('safe')));

@@ -2,11 +2,11 @@ name: Mise à jour des pronos
 
 on:
   schedule:
-    - cron: '0 7 * * *'    # matin (8 h en hiver) : pronos Europe + nuit NBA/NHL, résultats de la nuit
-    - cron: '0 16 * * *'   # 17 h : mise à jour des cotes
-    - cron: '45 22 * * *'  # soir : vérification des résultats
-    - cron: '40 7 * * *'   # secours du matin (ne refait rien si c'est déjà fait)
-    - cron: '30 23 * * *'  # secours du soir (0 h 30)
+    - cron: '17 5 * * *'   # matin (6 h 17 en hiver, GitHub a souvent 1-2 h de retard) : pronos Europe + nuit NBA/NHL, résultats de la nuit
+    - cron: '7 15 * * *'   # 16 h 07 : mise à jour des cotes
+    - cron: '47 22 * * *'  # soir : vérification des résultats
+    - cron: '23 6 * * *'   # secours du matin (ne refait rien si c'est déjà fait)
+    - cron: '53 23 * * *'  # secours du soir (0 h 30)
   workflow_dispatch:
     inputs:
       mode:
@@ -37,7 +37,7 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          MODE: ${{ inputs.mode || ((github.event.schedule == '45 22 * * *' || github.event.schedule == '30 23 * * *') && 'resolve' || (github.event.schedule == '0 16 * * *' && 'odds' || 'full')) }}
+          MODE: ${{ inputs.mode || ((github.event.schedule == '47 22 * * *' || github.event.schedule == '53 23 * * *') && 'resolve' || (github.event.schedule == '7 15 * * *' && 'odds' || 'full')) }}
         run: node scripts/update.js
       - name: Enregistrer les données (le site se met à jour tout seul)
         run: |
