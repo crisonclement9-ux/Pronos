@@ -677,7 +677,7 @@ async function analyseNight(code, today) {
       const oddSource = d.main ? 'Winamax' : 'Moyenne FR';
       const value = d.p != null ? round(pFinal * odd - 1, 3) : null;
       return {
-        key: d.key, matchId: match.id, label: d.label, pFinal, value, odd, oddSource, oddApprox: false,
+        key: d.key, matchId: match.id, line: d.line, label: d.label, pFinal, value, odd, oddSource, oddApprox: false,
         build: (type) => ({
           id: `${match.id}-${d.key}`, type, matchId: match.id, sport, date: today, kickoff: ev.commence_time,
           competition: code, competitionName: C.name,
@@ -918,14 +918,29 @@ async function generatePicks(today) {
   return res;
 }
 
+// Deux paris sur le même match peuvent-ils gagner ensemble ? (on cherche au moins un score où les deux passent)
+function canBothWin(a, b) {
+  const big = [a, b].some((x) => (x.key === 'OV' || x.key === 'UN') && x.line > 20); // totaux NBA
+  const [lo, hi] = big ? [60, 175] : [0, 15];
+  for (let h = lo; h <= hi; h++) for (let w = lo; w <= hi; w++) {
+    if (settle(a.key, h, w, a.line) && settle(b.key, h, w, b.line)) return true;
+  }
+  return false;
+}
+const compatibleWith = (chosen) => (c) => chosen.filter((x) => x.matchId === c.matchId).every((x) => canBothWin(c, x));
+const keepCompatible = (part, chosen) => part.map(({ match, cands }) => ({ match, cands: cands.filter(compatibleWith(chosen)) }));
+
 function addUniverse(res, part, today, uni) {
+  // 1) Paris safe  2) combinés compatibles avec les safe  3) grosses cotes compatibles avec tout le reste
   const safeCands = selectSafe(part);
   const safeTop = safeCands.slice(0, CONFIG.maxSafe);
-  const gs = selectGrosse(part);
+  const combos = selectCombos(keepCompatible(part, safeTop), today, uni);
+  const legs = combos.flatMap((c) => c.legs.map((l) => ({ matchId: l.matchId, key: l.market, line: l.line })));
+  const gs = selectGrosse(keepCompatible(part, [...safeTop, ...legs]));
   const used = new Set([...safeTop, ...gs].map((c) => c.matchId));
   res.safe.push(...safeTop.map((c) => c.build('safe')));
   res.grosse.push(...gs.map((c) => c.build('grosse')));
-  res.combos.push(...selectCombos(part, today, uni));
+  res.combos.push(...combos);
   res.others.push(...selectOthers(part, used));
   res.counts = res.counts || {};
   res.counts[uni] = part.length;
