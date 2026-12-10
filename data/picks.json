@@ -23,7 +23,7 @@
       },
       "market": "X2",
       "label": "Nul ou Celtic",
-      "odd": 1.26,
+      "odd": 1.33,
       "oddOpen": 1.26,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -36,7 +36,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.205Z"
     },
     {
       "id": "oa_2e5ea90c709ce99730ba75eede871274-1X",
@@ -58,7 +59,7 @@
       },
       "market": "1X",
       "label": "Marseille ou nul",
-      "odd": 1.3,
+      "odd": 1.44,
       "oddOpen": 1.3,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -71,7 +72,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.205Z"
     },
     {
       "id": "oa_41c7087b2fc732932a7f4fb1fbe9c949-1X",
@@ -93,7 +95,7 @@
       },
       "market": "1X",
       "label": "Lyon ou nul",
-      "odd": 1.33,
+      "odd": 1.35,
       "oddOpen": 1.33,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -106,7 +108,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.206Z"
     },
     {
       "id": "oa_29b7977e60b22e9a6f53559a55d5c4e9-1",
@@ -128,7 +131,7 @@
       },
       "market": "1",
       "label": "Victoire AZ Alkmaar",
-      "odd": 1.35,
+      "odd": 1.41,
       "oddOpen": 1.35,
       "oddSource": "Winamax",
       "oddApprox": false,
@@ -141,7 +144,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.206Z"
     },
     {
       "id": "oa_6c9201a6b009c1ef18018ccbaf9c8e58-X2",
@@ -163,7 +167,7 @@
       },
       "market": "X2",
       "label": "Nul ou Ferencváros TC",
-      "odd": 1.32,
+      "odd": 1.35,
       "oddOpen": 1.32,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -176,7 +180,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.206Z"
     },
     {
       "id": "nba_478c873076947541deaa246014de6935-H",
@@ -492,7 +497,7 @@
           },
           "market": "1X",
           "label": "Marseille ou nul",
-          "odd": 1.3,
+          "odd": 1.44,
           "oddOpen": 1.3,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -505,7 +510,8 @@
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
           "status": "pending",
-          "light": true
+          "light": true,
+          "oddUpdatedAt": "2026-12-10T17:27:01.208Z"
         },
         {
           "id": "oa_41c7087b2fc732932a7f4fb1fbe9c949-1X",
@@ -527,7 +533,7 @@
           },
           "market": "1X",
           "label": "Lyon ou nul",
-          "odd": 1.33,
+          "odd": 1.35,
           "oddOpen": 1.33,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -540,7 +546,8 @@
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
           "status": "pending",
-          "light": true
+          "light": true,
+          "oddUpdatedAt": "2026-12-10T17:27:01.209Z"
         },
         {
           "id": "oa_29b7977e60b22e9a6f53559a55d5c4e9-1",
@@ -562,7 +569,7 @@
           },
           "market": "1",
           "label": "Victoire AZ Alkmaar",
-          "odd": 1.35,
+          "odd": 1.41,
           "oddOpen": 1.35,
           "oddSource": "Winamax",
           "oddApprox": false,
@@ -575,10 +582,11 @@
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
           "status": "pending",
-          "light": true
+          "light": true,
+          "oddUpdatedAt": "2026-12-10T17:27:01.209Z"
         }
       ],
-      "odd": 2.33,
+      "odd": 2.74,
       "oddOpen": 2.33,
       "prob": 0.275,
       "status": "pending"
@@ -613,7 +621,7 @@
           },
           "market": "X2",
           "label": "Nul ou FC Nordsjaelland",
-          "odd": 1.53,
+          "odd": 1.42,
           "oddOpen": 1.53,
           "oddSource": "Moyenne FR",
           "oddApprox": true,
@@ -626,7 +634,8 @@
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
           "status": "pending",
-          "light": true
+          "light": true,
+          "oddUpdatedAt": "2026-12-10T17:27:01.358Z"
         },
         {
           "id": "oa_6c9201a6b009c1ef18018ccbaf9c8e58-O25",
@@ -648,7 +657,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.58,
+          "odd": 1.57,
           "oddOpen": 1.58,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -661,7 +670,8 @@
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
           "status": "pending",
-          "light": true
+          "light": true,
+          "oddUpdatedAt": "2026-12-10T17:27:01.209Z"
         },
         {
           "id": "oa_d53edd76832cb10e01dc73412241d3f4-2",
@@ -683,7 +693,7 @@
           },
           "market": "2",
           "label": "Victoire Olympiakos Piraeus",
-          "odd": 1.45,
+          "odd": 1.37,
           "oddOpen": 1.45,
           "oddSource": "Winamax",
           "oddApprox": false,
@@ -696,10 +706,11 @@
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
           "status": "pending",
-          "light": true
+          "light": true,
+          "oddUpdatedAt": "2026-12-10T17:27:01.210Z"
         }
       ],
-      "odd": 3.51,
+      "odd": 3.05,
       "oddOpen": 3.51,
       "prob": 0.187,
       "status": "pending"
@@ -734,7 +745,7 @@
           },
           "market": "2",
           "label": "Victoire NEC Nijmegen",
-          "odd": 1.38,
+          "odd": 1.43,
           "oddOpen": 1.38,
           "oddSource": "Winamax",
           "oddApprox": false,
@@ -747,7 +758,8 @@
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
           ],
           "status": "pending",
-          "light": true
+          "light": true,
+          "oddUpdatedAt": "2026-12-10T17:27:01.210Z"
         },
         {
           "id": "oa_9ed3808ef7c272c73b32dd262d26ce22-1X",
@@ -769,7 +781,7 @@
           },
           "market": "1X",
           "label": "FC Iberia 1999 ou nul",
-          "odd": 2.5,
+          "odd": 3.07,
           "oddOpen": 2.5,
           "oddSource": "Moyenne FR",
           "oddApprox": true,
@@ -782,7 +794,8 @@
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
           "status": "pending",
-          "light": true
+          "light": true,
+          "oddUpdatedAt": "2026-12-10T17:27:01.358Z"
         },
         {
           "id": "oa_53c0f3973337086defe6726f48f1cd98-2",
@@ -804,7 +817,7 @@
           },
           "market": "2",
           "label": "Victoire FC Twente Enschede",
-          "odd": 2.05,
+          "odd": 2.1,
           "oddOpen": 2.05,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -817,10 +830,11 @@
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
           "status": "pending",
-          "light": true
+          "light": true,
+          "oddUpdatedAt": "2026-12-10T17:27:01.358Z"
         }
       ],
-      "odd": 7.07,
+      "odd": 9.22,
       "oddOpen": 7.07,
       "prob": 0.095,
       "status": "pending"
@@ -1175,7 +1189,7 @@
       },
       "market": "1",
       "label": "Victoire Bournemouth",
-      "odd": 1.21,
+      "odd": 1.25,
       "oddOpen": 1.21,
       "oddSource": "Winamax",
       "oddApprox": false,
@@ -1188,7 +1202,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.207Z"
     },
     {
       "id": "oa_0a39ca511dc2a00eddcfdbdef9235655-2",
@@ -1223,7 +1238,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.208Z"
     },
     {
       "id": "oa_d7f2662c36686eba478012abd04ebb5d-2",
@@ -1258,7 +1274,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.357Z"
     },
     {
       "id": "oa_e0d66b08ece6e41c8f1ee2690db3947f-X2",
@@ -1280,7 +1297,7 @@
       },
       "market": "X2",
       "label": "Nul ou Gent",
-      "odd": 1.21,
+      "odd": 1.29,
       "oddOpen": 1.21,
       "oddSource": "Moyenne FR",
       "oddApprox": true,
@@ -1293,7 +1310,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.357Z"
     },
     {
       "id": "oa_a2614561a38a29c8859dcae8f942833f-X2",
@@ -1315,7 +1333,7 @@
       },
       "market": "X2",
       "label": "Nul ou Ajax",
-      "odd": 1.24,
+      "odd": 1.29,
       "oddOpen": 1.24,
       "oddSource": "Moyenne FR",
       "oddApprox": true,
@@ -1328,7 +1346,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.357Z"
     },
     {
       "id": "oa_ab3c975c1f43f7ba6b479dc06b2d2394-1X",
@@ -1350,7 +1369,7 @@
       },
       "market": "1X",
       "label": "Salzburg ou nul",
-      "odd": 1.21,
+      "odd": 1.26,
       "oddOpen": 1.21,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1363,7 +1382,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.208Z"
     },
     {
       "id": "oa_3c293caf5f59afaaa0c7c75137297798-X2",
@@ -1420,7 +1440,7 @@
       },
       "market": "X2",
       "label": "Nul ou FC Twente Enschede",
-      "odd": 1.29,
+      "odd": 1.28,
       "oddOpen": 1.29,
       "oddSource": "Moyenne FR",
       "oddApprox": true,
@@ -1433,7 +1453,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.357Z"
     },
     {
       "id": "oa_487f146cdc481d4c4c0c0673d4d419a1-1X",
@@ -1468,7 +1489,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.358Z"
     },
     {
       "id": "oa_916533f9980236a56456f6d2c6fe7b83-1X",
@@ -1490,7 +1512,7 @@
       },
       "market": "1X",
       "label": "Hajduk Split ou nul",
-      "odd": 1.32,
+      "odd": 1.38,
       "oddOpen": 1.32,
       "oddSource": "Moyenne FR",
       "oddApprox": true,
@@ -1503,7 +1525,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-10T17:27:01.358Z"
     },
     {
       "id": "nba_ab300cf206757206cdec046fb0c4c002-A",
@@ -1861,5 +1884,6 @@
     "europe": 36,
     "nuit": 24
   },
-  "updatedAt": "2026-12-10T09:41:39.438Z"
+  "updatedAt": "2026-12-10T17:27:01.359Z",
+  "oddsUpdatedAt": "2026-12-10T17:27:01.358Z"
 }
