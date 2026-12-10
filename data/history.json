@@ -1202,7 +1202,7 @@
       "profit": 8.44
     }
   },
-  "updatedAt": "2026-12-10T22:10:18.273Z",
+  "updatedAt": "2026-12-10T22:16:49.528Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -2849,13 +2849,13 @@
           "market": "UN",
           "line": 233.5,
           "label": "Moins de 233,5 points",
-          "odd": 1.69,
-          "oddOpen": 1.69,
+          "odd": 1.7,
+          "oddOpen": 1.7,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
           "prob": 0.587,
           "pModel": 0.668,
-          "value": -0.008,
+          "value": -0.002,
           "confidence": 1,
           "analysis": [
             "Golden State Warriors : 111,3 pts marqués / 112,1 encaissés ; Denver Nuggets : 114,2 / 114,6 par match.",
@@ -2864,8 +2864,8 @@
           "status": "pending"
         }
       ],
-      "odd": 3.65,
-      "oddOpen": 3.65,
+      "odd": 3.67,
+      "oddOpen": 3.67,
       "prob": 0.211,
       "status": "pending"
     },
@@ -2991,6 +2991,274 @@
       "odd": 5.91,
       "oddOpen": 5.91,
       "prob": 0.148,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-10-nuit-ultra",
+      "type": "combo",
+      "level": "ultra",
+      "name": "Combiné ultra",
+      "icon": "🎰",
+      "universe": "nuit",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "legs": [
+        {
+          "id": "nba_9cfc9baa9752f981c0113b26b79b944b-OV",
+          "type": "leg",
+          "matchId": "nba_9cfc9baa9752f981c0113b26b79b944b",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:10:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Charlotte Hornets",
+            "fullName": "Charlotte Hornets",
+            "crest": null
+          },
+          "away": {
+            "name": "New York Knicks",
+            "fullName": "New York Knicks",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 207.5,
+          "label": "Plus de 207,5 points",
+          "odd": 1.69,
+          "oddOpen": 1.69,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.585,
+          "pModel": 0.663,
+          "value": -0.011,
+          "confidence": 1,
+          "analysis": [
+            "Charlotte Hornets : 102,7 pts marqués / 110,7 encaissés ; New York Knicks : 109,5 / 106,5 par match.",
+            "Total attendu ≈ 214,6 points pour une ligne à 207,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nba_0127f11f2b5ec6f56a381eb4782930f2-OV",
+          "type": "leg",
+          "matchId": "nba_0127f11f2b5ec6f56a381eb4782930f2",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:10:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Philadelphia 76ers",
+            "fullName": "Philadelphia 76ers",
+            "crest": null
+          },
+          "away": {
+            "name": "Detroit Pistons",
+            "fullName": "Detroit Pistons",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 213.5,
+          "label": "Plus de 213,5 points",
+          "odd": 1.7,
+          "oddOpen": 1.7,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.585,
+          "pModel": 0.664,
+          "value": -0.006,
+          "confidence": 1,
+          "analysis": [
+            "Philadelphia 76ers : 112,9 pts marqués / 111,3 encaissés ; Detroit Pistons : 111,1 / 106,1 par match.",
+            "Total attendu ≈ 220,7 points pour une ligne à 213,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nba_88c22bc043ecfdd25c812ef826078964-H",
+          "type": "leg",
+          "matchId": "nba_88c22bc043ecfdd25c812ef826078964",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T02:10:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Phoenix Suns",
+            "fullName": "Phoenix Suns",
+            "crest": null
+          },
+          "away": {
+            "name": "Oklahoma City Thunder",
+            "fullName": "Oklahoma City Thunder",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Phoenix Suns",
+          "odd": 2.25,
+          "oddOpen": 2.25,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.45,
+          "pModel": 0.552,
+          "value": 0.012,
+          "confidence": 1,
+          "analysis": [
+            "Phoenix Suns (10-12, 6-6 à domicile) : 112,2 pts marqués, 114,0 encaissés par match ; 10 derniers : 5-5.",
+            "Oklahoma City Thunder (11-12, 5-8 à l'extérieur) : 112,7 pts marqués, 111,0 encaissés par match ; 10 derniers : 3-7."
+          ],
+          "status": "pending",
+          "adjusted": 0.938
+        },
+        {
+          "id": "nba_082229b34046755cce9df8b6652744d5-UN",
+          "type": "leg",
+          "matchId": "nba_082229b34046755cce9df8b6652744d5",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T03:10:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Golden State Warriors",
+            "fullName": "Golden State Warriors",
+            "crest": null
+          },
+          "away": {
+            "name": "Denver Nuggets",
+            "fullName": "Denver Nuggets",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 233.5,
+          "label": "Moins de 233,5 points",
+          "odd": 1.7,
+          "oddOpen": 1.7,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.587,
+          "pModel": 0.668,
+          "value": -0.002,
+          "confidence": 1,
+          "analysis": [
+            "Golden State Warriors : 111,3 pts marqués / 112,1 encaissés ; Denver Nuggets : 114,2 / 114,6 par match.",
+            "Total attendu ≈ 226,1 points pour une ligne à 233,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nba_ab300cf206757206cdec046fb0c4c002-OV",
+          "type": "leg",
+          "matchId": "nba_ab300cf206757206cdec046fb0c4c002",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T03:10:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Sacramento Kings",
+            "fullName": "Sacramento Kings",
+            "crest": null
+          },
+          "away": {
+            "name": "Minnesota Timberwolves",
+            "fullName": "Minnesota Timberwolves",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 216.5,
+          "label": "Plus de 216,5 points",
+          "odd": 1.73,
+          "oddOpen": 1.73,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.578,
+          "pModel": 0.659,
+          "value": 0,
+          "confidence": 1,
+          "analysis": [
+            "Sacramento Kings : 106,0 pts marqués / 119,0 encaissés ; Minnesota Timberwolves : 115,6 / 106,3 par match.",
+            "Total attendu ≈ 223,5 points pour une ligne à 216,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_fdc77c491b14b9cce2d565849c6b7bf9-A",
+          "type": "leg",
+          "matchId": "nhl_fdc77c491b14b9cce2d565849c6b7bf9",
+          "sport": "nhl",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Montréal Canadiens",
+            "fullName": "Montréal Canadiens",
+            "crest": null
+          },
+          "away": {
+            "name": "Anaheim Ducks",
+            "fullName": "Anaheim Ducks",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Anaheim Ducks",
+          "odd": 2.28,
+          "oddOpen": 2.28,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.431,
+          "pModel": 0.514,
+          "value": -0.018,
+          "confidence": 1,
+          "analysis": [
+            "Anaheim Ducks (14-16-2, 7-9-0 à l'extérieur) : 3,3 buts marqués, 3,9 encaissés ; 10 derniers : 3-6-1.",
+            "Montréal Canadiens (15-12-5, 6-8-3 à domicile) : 2,8 buts marqués, 3,4 encaissés ; 10 derniers : 2-7-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.938
+        },
+        {
+          "id": "nhl_35dddd31c396b6cd5573b92259be43a0-H",
+          "type": "leg",
+          "matchId": "nhl_35dddd31c396b6cd5573b92259be43a0",
+          "sport": "nhl",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T02:40:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Seattle Kraken",
+            "fullName": "Seattle Kraken",
+            "crest": null
+          },
+          "away": {
+            "name": "Washington Capitals",
+            "fullName": "Washington Capitals",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Seattle Kraken",
+          "odd": 2.39,
+          "oddOpen": 2.39,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.41,
+          "pModel": 0.489,
+          "value": -0.021,
+          "confidence": 1,
+          "analysis": [
+            "Seattle Kraken (14-12-3, 9-6-1 à domicile) : 3,2 buts marqués, 3,1 encaissés ; 10 derniers : 4-4-2.",
+            "Washington Capitals (15-13-0, 6-6-0 à l'extérieur) : 3,7 buts marqués, 3,4 encaissés ; 10 derniers : 5-5-0."
+          ],
+          "status": "pending",
+          "adjusted": 0.938
+        }
+      ],
+      "odd": 103.6,
+      "oddOpen": 103.6,
+      "prob": 0.0092,
       "status": "pending"
     }
   ]
