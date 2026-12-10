@@ -823,7 +823,7 @@ function bestCombo(pool, sizes, target, mustInclude = null, avoid = null, maxOdd
 }
 
 const COMBO_LEVELS = [
-  { level: 'safe',   name: 'Combiné safe',   icon: '🛡️', minProb: 0.62, target: 2,   max: 12 }, // cote entre 2 et 3
+  { level: 'safe',   name: 'Combiné safe',   icon: '🛡️', minProb: 0.58, target: 2,   max: 12 }, // cote entre 2 et 3, jamais en dessous de 2
   { level: 'moyen',  name: 'Combiné moyen',  icon: '⚖️', minProb: 0.50, target: 3.5, max: 18 },
   { level: 'risque', name: 'Combiné risqué', icon: '🔥', minProb: 0.30, target: 7,   max: 22 },
 ];
@@ -839,13 +839,14 @@ function selectCombos(all, today, universe = 'europe') {
     // Jusqu'à 3 sélections par match (pour avoir des cotes variées), sur les 12 matchs les plus fiables
     const byMatch = {};
     // Chaque match ne sert que dans UN seul combiné : si une sélection perd, elle ne fait pas tomber les autres combinés
-    for (const c of cands.filter((x) => x.pFinal >= L.minProb && !usedMatches.has(x.matchId) && (L.level !== 'safe' || x.oddSource === 'Winamax'))) (byMatch[c.matchId] = byMatch[c.matchId] || []).push(c);
+    for (const c of cands.filter((x) => x.pFinal >= L.minProb && !usedMatches.has(x.matchId) && (L.level !== 'safe' || (x.oddSource === 'Winamax' && (x.value == null || x.value >= -0.04))))) (byMatch[c.matchId] = byMatch[c.matchId] || []).push(c);
     const pool = Object.values(byMatch)
       .map((list) => list.sort((a, b) => b.pFinal - a.pFinal).slice(0, 3))
       .sort((a, b) => b[0].pFinal - a[0].pFinal).slice(0, 12).flat();
     const r = L.level === 'safe'
-      // Safe : petite cote entre 2 et 3, avec 2 ou 3 matchs
-      ? bestCombo(pool, [2, 3], 2, null, seen, 3) || bestCombo(pool, [2], 1.7, null, seen, 3.2)
+      // Safe : cote entre 2 et 3 (minimum 2, sans exception), 2 à 4 matchs, les plus probables possible.
+      // Chaque sélection doit être jugée solide par l'analyse ET pas surcotée par rapport à Winamax.
+      ? bestCombo(pool, [2, 3, 4], 2, null, seen, 3)
       : bestCombo(pool, [3], L.target, null, seen) || bestCombo(pool, [2], L.target, null, seen) ||
         bestCombo(pool, [3], L.target * 0.8, null, seen) || bestCombo(pool, [2], L.target * 0.8, null, seen);
     if (!r) continue;
