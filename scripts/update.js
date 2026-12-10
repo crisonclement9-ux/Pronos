@@ -833,7 +833,7 @@ function bestCombo(pool, sizes, target, mustInclude = null, avoid = null, maxOdd
 const COMBO_LEVELS = [
   { level: 'safe',   name: 'Combiné safe',   icon: '🛡️', minProb: 0.58, target: 2,   max: 12 }, // cote entre 2 et 3, jamais en dessous de 2
   { level: 'moyen',  name: 'Combiné moyen',  icon: '⚖️', minProb: 0.50, target: 3.5, max: 18 },
-  { level: 'risque', name: 'Combiné risqué', icon: '🔥', minProb: 0.30, target: 7,   max: 22 },
+  { level: 'risque', name: 'Combiné risqué', icon: '🔥', minProb: 0.50, target: 7,   max: 22 },
 ];
 
 function selectCombos(all, today, universe = 'europe') {
@@ -855,7 +855,7 @@ function selectCombos(all, today, universe = 'europe') {
       // Safe : cote entre 2 et 3 (minimum 2, sans exception), 2 à 4 matchs, les plus probables possible.
       // Chaque sélection doit être jugée solide par l'analyse (≥ 58 % après calibration) et avoir une vraie cote Winamax.
       ? bestCombo(pool, [2, 3, 4], 2, null, seen, 3)
-      : bestCombo(pool, [3], L.target, null, seen) || bestCombo(pool, [2], L.target, null, seen) ||
+      : bestCombo(pool, L.level === 'risque' ? [3, 4] : [3], L.target, null, seen) || bestCombo(pool, [2], L.target, null, seen) ||
         bestCombo(pool, [3], L.target * 0.8, null, seen) || bestCombo(pool, [2], L.target * 0.8, null, seen);
     if (!r) continue;
     const sig = r.legs.map((l) => l.key + l.matchId).sort().join('|');
