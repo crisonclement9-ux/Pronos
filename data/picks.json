@@ -208,19 +208,20 @@
       },
       "market": "H",
       "label": "Victoire Los Angeles Lakers",
-      "odd": 1.36,
-      "oddOpen": 1.36,
+      "odd": 1.39,
+      "oddOpen": 1.39,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.725,
+      "prob": 0.681,
       "pModel": 0.779,
-      "value": -0.014,
+      "value": -0.053,
       "confidence": 3,
       "analysis": [
         "Los Angeles Lakers (18-5, 8-2 à domicile) : 117,3 pts marqués, 111,7 encaissés par match ; 10 derniers : 7-3.",
         "Utah Jazz (6-18, 3-8 à l'extérieur) : 109,5 pts marqués, 114,8 encaissés par match ; 10 derniers : 5-5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
       "id": "nba_08522dc3db2b639b91f104d6bfb17fc4-H",
@@ -243,19 +244,20 @@
       },
       "market": "H",
       "label": "Victoire Orlando Magic",
-      "odd": 1.26,
-      "oddOpen": 1.26,
+      "odd": 1.27,
+      "oddOpen": 1.27,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.693,
+      "prob": 0.656,
       "pModel": 0.658,
-      "value": -0.126,
-      "confidence": 3,
+      "value": -0.167,
+      "confidence": 2,
       "analysis": [
         "Orlando Magic (11-10, 1-6 à domicile) : 108,2 pts marqués, 109,7 encaissés par match ; 10 derniers : 7-3.",
         "Chicago Bulls (8-14, 4-6 à l'extérieur) : 114,6 pts marqués, 121,1 encaissés par match ; 10 derniers : 5-5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
       "id": "nhl_456ee3d3fa53a44da6a036690af83fd9-A",
@@ -278,19 +280,20 @@
       },
       "market": "A",
       "label": "Victoire Nashville Predators",
-      "odd": 1.68,
-      "oddOpen": 1.68,
+      "odd": 1.56,
+      "oddOpen": 1.56,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.671,
+      "prob": 0.649,
       "pModel": 0.657,
-      "value": 0.127,
+      "value": 0.013,
       "confidence": 2,
       "analysis": [
         "Nashville Predators (15-9-7, 7-4-4 à l'extérieur) : 3,1 buts marqués, 3,3 encaissés ; 10 derniers : 4-4-2.",
         "Vancouver Canucks (6-25-2, 2-13-0 à domicile) : 2,9 buts marqués, 4,6 encaissés ; 10 derniers : 1-8-1."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
       "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-H",
@@ -313,54 +316,20 @@
       },
       "market": "H",
       "label": "Victoire Winnipeg Jets",
-      "odd": 1.7,
-      "oddOpen": 1.7,
+      "odd": 1.72,
+      "oddOpen": 1.72,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.664,
+      "prob": 0.622,
       "pModel": 0.65,
-      "value": 0.129,
-      "confidence": 2,
+      "value": 0.07,
+      "confidence": 1,
       "analysis": [
         "Winnipeg Jets (15-13-5, 8-6-2 à domicile) : 3,1 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
         "Chicago Blackhawks (12-18-2, 4-11-1 à l'extérieur) : 2,3 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
       ],
-      "status": "pending"
-    },
-    {
-      "id": "nba_90fc937b955e4c01e41b871f73b867df-A",
-      "type": "safe",
-      "matchId": "nba_90fc937b955e4c01e41b871f73b867df",
-      "sport": "nba",
-      "date": "2026-12-10",
-      "kickoff": "2026-12-11T01:10:00Z",
-      "competition": "NBA",
-      "competitionName": "NBA",
-      "home": {
-        "name": "Milwaukee Bucks",
-        "fullName": "Milwaukee Bucks",
-        "crest": null
-      },
-      "away": {
-        "name": "Toronto Raptors",
-        "fullName": "Toronto Raptors",
-        "crest": null
-      },
-      "market": "A",
-      "label": "Victoire Toronto Raptors",
-      "odd": 1.33,
-      "oddOpen": 1.33,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.642,
-      "pModel": 0.595,
-      "value": -0.146,
-      "confidence": 2,
-      "analysis": [
-        "Toronto Raptors (9-13, 4-6 à l'extérieur) : 112,6 pts marqués, 111,5 encaissés par match ; 10 derniers : 4-6.",
-        "Milwaukee Bucks (5-19, 4-9 à domicile) : 110,2 pts marqués, 119,7 encaissés par match ; 10 derniers : 4-6."
-      ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     }
   ],
   "grosse": [
@@ -385,19 +354,20 @@
       },
       "market": "H",
       "label": "Victoire Seattle Kraken",
-      "odd": 3.15,
-      "oddOpen": 3.15,
+      "odd": 3.3,
+      "oddOpen": 3.3,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.43,
+      "prob": 0.394,
       "pModel": 0.489,
-      "value": 0.354,
+      "value": 0.301,
       "confidence": 1,
       "analysis": [
         "Seattle Kraken (14-12-3, 9-6-1 à domicile) : 3,2 buts marqués, 3,1 encaissés ; 10 derniers : 4-4-2.",
         "Washington Capitals (15-13-0, 6-6-0 à l'extérieur) : 3,7 buts marqués, 3,4 encaissés ; 10 derniers : 5-5-0."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
       "id": "nhl_fdc77c491b14b9cce2d565849c6b7bf9-A",
@@ -420,54 +390,56 @@
       },
       "market": "A",
       "label": "Victoire Anaheim Ducks",
-      "odd": 2.85,
-      "oddOpen": 2.85,
+      "odd": 3.1,
+      "oddOpen": 3.1,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.461,
+      "prob": 0.418,
       "pModel": 0.514,
-      "value": 0.313,
+      "value": 0.295,
       "confidence": 1,
       "analysis": [
         "Anaheim Ducks (14-16-2, 7-9-0 à l'extérieur) : 3,3 buts marqués, 3,9 encaissés ; 10 derniers : 3-6-1.",
         "Montréal Canadiens (15-12-5, 6-8-3 à domicile) : 2,8 buts marqués, 3,4 encaissés ; 10 derniers : 2-7-1."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
-      "id": "nhl_1b64dc41da9a0ffa7652f67a674cf87d-H",
+      "id": "nhl_ef46f626f7ee0898f088da67257069b8-A",
       "type": "grosse",
-      "matchId": "nhl_1b64dc41da9a0ffa7652f67a674cf87d",
+      "matchId": "nhl_ef46f626f7ee0898f088da67257069b8",
       "sport": "nhl",
       "date": "2026-12-10",
       "kickoff": "2026-12-11T00:10:00Z",
       "competition": "NHL",
       "competitionName": "NHL",
       "home": {
-        "name": "Columbus Blue Jackets",
-        "fullName": "Columbus Blue Jackets",
+        "name": "Tampa Bay Lightning",
+        "fullName": "Tampa Bay Lightning",
         "crest": null
       },
       "away": {
-        "name": "Minnesota Wild",
-        "fullName": "Minnesota Wild",
+        "name": "Boston Bruins",
+        "fullName": "Boston Bruins",
         "crest": null
       },
-      "market": "H",
-      "label": "Victoire Columbus Blue Jackets",
-      "odd": 2.85,
-      "oddOpen": 2.85,
+      "market": "A",
+      "label": "Victoire Boston Bruins",
+      "odd": 3,
+      "oddOpen": 3,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.445,
-      "pModel": 0.477,
-      "value": 0.267,
+      "prob": 0.406,
+      "pModel": 0.476,
+      "value": 0.219,
       "confidence": 1,
       "analysis": [
-        "St. Louis Blues (17-11-3, 12-5-1 à domicile) : 3,7 buts marqués, 3,0 encaissés ; 10 derniers : 7-2-1.",
-        "Minnesota Wild (21-6-6, 14-4-3 à l'extérieur) : 3,6 buts marqués, 2,3 encaissés ; 10 derniers : 5-3-2."
+        "Boston Bruins (17-11-1, 6-4-1 à l'extérieur) : 3,3 buts marqués, 2,9 encaissés ; 10 derniers : 4-6-0.",
+        "Tampa Bay Lightning (17-9-3, 10-4-1 à domicile) : 3,1 buts marqués, 2,6 encaissés ; 10 derniers : 4-5-1."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     }
   ],
   "combos": [
@@ -882,19 +854,20 @@
           },
           "market": "H",
           "label": "Victoire Los Angeles Lakers",
-          "odd": 1.36,
-          "oddOpen": 1.36,
+          "odd": 1.39,
+          "oddOpen": 1.39,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.725,
+          "prob": 0.681,
           "pModel": 0.779,
-          "value": -0.014,
+          "value": -0.053,
           "confidence": 3,
           "analysis": [
             "Los Angeles Lakers (18-5, 8-2 à domicile) : 117,3 pts marqués, 111,7 encaissés par match ; 10 derniers : 7-3.",
             "Utah Jazz (6-18, 3-8 à l'extérieur) : 109,5 pts marqués, 114,8 encaissés par match ; 10 derniers : 5-5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.938
         },
         {
           "id": "nhl_456ee3d3fa53a44da6a036690af83fd9-A",
@@ -917,24 +890,25 @@
           },
           "market": "A",
           "label": "Victoire Nashville Predators",
-          "odd": 1.68,
-          "oddOpen": 1.68,
+          "odd": 1.56,
+          "oddOpen": 1.56,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.671,
+          "prob": 0.649,
           "pModel": 0.657,
-          "value": 0.127,
+          "value": 0.013,
           "confidence": 2,
           "analysis": [
             "Nashville Predators (15-9-7, 7-4-4 à l'extérieur) : 3,1 buts marqués, 3,3 encaissés ; 10 derniers : 4-4-2.",
             "Vancouver Canucks (6-25-2, 2-13-0 à domicile) : 2,9 buts marqués, 4,6 encaissés ; 10 derniers : 1-8-1."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.938
         }
       ],
-      "odd": 2.28,
-      "oddOpen": 2.28,
-      "prob": 0.486,
+      "odd": 2.17,
+      "oddOpen": 2.17,
+      "prob": 0.442,
       "status": "pending"
     },
     {
@@ -968,19 +942,20 @@
           },
           "market": "H",
           "label": "Victoire Winnipeg Jets",
-          "odd": 1.7,
-          "oddOpen": 1.7,
+          "odd": 1.72,
+          "oddOpen": 1.72,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.664,
+          "prob": 0.622,
           "pModel": 0.65,
-          "value": 0.129,
-          "confidence": 2,
+          "value": 0.07,
+          "confidence": 1,
           "analysis": [
             "Winnipeg Jets (15-13-5, 8-6-2 à domicile) : 3,1 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
             "Chicago Blackhawks (12-18-2, 4-11-1 à l'extérieur) : 2,3 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.938
         },
         {
           "id": "nba_90fc937b955e4c01e41b871f73b867df-A",
@@ -1003,19 +978,20 @@
           },
           "market": "A",
           "label": "Victoire Toronto Raptors",
-          "odd": 1.33,
-          "oddOpen": 1.33,
+          "odd": 1.35,
+          "oddOpen": 1.35,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.642,
+          "prob": 0.605,
           "pModel": 0.595,
-          "value": -0.146,
-          "confidence": 2,
+          "value": -0.184,
+          "confidence": 1,
           "analysis": [
             "Toronto Raptors (9-13, 4-6 à l'extérieur) : 112,6 pts marqués, 111,5 encaissés par match ; 10 derniers : 4-6.",
             "Milwaukee Bucks (5-19, 4-9 à domicile) : 110,2 pts marqués, 119,7 encaissés par match ; 10 derniers : 4-6."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.938
         },
         {
           "id": "nhl_b62920451369fd2629189d8714720a53-H",
@@ -1038,24 +1014,25 @@
           },
           "market": "H",
           "label": "Victoire Florida Panthers",
-          "odd": 1.84,
-          "oddOpen": 1.84,
+          "odd": 1.74,
+          "oddOpen": 1.74,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.617,
+          "prob": 0.595,
           "pModel": 0.606,
-          "value": 0.136,
+          "value": 0.035,
           "confidence": 1,
           "analysis": [
             "Florida Panthers (18-10-3, 8-4-0 à domicile) : 4,1 buts marqués, 3,3 encaissés ; 10 derniers : 6-3-1.",
             "Pittsburgh Penguins (12-17-2, 5-9-1 à l'extérieur) : 3,3 buts marqués, 3,5 encaissés ; 10 derniers : 5-5-0."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.938
         }
       ],
-      "odd": 4.16,
-      "oddOpen": 4.16,
-      "prob": 0.263,
+      "odd": 4.04,
+      "oddOpen": 4.04,
+      "prob": 0.224,
       "status": "pending"
     },
     {
@@ -1089,19 +1066,20 @@
           },
           "market": "H",
           "label": "Victoire New York Islanders",
-          "odd": 1.92,
-          "oddOpen": 1.92,
+          "odd": 1.86,
+          "oddOpen": 1.86,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.602,
+          "prob": 0.574,
           "pModel": 0.595,
-          "value": 0.156,
+          "value": 0.068,
           "confidence": 1,
           "analysis": [
             "New York Islanders (14-10-6, 6-7-3 à domicile) : 2,8 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
             "Calgary Flames (13-17-2, 6-9-1 à l'extérieur) : 2,2 buts marqués, 3,3 encaissés ; 10 derniers : 3-6-1."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.938
         },
         {
           "id": "nhl_027ce7222f959cf0edd896132754de3b-A",
@@ -1124,19 +1102,20 @@
           },
           "market": "A",
           "label": "Victoire Edmonton Oilers",
-          "odd": 2.25,
-          "oddOpen": 2.25,
+          "odd": 2.15,
+          "oddOpen": 2.15,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.602,
+          "prob": 0.573,
           "pModel": 0.683,
-          "value": 0.355,
+          "value": 0.233,
           "confidence": 1,
           "analysis": [
             "Edmonton Oilers (22-7-4, 13-2-2 à l'extérieur) : 4,1 buts marqués, 2,5 encaissés ; 10 derniers : 5-4-1.",
             "Buffalo Sabres (13-12-5, 5-7-0 à domicile) : 2,7 buts marqués, 3,5 encaissés ; 10 derniers : 5-4-1."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.938
         },
         {
           "id": "nba_8f37fc98874409376b3906a21cdd96fe-H",
@@ -1159,24 +1138,25 @@
           },
           "market": "H",
           "label": "Victoire Miami Heat",
-          "odd": 1.72,
-          "oddOpen": 1.72,
+          "odd": 1.76,
+          "oddOpen": 1.76,
           "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.593,
+          "prob": 0.554,
           "pModel": 0.654,
-          "value": 0.02,
+          "value": -0.025,
           "confidence": 1,
           "analysis": [
             "Miami Heat (14-8, 8-3 à domicile) : 118,5 pts marqués, 118,4 encaissés par match ; 10 derniers : 8-2.",
             "Cleveland Cavaliers (10-13, 3-7 à l'extérieur) : 116,4 pts marqués, 117,1 encaissés par match ; 10 derniers : 4-6."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.938
         }
       ],
-      "odd": 7.43,
-      "oddOpen": 7.43,
-      "prob": 0.215,
+      "odd": 7.04,
+      "oddOpen": 7.04,
+      "prob": 0.182,
       "status": "pending"
     }
   ],
@@ -1567,15 +1547,16 @@
       "oddOpen": 1.2,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.796,
+      "prob": 0.756,
       "pModel": 0.835,
-      "value": -0.045,
-      "confidence": 5,
+      "value": -0.093,
+      "confidence": 4,
       "analysis": [
         "Minnesota Timberwolves (18-6, 8-2 à l'extérieur) : 115,6 pts marqués, 106,3 encaissés par match ; 10 derniers : 8-2.",
         "Sacramento Kings (2-20, 1-12 à domicile) : 106,0 pts marqués, 119,0 encaissés par match ; 10 derniers : 1-9."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
       "id": "nba_34ff61dda661c447d568b9cfa765c26d-A",
@@ -1602,50 +1583,52 @@
       "oddOpen": 1.21,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.737,
+      "prob": 0.699,
       "pModel": 0.721,
-      "value": -0.108,
-      "confidence": 4,
+      "value": -0.154,
+      "confidence": 3,
       "analysis": [
         "Houston Rockets (18-5, 5-4 à l'extérieur) : 118,4 pts marqués, 109,1 encaissés par match ; 10 derniers : 8-2.",
         "LA Clippers (5-17, 4-6 à domicile) : 109,3 pts marqués, 114,9 encaissés par match ; 10 derniers : 1-9."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
-      "id": "nba_9cfc9baa9752f981c0113b26b79b944b-A",
+      "id": "nba_90fc937b955e4c01e41b871f73b867df-A",
       "type": "option",
-      "matchId": "nba_9cfc9baa9752f981c0113b26b79b944b",
+      "matchId": "nba_90fc937b955e4c01e41b871f73b867df",
       "sport": "nba",
       "date": "2026-12-10",
-      "kickoff": "2026-12-11T00:10:00Z",
+      "kickoff": "2026-12-11T01:10:00Z",
       "competition": "NBA",
       "competitionName": "NBA",
       "home": {
-        "name": "Charlotte Hornets",
-        "fullName": "Charlotte Hornets",
+        "name": "Milwaukee Bucks",
+        "fullName": "Milwaukee Bucks",
         "crest": null
       },
       "away": {
-        "name": "New York Knicks",
-        "fullName": "New York Knicks",
+        "name": "Toronto Raptors",
+        "fullName": "Toronto Raptors",
         "crest": null
       },
       "market": "A",
-      "label": "Victoire New York Knicks",
-      "odd": 1.47,
-      "oddOpen": 1.47,
+      "label": "Victoire Toronto Raptors",
+      "odd": 1.35,
+      "oddOpen": 1.35,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.634,
-      "pModel": 0.64,
-      "value": -0.068,
+      "prob": 0.605,
+      "pModel": 0.595,
+      "value": -0.184,
       "confidence": 1,
       "analysis": [
-        "New York Knicks (12-11, 5-5 à l'extérieur) : 109,5 pts marqués, 106,5 encaissés par match ; 10 derniers : 5-5.",
-        "Charlotte Hornets (5-16, 4-7 à domicile) : 102,7 pts marqués, 110,7 encaissés par match ; 10 derniers : 1-9."
+        "Toronto Raptors (9-13, 4-6 à l'extérieur) : 112,6 pts marqués, 111,5 encaissés par match ; 10 derniers : 4-6.",
+        "Milwaukee Bucks (5-19, 4-9 à domicile) : 110,2 pts marqués, 119,7 encaissés par match ; 10 derniers : 4-6."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
       "id": "nhl_b62920451369fd2629189d8714720a53-H",
@@ -1668,17 +1651,126 @@
       },
       "market": "H",
       "label": "Victoire Florida Panthers",
-      "odd": 1.84,
-      "oddOpen": 1.84,
+      "odd": 1.74,
+      "oddOpen": 1.74,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.617,
+      "prob": 0.595,
       "pModel": 0.606,
-      "value": 0.136,
+      "value": 0.035,
       "confidence": 1,
       "analysis": [
         "Florida Panthers (18-10-3, 8-4-0 à domicile) : 4,1 buts marqués, 3,3 encaissés ; 10 derniers : 6-3-1.",
         "Pittsburgh Penguins (12-17-2, 5-9-1 à l'extérieur) : 3,3 buts marqués, 3,5 encaissés ; 10 derniers : 5-5-0."
+      ],
+      "status": "pending",
+      "adjusted": 0.938
+    },
+    {
+      "id": "nba_9cfc9baa9752f981c0113b26b79b944b-A",
+      "type": "option",
+      "matchId": "nba_9cfc9baa9752f981c0113b26b79b944b",
+      "sport": "nba",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "competition": "NBA",
+      "competitionName": "NBA",
+      "home": {
+        "name": "Charlotte Hornets",
+        "fullName": "Charlotte Hornets",
+        "crest": null
+      },
+      "away": {
+        "name": "New York Knicks",
+        "fullName": "New York Knicks",
+        "crest": null
+      },
+      "market": "A",
+      "label": "Victoire New York Knicks",
+      "odd": 1.5,
+      "oddOpen": 1.5,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.595,
+      "pModel": 0.64,
+      "value": -0.108,
+      "confidence": 1,
+      "analysis": [
+        "New York Knicks (12-11, 5-5 à l'extérieur) : 109,5 pts marqués, 106,5 encaissés par match ; 10 derniers : 5-5.",
+        "Charlotte Hornets (5-16, 4-7 à domicile) : 102,7 pts marqués, 110,7 encaissés par match ; 10 derniers : 1-9."
+      ],
+      "status": "pending",
+      "adjusted": 0.938
+    },
+    {
+      "id": "nba_082229b34046755cce9df8b6652744d5-UN",
+      "type": "option",
+      "matchId": "nba_082229b34046755cce9df8b6652744d5",
+      "sport": "nba",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T03:10:00Z",
+      "competition": "NBA",
+      "competitionName": "NBA",
+      "home": {
+        "name": "Golden State Warriors",
+        "fullName": "Golden State Warriors",
+        "crest": null
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "fullName": "Denver Nuggets",
+        "crest": null
+      },
+      "market": "UN",
+      "line": 233.5,
+      "label": "Moins de 233,5 points",
+      "odd": 1.69,
+      "oddOpen": 1.69,
+      "oddSource": "Moyenne FR",
+      "oddApprox": false,
+      "prob": 0.587,
+      "pModel": 0.668,
+      "value": -0.008,
+      "confidence": 1,
+      "analysis": [
+        "Golden State Warriors : 111,3 pts marqués / 112,1 encaissés ; Denver Nuggets : 114,2 / 114,6 par match.",
+        "Total attendu ≈ 226,1 points pour une ligne à 233,5."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nba_0127f11f2b5ec6f56a381eb4782930f2-OV",
+      "type": "option",
+      "matchId": "nba_0127f11f2b5ec6f56a381eb4782930f2",
+      "sport": "nba",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "competition": "NBA",
+      "competitionName": "NBA",
+      "home": {
+        "name": "Philadelphia 76ers",
+        "fullName": "Philadelphia 76ers",
+        "crest": null
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "fullName": "Detroit Pistons",
+        "crest": null
+      },
+      "market": "OV",
+      "line": 213.5,
+      "label": "Plus de 213,5 points",
+      "odd": 1.7,
+      "oddOpen": 1.7,
+      "oddSource": "Moyenne FR",
+      "oddApprox": false,
+      "prob": 0.585,
+      "pModel": 0.664,
+      "value": -0.006,
+      "confidence": 1,
+      "analysis": [
+        "Philadelphia 76ers : 112,9 pts marqués / 111,3 encaissés ; Detroit Pistons : 111,1 / 106,1 par match.",
+        "Total attendu ≈ 220,7 points pour une ligne à 213,5."
       ],
       "status": "pending"
     },
@@ -1703,19 +1795,20 @@
       },
       "market": "H",
       "label": "Victoire New York Islanders",
-      "odd": 1.92,
-      "oddOpen": 1.92,
+      "odd": 1.86,
+      "oddOpen": 1.86,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.602,
+      "prob": 0.574,
       "pModel": 0.595,
-      "value": 0.156,
+      "value": 0.068,
       "confidence": 1,
       "analysis": [
         "New York Islanders (14-10-6, 6-7-3 à domicile) : 2,8 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
         "Calgary Flames (13-17-2, 6-9-1 à l'extérieur) : 2,2 buts marqués, 3,3 encaissés ; 10 derniers : 3-6-1."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
       "id": "nhl_027ce7222f959cf0edd896132754de3b-A",
@@ -1738,158 +1831,54 @@
       },
       "market": "A",
       "label": "Victoire Edmonton Oilers",
-      "odd": 2.25,
-      "oddOpen": 2.25,
+      "odd": 2.15,
+      "oddOpen": 2.15,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.602,
+      "prob": 0.573,
       "pModel": 0.683,
-      "value": 0.355,
+      "value": 0.233,
       "confidence": 1,
       "analysis": [
         "Edmonton Oilers (22-7-4, 13-2-2 à l'extérieur) : 4,1 buts marqués, 2,5 encaissés ; 10 derniers : 5-4-1.",
         "Buffalo Sabres (13-12-5, 5-7-0 à domicile) : 2,7 buts marqués, 3,5 encaissés ; 10 derniers : 5-4-1."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.938
     },
     {
-      "id": "nba_8f37fc98874409376b3906a21cdd96fe-H",
+      "id": "nhl_1b64dc41da9a0ffa7652f67a674cf87d-OV",
       "type": "option",
-      "matchId": "nba_8f37fc98874409376b3906a21cdd96fe",
-      "sport": "nba",
-      "date": "2026-12-10",
-      "kickoff": "2026-12-11T00:40:00Z",
-      "competition": "NBA",
-      "competitionName": "NBA",
-      "home": {
-        "name": "Miami Heat",
-        "fullName": "Miami Heat",
-        "crest": null
-      },
-      "away": {
-        "name": "Cleveland Cavaliers",
-        "fullName": "Cleveland Cavaliers",
-        "crest": null
-      },
-      "market": "H",
-      "label": "Victoire Miami Heat",
-      "odd": 1.72,
-      "oddOpen": 1.72,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.593,
-      "pModel": 0.654,
-      "value": 0.02,
-      "confidence": 1,
-      "analysis": [
-        "Miami Heat (14-8, 8-3 à domicile) : 118,5 pts marqués, 118,4 encaissés par match ; 10 derniers : 8-2.",
-        "Cleveland Cavaliers (10-13, 3-7 à l'extérieur) : 116,4 pts marqués, 117,1 encaissés par match ; 10 derniers : 4-6."
-      ],
-      "status": "pending"
-    },
-    {
-      "id": "nba_0127f11f2b5ec6f56a381eb4782930f2-H",
-      "type": "option",
-      "matchId": "nba_0127f11f2b5ec6f56a381eb4782930f2",
-      "sport": "nba",
+      "matchId": "nhl_1b64dc41da9a0ffa7652f67a674cf87d",
+      "sport": "nhl",
       "date": "2026-12-10",
       "kickoff": "2026-12-11T00:10:00Z",
-      "competition": "NBA",
-      "competitionName": "NBA",
+      "competition": "NHL",
+      "competitionName": "NHL",
       "home": {
-        "name": "Philadelphia 76ers",
-        "fullName": "Philadelphia 76ers",
+        "name": "Columbus Blue Jackets",
+        "fullName": "Columbus Blue Jackets",
         "crest": null
       },
       "away": {
-        "name": "Detroit Pistons",
-        "fullName": "Detroit Pistons",
+        "name": "Minnesota Wild",
+        "fullName": "Minnesota Wild",
         "crest": null
       },
-      "market": "H",
-      "label": "Victoire Philadelphia 76ers",
-      "odd": 1.44,
-      "oddOpen": 1.44,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.587,
-      "pModel": 0.538,
-      "value": -0.154,
-      "confidence": 1,
-      "analysis": [
-        "Philadelphia 76ers (18-6, 10-3 à domicile) : 112,9 pts marqués, 111,3 encaissés par match ; 10 derniers : 7-3.",
-        "Detroit Pistons (14-8, 8-3 à l'extérieur) : 111,1 pts marqués, 106,1 encaissés par match ; 10 derniers : 6-4."
-      ],
-      "status": "pending"
-    },
-    {
-      "id": "nba_97c753cd144d320869fe16855811442c-A",
-      "type": "option",
-      "matchId": "nba_97c753cd144d320869fe16855811442c",
-      "sport": "nba",
-      "date": "2026-12-10",
-      "kickoff": "2026-12-11T00:10:00Z",
-      "competition": "NBA",
-      "competitionName": "NBA",
-      "home": {
-        "name": "Washington Wizards",
-        "fullName": "Washington Wizards",
-        "crest": null
-      },
-      "away": {
-        "name": "Indiana Pacers",
-        "fullName": "Indiana Pacers",
-        "crest": null
-      },
-      "market": "A",
-      "label": "Victoire Indiana Pacers",
-      "odd": 1.44,
-      "oddOpen": 1.44,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.572,
-      "pModel": 0.505,
-      "value": -0.177,
-      "confidence": 1,
-      "analysis": [
-        "Indiana Pacers (9-14, 5-7 à l'extérieur) : 113,3 pts marqués, 114,7 encaissés par match ; 10 derniers : 4-6.",
-        "Washington Wizards (8-15, 3-7 à domicile) : 110,1 pts marqués, 116,3 encaissés par match ; 10 derniers : 4-6."
-      ],
-      "status": "pending"
-    },
-    {
-      "id": "nba_082229b34046755cce9df8b6652744d5-UN",
-      "type": "option",
-      "matchId": "nba_082229b34046755cce9df8b6652744d5",
-      "sport": "nba",
-      "date": "2026-12-10",
-      "kickoff": "2026-12-11T03:10:00Z",
-      "competition": "NBA",
-      "competitionName": "NBA",
-      "home": {
-        "name": "Golden State Warriors",
-        "fullName": "Golden State Warriors",
-        "crest": null
-      },
-      "away": {
-        "name": "Denver Nuggets",
-        "fullName": "Denver Nuggets",
-        "crest": null
-      },
-      "market": "UN",
-      "line": 231.5,
-      "label": "Moins de 231,5 points",
-      "odd": 1.68,
-      "oddOpen": 1.68,
+      "market": "OV",
+      "line": 5.5,
+      "label": "Plus de 5,5 buts",
+      "odd": 1.55,
+      "oddOpen": 1.55,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
       "prob": 0.562,
-      "pModel": 0.624,
-      "value": -0.055,
+      "pModel": 0.595,
+      "value": -0.128,
       "confidence": 1,
       "analysis": [
-        "Golden State Warriors : 111,3 pts marqués / 112,1 encaissés ; Denver Nuggets : 114,2 / 114,6 par match.",
-        "Total attendu ≈ 226,1 points pour une ligne à 231,5."
+        "Buts attendus : 3,0 pour St. Louis Blues, 3,2 pour Minnesota Wild.",
+        "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
       ],
       "status": "pending"
     }
@@ -1898,6 +1887,6 @@
     "europe": 36,
     "nuit": 24
   },
-  "updatedAt": "2026-12-10T21:54:56.869Z",
+  "updatedAt": "2026-12-10T22:05:49.216Z",
   "oddsUpdatedAt": "2026-12-10T17:27:01.358Z"
 }
