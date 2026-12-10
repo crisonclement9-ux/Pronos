@@ -1089,9 +1089,9 @@
       "oddOpen": 1.26,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.656,
+      "prob": 0.658,
       "pModel": 0.658,
-      "value": -0.173,
+      "value": -0.171,
       "confidence": 2,
       "analysis": [
         "Orlando Magic (11-10, 1-6 à domicile) : 108,2 pts marqués, 109,7 encaissés par match ; 10 derniers : 7-3.",
@@ -1202,7 +1202,7 @@
       "profit": 8.44
     }
   },
-  "updatedAt": "2026-12-10T22:24:24.318Z",
+  "updatedAt": "2026-12-10T22:26:56.588Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -2761,13 +2761,13 @@
           "market": "UN",
           "line": 233.5,
           "label": "Moins de 233,5 points",
-          "odd": 1.7,
-          "oddOpen": 1.7,
+          "odd": 1.69,
+          "oddOpen": 1.69,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.587,
+          "prob": 0.588,
           "pModel": 0.668,
-          "value": -0.002,
+          "value": -0.007,
           "confidence": 1,
           "analysis": [
             "Golden State Warriors : 111,3 pts marqués / 112,1 encaissés ; Denver Nuggets : 114,2 / 114,6 par match.",
@@ -2776,8 +2776,8 @@
           "status": "pending"
         }
       ],
-      "odd": 3.54,
-      "oddOpen": 3.54,
+      "odd": 3.52,
+      "oddOpen": 3.52,
       "prob": 0.238,
       "status": "pending"
     },
@@ -2792,38 +2792,38 @@
       "kickoff": "2026-12-11T00:10:00Z",
       "legs": [
         {
-          "id": "nba_0127f11f2b5ec6f56a381eb4782930f2-OV",
+          "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-OV",
           "type": "leg",
-          "matchId": "nba_0127f11f2b5ec6f56a381eb4782930f2",
-          "sport": "nba",
+          "matchId": "nhl_6dacdae4979ae754c7a39c8bde25ff46",
+          "sport": "nhl",
           "date": "2026-12-10",
           "kickoff": "2026-12-11T00:10:00Z",
-          "competition": "NBA",
-          "competitionName": "NBA",
+          "competition": "NHL",
+          "competitionName": "NHL",
           "home": {
-            "name": "Philadelphia 76ers",
-            "fullName": "Philadelphia 76ers",
+            "name": "Winnipeg Jets",
+            "fullName": "Winnipeg Jets",
             "crest": null
           },
           "away": {
-            "name": "Detroit Pistons",
-            "fullName": "Detroit Pistons",
+            "name": "Chicago Blackhawks",
+            "fullName": "Chicago Blackhawks",
             "crest": null
           },
           "market": "OV",
-          "line": 213.5,
-          "label": "Plus de 213,5 points",
-          "odd": 1.7,
-          "oddOpen": 1.7,
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.77,
+          "oddOpen": 1.77,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.585,
-          "pModel": 0.664,
-          "value": -0.006,
+          "prob": 0.477,
+          "pModel": 0.488,
+          "value": -0.155,
           "confidence": 1,
           "analysis": [
-            "Philadelphia 76ers : 112,9 pts marqués / 111,3 encaissés ; Detroit Pistons : 111,1 / 106,1 par match.",
-            "Total attendu ≈ 220,7 points pour une ligne à 213,5."
+            "Buts attendus : 3,6 pour Winnipeg Jets, 2,7 pour Chicago Blackhawks.",
+            "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
           "status": "pending"
         },
@@ -2864,45 +2864,45 @@
           "status": "pending"
         },
         {
-          "id": "nhl_1b64dc41da9a0ffa7652f67a674cf87d-H",
+          "id": "nhl_f5f6ac810876c8f95af2db0717fdce20-UN",
           "type": "leg",
-          "matchId": "nhl_1b64dc41da9a0ffa7652f67a674cf87d",
+          "matchId": "nhl_f5f6ac810876c8f95af2db0717fdce20",
           "sport": "nhl",
           "date": "2026-12-10",
           "kickoff": "2026-12-11T00:10:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Columbus Blue Jackets",
-            "fullName": "Columbus Blue Jackets",
+            "name": "New York Islanders",
+            "fullName": "New York Islanders",
             "crest": null
           },
           "away": {
-            "name": "Minnesota Wild",
-            "fullName": "Minnesota Wild",
+            "name": "Calgary Flames",
+            "fullName": "Calgary Flames",
             "crest": null
           },
-          "market": "H",
-          "label": "Victoire Columbus Blue Jackets",
-          "odd": 2.01,
-          "oddOpen": 2.01,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.438,
-          "pModel": 0.477,
-          "value": -0.12,
+          "market": "UN",
+          "line": 5.5,
+          "label": "Moins de 5,5 buts",
+          "odd": 1.83,
+          "oddOpen": 1.83,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.479,
+          "pModel": 0.506,
+          "value": -0.124,
           "confidence": 1,
           "analysis": [
-            "St. Louis Blues (17-11-3, 12-5-1 à domicile) : 3,7 buts marqués, 3,0 encaissés ; 10 derniers : 7-2-1.",
-            "Minnesota Wild (21-6-6, 14-4-3 à l'extérieur) : 3,6 buts marqués, 2,3 encaissés ; 10 derniers : 5-3-2."
+            "Buts attendus : 3,1 pour New York Islanders, 2,5 pour Calgary Flames.",
+            "Total attendu ≈ 5,8 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "pending"
         }
       ],
-      "odd": 5.91,
-      "oddOpen": 5.91,
-      "prob": 0.148,
+      "odd": 5.6,
+      "oddOpen": 5.6,
+      "prob": 0.132,
       "status": "pending"
     },
     {
@@ -3024,40 +3024,40 @@
           "status": "pending"
         },
         {
-          "id": "nba_97c753cd144d320869fe16855811442c-UN",
+          "id": "nba_8f37fc98874409376b3906a21cdd96fe-H",
           "type": "leg",
-          "matchId": "nba_97c753cd144d320869fe16855811442c",
+          "matchId": "nba_8f37fc98874409376b3906a21cdd96fe",
           "sport": "nba",
           "date": "2026-12-10",
-          "kickoff": "2026-12-11T00:10:00Z",
+          "kickoff": "2026-12-11T00:40:00Z",
           "competition": "NBA",
           "competitionName": "NBA",
           "home": {
-            "name": "Washington Wizards",
-            "fullName": "Washington Wizards",
+            "name": "Miami Heat",
+            "fullName": "Miami Heat",
             "crest": null
           },
           "away": {
-            "name": "Indiana Pacers",
-            "fullName": "Indiana Pacers",
+            "name": "Cleveland Cavaliers",
+            "fullName": "Cleveland Cavaliers",
             "crest": null
           },
-          "market": "UN",
-          "line": 232.5,
-          "label": "Moins de 232,5 points",
-          "odd": 1.73,
-          "oddOpen": 1.73,
-          "oddSource": "Moyenne FR",
+          "market": "H",
+          "label": "Victoire Miami Heat",
+          "odd": 1.76,
+          "oddOpen": 1.76,
+          "oddSource": "Winamax",
           "oddApprox": false,
-          "prob": 0.557,
-          "pModel": 0.622,
-          "value": -0.036,
+          "prob": 0.554,
+          "pModel": 0.654,
+          "value": -0.025,
           "confidence": 1,
           "analysis": [
-            "Washington Wizards : 110,1 pts marqués / 116,3 encaissés ; Indiana Pacers : 113,3 / 114,7 par match.",
-            "Total attendu ≈ 227,2 points pour une ligne à 232,5."
+            "Miami Heat (14-8, 8-3 à domicile) : 118,5 pts marqués, 118,4 encaissés par match ; 10 derniers : 8-2.",
+            "Cleveland Cavaliers (10-13, 3-7 à l'extérieur) : 116,4 pts marqués, 117,1 encaissés par match ; 10 derniers : 4-6."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.938
         },
         {
           "id": "nba_082229b34046755cce9df8b6652744d5-UN",
@@ -3081,13 +3081,13 @@
           "market": "UN",
           "line": 233.5,
           "label": "Moins de 233,5 points",
-          "odd": 1.7,
-          "oddOpen": 1.7,
+          "odd": 1.69,
+          "oddOpen": 1.69,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.587,
+          "prob": 0.588,
           "pModel": 0.668,
-          "value": -0.002,
+          "value": -0.007,
           "confidence": 1,
           "analysis": [
             "Golden State Warriors : 111,3 pts marqués / 112,1 encaissés ; Denver Nuggets : 114,2 / 114,6 par match.",
@@ -3240,8 +3240,8 @@
           "adjusted": 0.938
         }
       ],
-      "odd": 100.41,
-      "oddOpen": 100.41,
+      "odd": 101.55,
+      "oddOpen": 101.55,
       "prob": 0.0079,
       "status": "pending"
     }
