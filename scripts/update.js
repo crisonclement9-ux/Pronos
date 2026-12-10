@@ -847,13 +847,13 @@ function selectCombos(all, today, universe = 'europe') {
     // Jusqu'à 3 sélections par match (pour avoir des cotes variées), sur les 12 matchs les plus fiables
     const byMatch = {};
     // Chaque match ne sert que dans UN seul combiné : si une sélection perd, elle ne fait pas tomber les autres combinés
-    for (const c of cands.filter((x) => x.pFinal >= L.minProb && !usedMatches.has(x.matchId) && (L.level !== 'safe' || (x.oddSource === 'Winamax' && (x.value == null || x.value >= -0.07))))) (byMatch[c.matchId] = byMatch[c.matchId] || []).push(c);
+    for (const c of cands.filter((x) => x.pFinal >= L.minProb && !usedMatches.has(x.matchId) && (L.level !== 'safe' || x.oddSource === 'Winamax'))) (byMatch[c.matchId] = byMatch[c.matchId] || []).push(c);
     const pool = Object.values(byMatch)
       .map((list) => list.sort((a, b) => b.pFinal - a.pFinal).slice(0, 3))
       .sort((a, b) => b[0].pFinal - a[0].pFinal).slice(0, 12).flat();
     const r = L.level === 'safe'
       // Safe : cote entre 2 et 3 (minimum 2, sans exception), 2 à 4 matchs, les plus probables possible.
-      // Chaque sélection doit être jugée solide par l'analyse ET pas surcotée par rapport à Winamax.
+      // Chaque sélection doit être jugée solide par l'analyse (≥ 58 % après calibration) et avoir une vraie cote Winamax.
       ? bestCombo(pool, [2, 3, 4], 2, null, seen, 3)
       : bestCombo(pool, [3], L.target, null, seen) || bestCombo(pool, [2], L.target, null, seen) ||
         bestCombo(pool, [3], L.target * 0.8, null, seen) || bestCombo(pool, [2], L.target * 0.8, null, seen);
