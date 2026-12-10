@@ -589,7 +589,8 @@
         "New Jersey Devils (23-8-0, 13-3-0 à domicile) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
         "Detroit Red Wings (10-16-3, 5-6-2 à l'extérieur) : 2,5 buts marqués, 3,0 encaissés ; 10 derniers : 3-7-0."
       ],
-      "status": "pending"
+      "status": "won",
+      "score": "7-1"
     },
     {
       "type": "safe",
@@ -624,7 +625,8 @@
         "Los Angeles Kings (12-13-2, 5-9-0 à domicile) : 2,9 buts marqués, 3,5 encaissés ; 10 derniers : 7-3-0.",
         "San Jose Sharks (14-17-3, 6-10-2 à l'extérieur) : 2,7 buts marqués, 4,4 encaissés ; 10 derniers : 4-5-1."
       ],
-      "status": "pending"
+      "status": "won",
+      "score": "6-3"
     },
     {
       "type": "grosse",
@@ -767,7 +769,8 @@
         "Toronto Maple Leafs (11-15-5, 6-4-3 à l'extérieur) : 3,9 buts marqués, 3,4 encaissés ; 10 derniers : 3-4-3.",
         "Dallas Stars (18-9-2, 10-6-0 à domicile) : 2,8 buts marqués, 2,8 encaissés ; 10 derniers : 7-3-0."
       ],
-      "status": "pending"
+      "status": "lost",
+      "score": "3-0"
     },
     {
       "type": "grosse",
@@ -802,7 +805,8 @@
         "San Jose Sharks (14-17-3, 6-10-2 à l'extérieur) : 2,7 buts marqués, 4,4 encaissés ; 10 derniers : 4-5-1.",
         "Los Angeles Kings (12-13-2, 5-9-0 à domicile) : 2,9 buts marqués, 3,5 encaissés ; 10 derniers : 7-3-0."
       ],
-      "status": "pending"
+      "status": "lost",
+      "score": "6-3"
     },
     {
       "type": "grosse",
@@ -837,39 +841,495 @@
         "Detroit Red Wings (10-16-3, 5-6-2 à l'extérieur) : 2,5 buts marqués, 3,0 encaissés ; 10 derniers : 3-7-0.",
         "New Jersey Devils (23-8-0, 13-3-0 à domicile) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0."
       ],
+      "status": "lost",
+      "score": "7-1"
+    },
+    {
+      "id": "oa_b6223a8630a2bb549b8b0b92db3a673d-X2",
+      "type": "safe",
+      "matchId": "oa_b6223a8630a2bb549b8b0b92db3a673d",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-10T17:45:00Z",
+      "competition": "EL",
+      "competitionName": "Europa League",
+      "home": {
+        "name": "Omonoia FC",
+        "fullName": "Omonoia FC",
+        "crest": null
+      },
+      "away": {
+        "name": "Celtic",
+        "fullName": "Celtic",
+        "crest": null
+      },
+      "market": "X2",
+      "label": "Nul ou Celtic",
+      "odd": 1.26,
+      "oddOpen": 1.26,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.672,
+      "pModel": null,
+      "value": null,
+      "confidence": 2,
+      "analysis": [
+        "Selon les bookmakers : Omonoia FC 31 % · nul 26 % · Celtic 44 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+      ],
+      "status": "pending",
+      "light": true
+    },
+    {
+      "id": "oa_2e5ea90c709ce99730ba75eede871274-1X",
+      "type": "safe",
+      "matchId": "oa_2e5ea90c709ce99730ba75eede871274",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-10T17:45:00Z",
+      "competition": "EL",
+      "competitionName": "Europa League",
+      "home": {
+        "name": "Marseille",
+        "fullName": "Marseille",
+        "crest": null
+      },
+      "away": {
+        "name": "Celta Vigo",
+        "fullName": "Celta Vigo",
+        "crest": null
+      },
+      "market": "1X",
+      "label": "Marseille ou nul",
+      "odd": 1.3,
+      "oddOpen": 1.3,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.657,
+      "pModel": null,
+      "value": null,
+      "confidence": 2,
+      "analysis": [
+        "Selon les bookmakers : Marseille 41 % · nul 26 % · Celta Vigo 32 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+      ],
+      "status": "pending",
+      "light": true
+    },
+    {
+      "id": "oa_41c7087b2fc732932a7f4fb1fbe9c949-1X",
+      "type": "safe",
+      "matchId": "oa_41c7087b2fc732932a7f4fb1fbe9c949",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-10T20:00:00Z",
+      "competition": "EL",
+      "competitionName": "Europa League",
+      "home": {
+        "name": "Lyon",
+        "fullName": "Lyon",
+        "crest": null
+      },
+      "away": {
+        "name": "Union Saint-Gilloise",
+        "fullName": "Union Saint-Gilloise",
+        "crest": null
+      },
+      "market": "1X",
+      "label": "Lyon ou nul",
+      "odd": 1.33,
+      "oddOpen": 1.33,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.648,
+      "pModel": null,
+      "value": null,
+      "confidence": 2,
+      "analysis": [
+        "Selon les bookmakers : Lyon 40 % · nul 27 % · Union Saint-Gilloise 33 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+      ],
+      "status": "pending",
+      "light": true
+    },
+    {
+      "id": "oa_29b7977e60b22e9a6f53559a55d5c4e9-1",
+      "type": "safe",
+      "matchId": "oa_29b7977e60b22e9a6f53559a55d5c4e9",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-10T17:45:00Z",
+      "competition": "EL",
+      "competitionName": "Europa League",
+      "home": {
+        "name": "AZ Alkmaar",
+        "fullName": "AZ Alkmaar",
+        "crest": null
+      },
+      "away": {
+        "name": "SK Sturm Graz",
+        "fullName": "SK Sturm Graz",
+        "crest": null
+      },
+      "market": "1",
+      "label": "Victoire AZ Alkmaar",
+      "odd": 1.35,
+      "oddOpen": 1.35,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.646,
+      "pModel": null,
+      "value": null,
+      "confidence": 2,
+      "analysis": [
+        "Selon les bookmakers : AZ Alkmaar 67 % · nul 19 % · SK Sturm Graz 15 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+      ],
+      "status": "pending",
+      "light": true
+    },
+    {
+      "id": "oa_6c9201a6b009c1ef18018ccbaf9c8e58-X2",
+      "type": "safe",
+      "matchId": "oa_6c9201a6b009c1ef18018ccbaf9c8e58",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-10T20:00:00Z",
+      "competition": "EL",
+      "competitionName": "Europa League",
+      "home": {
+        "name": "Lech Poznań",
+        "fullName": "Lech Poznań",
+        "crest": null
+      },
+      "away": {
+        "name": "Ferencváros TC",
+        "fullName": "Ferencváros TC",
+        "crest": null
+      },
+      "market": "X2",
+      "label": "Nul ou Ferencváros TC",
+      "odd": 1.32,
+      "oddOpen": 1.32,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.642,
+      "pModel": null,
+      "value": null,
+      "confidence": 2,
+      "analysis": [
+        "Selon les bookmakers : Lech Poznań 34 % · nul 27 % · Ferencváros TC 39 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+      ],
+      "status": "pending",
+      "light": true
+    },
+    {
+      "id": "nba_478c873076947541deaa246014de6935-H",
+      "type": "safe",
+      "matchId": "nba_478c873076947541deaa246014de6935",
+      "sport": "nba",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T03:10:00Z",
+      "competition": "NBA",
+      "competitionName": "NBA",
+      "home": {
+        "name": "Los Angeles Lakers",
+        "fullName": "Los Angeles Lakers",
+        "crest": null
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "fullName": "Utah Jazz",
+        "crest": null
+      },
+      "market": "H",
+      "label": "Victoire Los Angeles Lakers",
+      "odd": 1.36,
+      "oddOpen": 1.36,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.725,
+      "pModel": 0.779,
+      "value": -0.014,
+      "confidence": 3,
+      "analysis": [
+        "Los Angeles Lakers (18-5, 8-2 à domicile) : 117,3 pts marqués, 111,7 encaissés par match ; 10 derniers : 7-3.",
+        "Utah Jazz (6-18, 3-8 à l'extérieur) : 109,5 pts marqués, 114,8 encaissés par match ; 10 derniers : 5-5."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nba_08522dc3db2b639b91f104d6bfb17fc4-H",
+      "type": "safe",
+      "matchId": "nba_08522dc3db2b639b91f104d6bfb17fc4",
+      "sport": "nba",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "competition": "NBA",
+      "competitionName": "NBA",
+      "home": {
+        "name": "Orlando Magic",
+        "fullName": "Orlando Magic",
+        "crest": null
+      },
+      "away": {
+        "name": "Chicago Bulls",
+        "fullName": "Chicago Bulls",
+        "crest": null
+      },
+      "market": "H",
+      "label": "Victoire Orlando Magic",
+      "odd": 1.26,
+      "oddOpen": 1.26,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.693,
+      "pModel": 0.658,
+      "value": -0.126,
+      "confidence": 3,
+      "analysis": [
+        "Orlando Magic (11-10, 1-6 à domicile) : 108,2 pts marqués, 109,7 encaissés par match ; 10 derniers : 7-3.",
+        "Chicago Bulls (8-14, 4-6 à l'extérieur) : 114,6 pts marqués, 121,1 encaissés par match ; 10 derniers : 5-5."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_456ee3d3fa53a44da6a036690af83fd9-A",
+      "type": "safe",
+      "matchId": "nhl_456ee3d3fa53a44da6a036690af83fd9",
+      "sport": "nhl",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T02:10:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Vancouver Canucks",
+        "fullName": "Vancouver Canucks",
+        "crest": null
+      },
+      "away": {
+        "name": "Nashville Predators",
+        "fullName": "Nashville Predators",
+        "crest": null
+      },
+      "market": "A",
+      "label": "Victoire Nashville Predators",
+      "odd": 1.68,
+      "oddOpen": 1.68,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.671,
+      "pModel": 0.657,
+      "value": 0.127,
+      "confidence": 2,
+      "analysis": [
+        "Nashville Predators (15-9-7, 7-4-4 à l'extérieur) : 3,1 buts marqués, 3,3 encaissés ; 10 derniers : 4-4-2.",
+        "Vancouver Canucks (6-25-2, 2-13-0 à domicile) : 2,9 buts marqués, 4,6 encaissés ; 10 derniers : 1-8-1."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-H",
+      "type": "safe",
+      "matchId": "nhl_6dacdae4979ae754c7a39c8bde25ff46",
+      "sport": "nhl",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Winnipeg Jets",
+        "fullName": "Winnipeg Jets",
+        "crest": null
+      },
+      "away": {
+        "name": "Chicago Blackhawks",
+        "fullName": "Chicago Blackhawks",
+        "crest": null
+      },
+      "market": "H",
+      "label": "Victoire Winnipeg Jets",
+      "odd": 1.7,
+      "oddOpen": 1.7,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.664,
+      "pModel": 0.65,
+      "value": 0.129,
+      "confidence": 2,
+      "analysis": [
+        "Winnipeg Jets (15-13-5, 8-6-2 à domicile) : 3,1 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
+        "Chicago Blackhawks (12-18-2, 4-11-1 à l'extérieur) : 2,3 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nba_90fc937b955e4c01e41b871f73b867df-A",
+      "type": "safe",
+      "matchId": "nba_90fc937b955e4c01e41b871f73b867df",
+      "sport": "nba",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T01:10:00Z",
+      "competition": "NBA",
+      "competitionName": "NBA",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "fullName": "Milwaukee Bucks",
+        "crest": null
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "fullName": "Toronto Raptors",
+        "crest": null
+      },
+      "market": "A",
+      "label": "Victoire Toronto Raptors",
+      "odd": 1.33,
+      "oddOpen": 1.33,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.642,
+      "pModel": 0.595,
+      "value": -0.146,
+      "confidence": 2,
+      "analysis": [
+        "Toronto Raptors (9-13, 4-6 à l'extérieur) : 112,6 pts marqués, 111,5 encaissés par match ; 10 derniers : 4-6.",
+        "Milwaukee Bucks (5-19, 4-9 à domicile) : 110,2 pts marqués, 119,7 encaissés par match ; 10 derniers : 4-6."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_35dddd31c396b6cd5573b92259be43a0-H",
+      "type": "grosse",
+      "matchId": "nhl_35dddd31c396b6cd5573b92259be43a0",
+      "sport": "nhl",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T02:40:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Seattle Kraken",
+        "fullName": "Seattle Kraken",
+        "crest": null
+      },
+      "away": {
+        "name": "Washington Capitals",
+        "fullName": "Washington Capitals",
+        "crest": null
+      },
+      "market": "H",
+      "label": "Victoire Seattle Kraken",
+      "odd": 3.15,
+      "oddOpen": 3.15,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.43,
+      "pModel": 0.489,
+      "value": 0.354,
+      "confidence": 1,
+      "analysis": [
+        "Seattle Kraken (14-12-3, 9-6-1 à domicile) : 3,2 buts marqués, 3,1 encaissés ; 10 derniers : 4-4-2.",
+        "Washington Capitals (15-13-0, 6-6-0 à l'extérieur) : 3,7 buts marqués, 3,4 encaissés ; 10 derniers : 5-5-0."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_fdc77c491b14b9cce2d565849c6b7bf9-A",
+      "type": "grosse",
+      "matchId": "nhl_fdc77c491b14b9cce2d565849c6b7bf9",
+      "sport": "nhl",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Montréal Canadiens",
+        "fullName": "Montréal Canadiens",
+        "crest": null
+      },
+      "away": {
+        "name": "Anaheim Ducks",
+        "fullName": "Anaheim Ducks",
+        "crest": null
+      },
+      "market": "A",
+      "label": "Victoire Anaheim Ducks",
+      "odd": 2.85,
+      "oddOpen": 2.85,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.461,
+      "pModel": 0.514,
+      "value": 0.313,
+      "confidence": 1,
+      "analysis": [
+        "Anaheim Ducks (14-16-2, 7-9-0 à l'extérieur) : 3,3 buts marqués, 3,9 encaissés ; 10 derniers : 3-6-1.",
+        "Montréal Canadiens (15-12-5, 6-8-3 à domicile) : 2,8 buts marqués, 3,4 encaissés ; 10 derniers : 2-7-1."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_1b64dc41da9a0ffa7652f67a674cf87d-H",
+      "type": "grosse",
+      "matchId": "nhl_1b64dc41da9a0ffa7652f67a674cf87d",
+      "sport": "nhl",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Columbus Blue Jackets",
+        "fullName": "Columbus Blue Jackets",
+        "crest": null
+      },
+      "away": {
+        "name": "Minnesota Wild",
+        "fullName": "Minnesota Wild",
+        "crest": null
+      },
+      "market": "H",
+      "label": "Victoire Columbus Blue Jackets",
+      "odd": 2.85,
+      "oddOpen": 2.85,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.445,
+      "pModel": 0.477,
+      "value": 0.267,
+      "confidence": 1,
+      "analysis": [
+        "St. Louis Blues (17-11-3, 12-5-1 à domicile) : 3,7 buts marqués, 3,0 encaissés ; 10 derniers : 7-2-1.",
+        "Minnesota Wild (21-6-6, 14-4-3 à l'extérieur) : 3,6 buts marqués, 2,3 encaissés ; 10 derniers : 5-3-2."
+      ],
       "status": "pending"
     }
   ],
   "stats": {
     "safe": {
-      "total": 12,
-      "won": 10,
+      "total": 14,
+      "won": 12,
       "lost": 2,
-      "rate": 0.833,
-      "profit": 1.52,
-      "roi": 0.127
+      "rate": 0.857,
+      "profit": 2.9,
+      "roi": 0.207
     },
     "grosse": {
-      "total": 7,
+      "total": 10,
       "won": 1,
-      "lost": 6,
-      "rate": 0.143,
-      "profit": -4.15,
-      "roi": -0.593
+      "lost": 9,
+      "rate": 0.1,
+      "profit": -7.15,
+      "roi": -0.715
     },
     "combo": {
-      "total": 9,
-      "won": 6,
+      "total": 10,
+      "won": 7,
       "lost": 3,
-      "rate": 0.667,
-      "profit": 12.65,
-      "roi": 1.406
+      "rate": 0.7,
+      "profit": 14.51,
+      "roi": 1.451
     },
     "all": {
-      "profit": 10.02
+      "profit": 10.26
     }
   },
-  "updatedAt": "2026-12-10T00:31:51.496Z",
+  "updatedAt": "2026-12-10T07:36:24.273Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -1899,7 +2359,8 @@
             "New Jersey Devils (23-8-0, 13-3-0 à domicile) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
             "Detroit Red Wings (10-16-3, 5-6-2 à l'extérieur) : 2,5 buts marqués, 3,0 encaissés ; 10 derniers : 3-7-0."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "7-1"
         },
         {
           "id": "nhl_9d1fd3f54c81ab258ef6e2ffb752b346-H",
@@ -1934,12 +2395,704 @@
             "Los Angeles Kings (12-13-2, 5-9-0 à domicile) : 2,9 buts marqués, 3,5 encaissés ; 10 derniers : 7-3-0.",
             "San Jose Sharks (14-17-3, 6-10-2 à l'extérieur) : 2,7 buts marqués, 4,4 encaissés ; 10 derniers : 4-5-1."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "6-3"
         }
       ],
       "odd": 2.86,
       "oddOpen": 2.86,
       "prob": 0.442,
+      "status": "won"
+    },
+    {
+      "id": "combo-2026-12-10-safe",
+      "type": "combo",
+      "level": "safe",
+      "universe": "europe",
+      "name": "Combiné safe",
+      "icon": "🛡️",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-10T17:45:00Z",
+      "legs": [
+        {
+          "id": "oa_2e5ea90c709ce99730ba75eede871274-1X",
+          "type": "leg",
+          "matchId": "oa_2e5ea90c709ce99730ba75eede871274",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T17:45:00Z",
+          "competition": "EL",
+          "competitionName": "Europa League",
+          "home": {
+            "name": "Marseille",
+            "fullName": "Marseille",
+            "crest": null
+          },
+          "away": {
+            "name": "Celta Vigo",
+            "fullName": "Celta Vigo",
+            "crest": null
+          },
+          "market": "1X",
+          "label": "Marseille ou nul",
+          "odd": 1.3,
+          "oddOpen": 1.3,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.657,
+          "pModel": null,
+          "value": null,
+          "confidence": 2,
+          "analysis": [
+            "Selon les bookmakers : Marseille 41 % · nul 26 % · Celta Vigo 32 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+          ],
+          "status": "pending",
+          "light": true
+        },
+        {
+          "id": "oa_41c7087b2fc732932a7f4fb1fbe9c949-1X",
+          "type": "leg",
+          "matchId": "oa_41c7087b2fc732932a7f4fb1fbe9c949",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00Z",
+          "competition": "EL",
+          "competitionName": "Europa League",
+          "home": {
+            "name": "Lyon",
+            "fullName": "Lyon",
+            "crest": null
+          },
+          "away": {
+            "name": "Union Saint-Gilloise",
+            "fullName": "Union Saint-Gilloise",
+            "crest": null
+          },
+          "market": "1X",
+          "label": "Lyon ou nul",
+          "odd": 1.33,
+          "oddOpen": 1.33,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.648,
+          "pModel": null,
+          "value": null,
+          "confidence": 2,
+          "analysis": [
+            "Selon les bookmakers : Lyon 40 % · nul 27 % · Union Saint-Gilloise 33 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+          ],
+          "status": "pending",
+          "light": true
+        },
+        {
+          "id": "oa_29b7977e60b22e9a6f53559a55d5c4e9-1",
+          "type": "leg",
+          "matchId": "oa_29b7977e60b22e9a6f53559a55d5c4e9",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T17:45:00Z",
+          "competition": "EL",
+          "competitionName": "Europa League",
+          "home": {
+            "name": "AZ Alkmaar",
+            "fullName": "AZ Alkmaar",
+            "crest": null
+          },
+          "away": {
+            "name": "SK Sturm Graz",
+            "fullName": "SK Sturm Graz",
+            "crest": null
+          },
+          "market": "1",
+          "label": "Victoire AZ Alkmaar",
+          "odd": 1.35,
+          "oddOpen": 1.35,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.646,
+          "pModel": null,
+          "value": null,
+          "confidence": 2,
+          "analysis": [
+            "Selon les bookmakers : AZ Alkmaar 67 % · nul 19 % · SK Sturm Graz 15 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+          ],
+          "status": "pending",
+          "light": true
+        }
+      ],
+      "odd": 2.33,
+      "oddOpen": 2.33,
+      "prob": 0.275,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-10-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "europe",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-10T17:45:00Z",
+      "legs": [
+        {
+          "id": "oa_916533f9980236a56456f6d2c6fe7b83-X2",
+          "type": "leg",
+          "matchId": "oa_916533f9980236a56456f6d2c6fe7b83",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00Z",
+          "competition": "UECL",
+          "competitionName": "Conference League",
+          "home": {
+            "name": "Hajduk Split",
+            "fullName": "Hajduk Split",
+            "crest": null
+          },
+          "away": {
+            "name": "FC Nordsjaelland",
+            "fullName": "FC Nordsjaelland",
+            "crest": null
+          },
+          "market": "X2",
+          "label": "Nul ou FC Nordsjaelland",
+          "odd": 1.53,
+          "oddOpen": 1.53,
+          "oddSource": "Moyenne FR",
+          "oddApprox": true,
+          "prob": 0.572,
+          "pModel": null,
+          "value": null,
+          "confidence": 1,
+          "analysis": [
+            "Selon les bookmakers : Hajduk Split 41 % · nul 27 % · FC Nordsjaelland 32 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+          ],
+          "status": "pending",
+          "light": true
+        },
+        {
+          "id": "oa_6c9201a6b009c1ef18018ccbaf9c8e58-O25",
+          "type": "leg",
+          "matchId": "oa_6c9201a6b009c1ef18018ccbaf9c8e58",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00Z",
+          "competition": "EL",
+          "competitionName": "Europa League",
+          "home": {
+            "name": "Lech Poznań",
+            "fullName": "Lech Poznań",
+            "crest": null
+          },
+          "away": {
+            "name": "Ferencváros TC",
+            "fullName": "Ferencváros TC",
+            "crest": null
+          },
+          "market": "O25",
+          "label": "Plus de 2,5 buts",
+          "odd": 1.58,
+          "oddOpen": 1.58,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.54,
+          "pModel": null,
+          "value": null,
+          "confidence": 1,
+          "analysis": [
+            "Selon les bookmakers : Lech Poznań 34 % · nul 27 % · Ferencváros TC 39 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+          ],
+          "status": "pending",
+          "light": true
+        },
+        {
+          "id": "oa_d53edd76832cb10e01dc73412241d3f4-2",
+          "type": "leg",
+          "matchId": "oa_d53edd76832cb10e01dc73412241d3f4",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T17:45:00Z",
+          "competition": "EL",
+          "competitionName": "Europa League",
+          "home": {
+            "name": "NK Celje",
+            "fullName": "NK Celje",
+            "crest": null
+          },
+          "away": {
+            "name": "Olympiakos Piraeus",
+            "fullName": "Olympiakos Piraeus",
+            "crest": null
+          },
+          "market": "2",
+          "label": "Victoire Olympiakos Piraeus",
+          "odd": 1.45,
+          "oddOpen": 1.45,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.605,
+          "pModel": null,
+          "value": null,
+          "confidence": 1,
+          "analysis": [
+            "Selon les bookmakers : NK Celje 16 % · nul 22 % · Olympiakos Piraeus 62 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+          ],
+          "status": "pending",
+          "light": true
+        }
+      ],
+      "odd": 3.51,
+      "oddOpen": 3.51,
+      "prob": 0.187,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-10-risque",
+      "type": "combo",
+      "level": "risque",
+      "universe": "europe",
+      "name": "Combiné risqué",
+      "icon": "🔥",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-10T17:45:00Z",
+      "legs": [
+        {
+          "id": "oa_edbdd61fe8779811320eb3fccbaa7c04-2",
+          "type": "leg",
+          "matchId": "oa_edbdd61fe8779811320eb3fccbaa7c04",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T17:45:00Z",
+          "competition": "EL",
+          "competitionName": "Europa League",
+          "home": {
+            "name": "FC Ararat-Armenia",
+            "fullName": "FC Ararat-Armenia",
+            "crest": null
+          },
+          "away": {
+            "name": "NEC Nijmegen",
+            "fullName": "NEC Nijmegen",
+            "crest": null
+          },
+          "market": "2",
+          "label": "Victoire NEC Nijmegen",
+          "odd": 1.38,
+          "oddOpen": 1.38,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.638,
+          "pModel": null,
+          "value": null,
+          "confidence": 1,
+          "analysis": [
+            "Selon les bookmakers : FC Ararat-Armenia 16 % · nul 18 % · NEC Nijmegen 66 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Europa League)."
+          ],
+          "status": "pending",
+          "light": true
+        },
+        {
+          "id": "oa_9ed3808ef7c272c73b32dd262d26ce22-1X",
+          "type": "leg",
+          "matchId": "oa_9ed3808ef7c272c73b32dd262d26ce22",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T17:45:00Z",
+          "competition": "UECL",
+          "competitionName": "Conference League",
+          "home": {
+            "name": "FC Iberia 1999",
+            "fullName": "FC Iberia 1999",
+            "crest": null
+          },
+          "away": {
+            "name": "Red Star Belgrade",
+            "fullName": "Red Star Belgrade",
+            "crest": null
+          },
+          "market": "1X",
+          "label": "FC Iberia 1999 ou nul",
+          "odd": 2.5,
+          "oddOpen": 2.5,
+          "oddSource": "Moyenne FR",
+          "oddApprox": true,
+          "prob": 0.346,
+          "pModel": null,
+          "value": null,
+          "confidence": 1,
+          "analysis": [
+            "Selon les bookmakers : FC Iberia 1999 15 % · nul 20 % · Red Star Belgrade 64 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+          ],
+          "status": "pending",
+          "light": true
+        },
+        {
+          "id": "oa_53c0f3973337086defe6726f48f1cd98-2",
+          "type": "leg",
+          "matchId": "oa_53c0f3973337086defe6726f48f1cd98",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00Z",
+          "competition": "UECL",
+          "competitionName": "Conference League",
+          "home": {
+            "name": "AGF Aarhus",
+            "fullName": "AGF Aarhus",
+            "crest": null
+          },
+          "away": {
+            "name": "FC Twente Enschede",
+            "fullName": "FC Twente Enschede",
+            "crest": null
+          },
+          "market": "2",
+          "label": "Victoire FC Twente Enschede",
+          "odd": 2.05,
+          "oddOpen": 2.05,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.427,
+          "pModel": null,
+          "value": null,
+          "confidence": 1,
+          "analysis": [
+            "Selon les bookmakers : AGF Aarhus 30 % · nul 26 % · FC Twente Enschede 44 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+          ],
+          "status": "pending",
+          "light": true
+        }
+      ],
+      "odd": 7.07,
+      "oddOpen": 7.07,
+      "prob": 0.095,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-10-nuit-safe",
+      "type": "combo",
+      "level": "safe",
+      "universe": "nuit",
+      "name": "Combiné safe",
+      "icon": "🛡️",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T02:10:00Z",
+      "legs": [
+        {
+          "id": "nba_478c873076947541deaa246014de6935-H",
+          "type": "leg",
+          "matchId": "nba_478c873076947541deaa246014de6935",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T03:10:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Los Angeles Lakers",
+            "fullName": "Los Angeles Lakers",
+            "crest": null
+          },
+          "away": {
+            "name": "Utah Jazz",
+            "fullName": "Utah Jazz",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Los Angeles Lakers",
+          "odd": 1.36,
+          "oddOpen": 1.36,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.725,
+          "pModel": 0.779,
+          "value": -0.014,
+          "confidence": 3,
+          "analysis": [
+            "Los Angeles Lakers (18-5, 8-2 à domicile) : 117,3 pts marqués, 111,7 encaissés par match ; 10 derniers : 7-3.",
+            "Utah Jazz (6-18, 3-8 à l'extérieur) : 109,5 pts marqués, 114,8 encaissés par match ; 10 derniers : 5-5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_456ee3d3fa53a44da6a036690af83fd9-A",
+          "type": "leg",
+          "matchId": "nhl_456ee3d3fa53a44da6a036690af83fd9",
+          "sport": "nhl",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Vancouver Canucks",
+            "fullName": "Vancouver Canucks",
+            "crest": null
+          },
+          "away": {
+            "name": "Nashville Predators",
+            "fullName": "Nashville Predators",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Nashville Predators",
+          "odd": 1.68,
+          "oddOpen": 1.68,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.671,
+          "pModel": 0.657,
+          "value": 0.127,
+          "confidence": 2,
+          "analysis": [
+            "Nashville Predators (15-9-7, 7-4-4 à l'extérieur) : 3,1 buts marqués, 3,3 encaissés ; 10 derniers : 4-4-2.",
+            "Vancouver Canucks (6-25-2, 2-13-0 à domicile) : 2,9 buts marqués, 4,6 encaissés ; 10 derniers : 1-8-1."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 2.28,
+      "oddOpen": 2.28,
+      "prob": 0.486,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-10-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-H",
+          "type": "leg",
+          "matchId": "nhl_6dacdae4979ae754c7a39c8bde25ff46",
+          "sport": "nhl",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Winnipeg Jets",
+            "fullName": "Winnipeg Jets",
+            "crest": null
+          },
+          "away": {
+            "name": "Chicago Blackhawks",
+            "fullName": "Chicago Blackhawks",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Winnipeg Jets",
+          "odd": 1.7,
+          "oddOpen": 1.7,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.664,
+          "pModel": 0.65,
+          "value": 0.129,
+          "confidence": 2,
+          "analysis": [
+            "Winnipeg Jets (15-13-5, 8-6-2 à domicile) : 3,1 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
+            "Chicago Blackhawks (12-18-2, 4-11-1 à l'extérieur) : 2,3 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nba_90fc937b955e4c01e41b871f73b867df-A",
+          "type": "leg",
+          "matchId": "nba_90fc937b955e4c01e41b871f73b867df",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T01:10:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Milwaukee Bucks",
+            "fullName": "Milwaukee Bucks",
+            "crest": null
+          },
+          "away": {
+            "name": "Toronto Raptors",
+            "fullName": "Toronto Raptors",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Toronto Raptors",
+          "odd": 1.33,
+          "oddOpen": 1.33,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.642,
+          "pModel": 0.595,
+          "value": -0.146,
+          "confidence": 2,
+          "analysis": [
+            "Toronto Raptors (9-13, 4-6 à l'extérieur) : 112,6 pts marqués, 111,5 encaissés par match ; 10 derniers : 4-6.",
+            "Milwaukee Bucks (5-19, 4-9 à domicile) : 110,2 pts marqués, 119,7 encaissés par match ; 10 derniers : 4-6."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_b62920451369fd2629189d8714720a53-H",
+          "type": "leg",
+          "matchId": "nhl_b62920451369fd2629189d8714720a53",
+          "sport": "nhl",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Florida Panthers",
+            "fullName": "Florida Panthers",
+            "crest": null
+          },
+          "away": {
+            "name": "Pittsburgh Penguins",
+            "fullName": "Pittsburgh Penguins",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Florida Panthers",
+          "odd": 1.84,
+          "oddOpen": 1.84,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.617,
+          "pModel": 0.606,
+          "value": 0.136,
+          "confidence": 1,
+          "analysis": [
+            "Florida Panthers (18-10-3, 8-4-0 à domicile) : 4,1 buts marqués, 3,3 encaissés ; 10 derniers : 6-3-1.",
+            "Pittsburgh Penguins (12-17-2, 5-9-1 à l'extérieur) : 3,3 buts marqués, 3,5 encaissés ; 10 derniers : 5-5-0."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 4.16,
+      "oddOpen": 4.16,
+      "prob": 0.263,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-10-nuit-risque",
+      "type": "combo",
+      "level": "risque",
+      "universe": "nuit",
+      "name": "Combiné risqué",
+      "icon": "🔥",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_f5f6ac810876c8f95af2db0717fdce20-H",
+          "type": "leg",
+          "matchId": "nhl_f5f6ac810876c8f95af2db0717fdce20",
+          "sport": "nhl",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "New York Islanders",
+            "fullName": "New York Islanders",
+            "crest": null
+          },
+          "away": {
+            "name": "Calgary Flames",
+            "fullName": "Calgary Flames",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire New York Islanders",
+          "odd": 1.92,
+          "oddOpen": 1.92,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.602,
+          "pModel": 0.595,
+          "value": 0.156,
+          "confidence": 1,
+          "analysis": [
+            "New York Islanders (14-10-6, 6-7-3 à domicile) : 2,8 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
+            "Calgary Flames (13-17-2, 6-9-1 à l'extérieur) : 2,2 buts marqués, 3,3 encaissés ; 10 derniers : 3-6-1."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_027ce7222f959cf0edd896132754de3b-A",
+          "type": "leg",
+          "matchId": "nhl_027ce7222f959cf0edd896132754de3b",
+          "sport": "nhl",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Buffalo Sabres",
+            "fullName": "Buffalo Sabres",
+            "crest": null
+          },
+          "away": {
+            "name": "Edmonton Oilers",
+            "fullName": "Edmonton Oilers",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Edmonton Oilers",
+          "odd": 2.25,
+          "oddOpen": 2.25,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.602,
+          "pModel": 0.683,
+          "value": 0.355,
+          "confidence": 1,
+          "analysis": [
+            "Edmonton Oilers (22-7-4, 13-2-2 à l'extérieur) : 4,1 buts marqués, 2,5 encaissés ; 10 derniers : 5-4-1.",
+            "Buffalo Sabres (13-12-5, 5-7-0 à domicile) : 2,7 buts marqués, 3,5 encaissés ; 10 derniers : 5-4-1."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nba_8f37fc98874409376b3906a21cdd96fe-H",
+          "type": "leg",
+          "matchId": "nba_8f37fc98874409376b3906a21cdd96fe",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:40:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Miami Heat",
+            "fullName": "Miami Heat",
+            "crest": null
+          },
+          "away": {
+            "name": "Cleveland Cavaliers",
+            "fullName": "Cleveland Cavaliers",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Miami Heat",
+          "odd": 1.72,
+          "oddOpen": 1.72,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.593,
+          "pModel": 0.654,
+          "value": 0.02,
+          "confidence": 1,
+          "analysis": [
+            "Miami Heat (14-8, 8-3 à domicile) : 118,5 pts marqués, 118,4 encaissés par match ; 10 derniers : 8-2.",
+            "Cleveland Cavaliers (10-13, 3-7 à l'extérieur) : 116,4 pts marqués, 117,1 encaissés par match ; 10 derniers : 4-6."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 7.43,
+      "oddOpen": 7.43,
+      "prob": 0.215,
       "status": "pending"
     }
   ]
