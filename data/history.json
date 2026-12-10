@@ -1089,9 +1089,9 @@
       "oddOpen": 1.26,
       "oddSource": "Winamax",
       "oddApprox": false,
-      "prob": 0.658,
+      "prob": 0.656,
       "pModel": 0.658,
-      "value": -0.171,
+      "value": -0.173,
       "confidence": 2,
       "analysis": [
         "Orlando Magic (11-10, 1-6 à domicile) : 108,2 pts marqués, 109,7 encaissés par match ; 10 derniers : 7-3.",
@@ -1202,7 +1202,7 @@
       "profit": 8.44
     }
   },
-  "updatedAt": "2026-12-10T22:26:56.588Z",
+  "updatedAt": "2026-12-10T22:29:14.780Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -2658,12 +2658,12 @@
       "status": "lost"
     },
     {
-      "id": "combo-2026-12-10-nuit-moyen",
+      "id": "combo-2026-12-10-nuit-safe",
       "type": "combo",
-      "level": "moyen",
+      "level": "safe",
       "universe": "nuit",
-      "name": "Combiné moyen",
-      "icon": "⚖️",
+      "name": "Combiné safe",
+      "icon": "🛡️",
       "date": "2026-12-10",
       "kickoff": "2026-12-11T00:10:00Z",
       "legs": [
@@ -2704,7 +2704,95 @@
           "adjusted": 0.938
         },
         {
-          "id": "nba_9cfc9baa9752f981c0113b26b79b944b-A",
+          "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-H",
+          "type": "leg",
+          "matchId": "nhl_6dacdae4979ae754c7a39c8bde25ff46",
+          "sport": "nhl",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Winnipeg Jets",
+            "fullName": "Winnipeg Jets",
+            "crest": null
+          },
+          "away": {
+            "name": "Chicago Blackhawks",
+            "fullName": "Chicago Blackhawks",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Winnipeg Jets",
+          "odd": 1.44,
+          "oddOpen": 1.44,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.604,
+          "pModel": 0.65,
+          "value": -0.13,
+          "confidence": 1,
+          "analysis": [
+            "Winnipeg Jets (15-13-5, 8-6-2 à domicile) : 3,1 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
+            "Chicago Blackhawks (12-18-2, 4-11-1 à l'extérieur) : 2,3 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
+          ],
+          "status": "pending",
+          "adjusted": 0.938
+        }
+      ],
+      "odd": 2,
+      "oddOpen": 2,
+      "prob": 0.411,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-10-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T00:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_456ee3d3fa53a44da6a036690af83fd9-A",
+          "type": "leg",
+          "matchId": "nhl_456ee3d3fa53a44da6a036690af83fd9",
+          "sport": "nhl",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Vancouver Canucks",
+            "fullName": "Vancouver Canucks",
+            "crest": null
+          },
+          "away": {
+            "name": "Nashville Predators",
+            "fullName": "Nashville Predators",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Nashville Predators",
+          "odd": 1.35,
+          "oddOpen": 1.35,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.627,
+          "pModel": 0.657,
+          "value": -0.153,
+          "confidence": 1,
+          "analysis": [
+            "Nashville Predators (15-9-7, 7-4-4 à l'extérieur) : 3,1 buts marqués, 3,3 encaissés ; 10 derniers : 4-4-2.",
+            "Vancouver Canucks (6-25-2, 2-13-0 à domicile) : 2,9 buts marqués, 4,6 encaissés ; 10 derniers : 1-8-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.938
+        },
+        {
+          "id": "nba_9cfc9baa9752f981c0113b26b79b944b-OV",
           "type": "leg",
           "matchId": "nba_9cfc9baa9752f981c0113b26b79b944b",
           "sport": "nba",
@@ -2722,22 +2810,22 @@
             "fullName": "New York Knicks",
             "crest": null
           },
-          "market": "A",
-          "label": "Victoire New York Knicks",
-          "odd": 1.5,
-          "oddOpen": 1.5,
-          "oddSource": "Winamax",
+          "market": "OV",
+          "line": 207.5,
+          "label": "Plus de 207,5 points",
+          "odd": 1.69,
+          "oddOpen": 1.69,
+          "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.595,
-          "pModel": 0.64,
-          "value": -0.108,
+          "prob": 0.585,
+          "pModel": 0.663,
+          "value": -0.011,
           "confidence": 1,
           "analysis": [
-            "New York Knicks (12-11, 5-5 à l'extérieur) : 109,5 pts marqués, 106,5 encaissés par match ; 10 derniers : 5-5.",
-            "Charlotte Hornets (5-16, 4-7 à domicile) : 102,7 pts marqués, 110,7 encaissés par match ; 10 derniers : 1-9."
+            "Charlotte Hornets : 102,7 pts marqués / 110,7 encaissés ; New York Knicks : 109,5 / 106,5 par match.",
+            "Total attendu ≈ 214,6 points pour une ligne à 207,5."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "pending"
         },
         {
           "id": "nba_082229b34046755cce9df8b6652744d5-UN",
@@ -2776,9 +2864,9 @@
           "status": "pending"
         }
       ],
-      "odd": 3.52,
-      "oddOpen": 3.52,
-      "prob": 0.238,
+      "odd": 3.86,
+      "oddOpen": 3.86,
+      "prob": 0.216,
       "status": "pending"
     },
     {
@@ -2791,78 +2879,6 @@
       "date": "2026-12-10",
       "kickoff": "2026-12-11T00:10:00Z",
       "legs": [
-        {
-          "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-OV",
-          "type": "leg",
-          "matchId": "nhl_6dacdae4979ae754c7a39c8bde25ff46",
-          "sport": "nhl",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-11T00:10:00Z",
-          "competition": "NHL",
-          "competitionName": "NHL",
-          "home": {
-            "name": "Winnipeg Jets",
-            "fullName": "Winnipeg Jets",
-            "crest": null
-          },
-          "away": {
-            "name": "Chicago Blackhawks",
-            "fullName": "Chicago Blackhawks",
-            "crest": null
-          },
-          "market": "OV",
-          "line": 6.5,
-          "label": "Plus de 6,5 buts",
-          "odd": 1.77,
-          "oddOpen": 1.77,
-          "oddSource": "Moyenne FR",
-          "oddApprox": false,
-          "prob": 0.477,
-          "pModel": 0.488,
-          "value": -0.155,
-          "confidence": 1,
-          "analysis": [
-            "Buts attendus : 3,6 pour Winnipeg Jets, 2,7 pour Chicago Blackhawks.",
-            "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
-          ],
-          "status": "pending"
-        },
-        {
-          "id": "nba_ab300cf206757206cdec046fb0c4c002-OV",
-          "type": "leg",
-          "matchId": "nba_ab300cf206757206cdec046fb0c4c002",
-          "sport": "nba",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-11T03:10:00Z",
-          "competition": "NBA",
-          "competitionName": "NBA",
-          "home": {
-            "name": "Sacramento Kings",
-            "fullName": "Sacramento Kings",
-            "crest": null
-          },
-          "away": {
-            "name": "Minnesota Timberwolves",
-            "fullName": "Minnesota Timberwolves",
-            "crest": null
-          },
-          "market": "OV",
-          "line": 216.5,
-          "label": "Plus de 216,5 points",
-          "odd": 1.73,
-          "oddOpen": 1.73,
-          "oddSource": "Moyenne FR",
-          "oddApprox": false,
-          "prob": 0.578,
-          "pModel": 0.659,
-          "value": 0,
-          "confidence": 1,
-          "analysis": [
-            "Sacramento Kings : 106,0 pts marqués / 119,0 encaissés ; Minnesota Timberwolves : 115,6 / 106,3 par match.",
-            "Total attendu ≈ 223,5 points pour une ligne à 216,5."
-          ],
-          "status": "pending"
-        },
         {
           "id": "nhl_f5f6ac810876c8f95af2db0717fdce20-UN",
           "type": "leg",
@@ -2898,11 +2914,83 @@
             "Total attendu ≈ 5,8 buts pour une ligne à 5,5."
           ],
           "status": "pending"
+        },
+        {
+          "id": "nba_97c753cd144d320869fe16855811442c-UN",
+          "type": "leg",
+          "matchId": "nba_97c753cd144d320869fe16855811442c",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:10:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Washington Wizards",
+            "fullName": "Washington Wizards",
+            "crest": null
+          },
+          "away": {
+            "name": "Indiana Pacers",
+            "fullName": "Indiana Pacers",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 232.5,
+          "label": "Moins de 232,5 points",
+          "odd": 1.74,
+          "oddOpen": 1.74,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.557,
+          "pModel": 0.622,
+          "value": -0.03,
+          "confidence": 1,
+          "analysis": [
+            "Washington Wizards : 110,1 pts marqués / 116,3 encaissés ; Indiana Pacers : 113,3 / 114,7 par match.",
+            "Total attendu ≈ 227,2 points pour une ligne à 232,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nba_8f37fc98874409376b3906a21cdd96fe-H",
+          "type": "leg",
+          "matchId": "nba_8f37fc98874409376b3906a21cdd96fe",
+          "sport": "nba",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-11T00:40:00Z",
+          "competition": "NBA",
+          "competitionName": "NBA",
+          "home": {
+            "name": "Miami Heat",
+            "fullName": "Miami Heat",
+            "crest": null
+          },
+          "away": {
+            "name": "Cleveland Cavaliers",
+            "fullName": "Cleveland Cavaliers",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Miami Heat",
+          "odd": 1.76,
+          "oddOpen": 1.76,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.554,
+          "pModel": 0.654,
+          "value": -0.025,
+          "confidence": 1,
+          "analysis": [
+            "Miami Heat (14-8, 8-3 à domicile) : 118,5 pts marqués, 118,4 encaissés par match ; 10 derniers : 8-2.",
+            "Cleveland Cavaliers (10-13, 3-7 à l'extérieur) : 116,4 pts marqués, 117,1 encaissés par match ; 10 derniers : 4-6."
+          ],
+          "status": "pending",
+          "adjusted": 0.938
         }
       ],
       "odd": 5.6,
       "oddOpen": 5.6,
-      "prob": 0.132,
+      "prob": 0.148,
       "status": "pending"
     },
     {
@@ -2977,9 +3065,9 @@
           "oddOpen": 1.7,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.562,
+          "prob": 0.56,
           "pModel": 0.622,
-          "value": -0.045,
+          "value": -0.047,
           "confidence": 1,
           "analysis": [
             "Orlando Magic : 108,2 pts marqués / 109,7 encaissés ; Chicago Bulls : 114,6 / 121,1 par match.",
@@ -3024,40 +3112,40 @@
           "status": "pending"
         },
         {
-          "id": "nba_8f37fc98874409376b3906a21cdd96fe-H",
+          "id": "nba_97c753cd144d320869fe16855811442c-UN",
           "type": "leg",
-          "matchId": "nba_8f37fc98874409376b3906a21cdd96fe",
+          "matchId": "nba_97c753cd144d320869fe16855811442c",
           "sport": "nba",
           "date": "2026-12-10",
-          "kickoff": "2026-12-11T00:40:00Z",
+          "kickoff": "2026-12-11T00:10:00Z",
           "competition": "NBA",
           "competitionName": "NBA",
           "home": {
-            "name": "Miami Heat",
-            "fullName": "Miami Heat",
+            "name": "Washington Wizards",
+            "fullName": "Washington Wizards",
             "crest": null
           },
           "away": {
-            "name": "Cleveland Cavaliers",
-            "fullName": "Cleveland Cavaliers",
+            "name": "Indiana Pacers",
+            "fullName": "Indiana Pacers",
             "crest": null
           },
-          "market": "H",
-          "label": "Victoire Miami Heat",
-          "odd": 1.76,
-          "oddOpen": 1.76,
-          "oddSource": "Winamax",
+          "market": "UN",
+          "line": 232.5,
+          "label": "Moins de 232,5 points",
+          "odd": 1.74,
+          "oddOpen": 1.74,
+          "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.554,
-          "pModel": 0.654,
-          "value": -0.025,
+          "prob": 0.557,
+          "pModel": 0.622,
+          "value": -0.03,
           "confidence": 1,
           "analysis": [
-            "Miami Heat (14-8, 8-3 à domicile) : 118,5 pts marqués, 118,4 encaissés par match ; 10 derniers : 8-2.",
-            "Cleveland Cavaliers (10-13, 3-7 à l'extérieur) : 116,4 pts marqués, 117,1 encaissés par match ; 10 derniers : 4-6."
+            "Washington Wizards : 110,1 pts marqués / 116,3 encaissés ; Indiana Pacers : 113,3 / 114,7 par match.",
+            "Total attendu ≈ 227,2 points pour une ligne à 232,5."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "pending"
         },
         {
           "id": "nba_082229b34046755cce9df8b6652744d5-UN",
@@ -3240,8 +3328,8 @@
           "adjusted": 0.938
         }
       ],
-      "odd": 101.55,
-      "oddOpen": 101.55,
+      "odd": 100.39,
+      "oddOpen": 100.39,
       "prob": 0.0079,
       "status": "pending"
     }
