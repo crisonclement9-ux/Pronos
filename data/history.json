@@ -845,8 +845,8 @@
       "score": "7-1"
     },
     {
-      "id": "oa_b6223a8630a2bb549b8b0b92db3a673d-X2",
       "type": "safe",
+      "id": "oa_b6223a8630a2bb549b8b0b92db3a673d-X2",
       "matchId": "oa_b6223a8630a2bb549b8b0b92db3a673d",
       "date": "2026-12-10",
       "kickoff": "2026-12-10T17:45:00Z",
@@ -880,8 +880,8 @@
       "light": true
     },
     {
-      "id": "oa_2e5ea90c709ce99730ba75eede871274-1X",
       "type": "safe",
+      "id": "oa_2e5ea90c709ce99730ba75eede871274-1X",
       "matchId": "oa_2e5ea90c709ce99730ba75eede871274",
       "date": "2026-12-10",
       "kickoff": "2026-12-10T17:45:00Z",
@@ -915,8 +915,8 @@
       "light": true
     },
     {
-      "id": "oa_41c7087b2fc732932a7f4fb1fbe9c949-1X",
       "type": "safe",
+      "id": "oa_41c7087b2fc732932a7f4fb1fbe9c949-1X",
       "matchId": "oa_41c7087b2fc732932a7f4fb1fbe9c949",
       "date": "2026-12-10",
       "kickoff": "2026-12-10T20:00:00Z",
@@ -950,8 +950,8 @@
       "light": true
     },
     {
-      "id": "oa_29b7977e60b22e9a6f53559a55d5c4e9-1",
       "type": "safe",
+      "id": "oa_29b7977e60b22e9a6f53559a55d5c4e9-1",
       "matchId": "oa_29b7977e60b22e9a6f53559a55d5c4e9",
       "date": "2026-12-10",
       "kickoff": "2026-12-10T17:45:00Z",
@@ -985,8 +985,8 @@
       "light": true
     },
     {
-      "id": "oa_6c9201a6b009c1ef18018ccbaf9c8e58-X2",
       "type": "safe",
+      "id": "oa_6c9201a6b009c1ef18018ccbaf9c8e58-X2",
       "matchId": "oa_6c9201a6b009c1ef18018ccbaf9c8e58",
       "date": "2026-12-10",
       "kickoff": "2026-12-10T20:00:00Z",
@@ -1020,8 +1020,8 @@
       "light": true
     },
     {
-      "id": "nba_478c873076947541deaa246014de6935-H",
       "type": "safe",
+      "id": "nba_478c873076947541deaa246014de6935-H",
       "matchId": "nba_478c873076947541deaa246014de6935",
       "sport": "nba",
       "date": "2026-12-10",
@@ -1055,8 +1055,8 @@
       "status": "pending"
     },
     {
-      "id": "nba_08522dc3db2b639b91f104d6bfb17fc4-H",
       "type": "safe",
+      "id": "nba_08522dc3db2b639b91f104d6bfb17fc4-H",
       "matchId": "nba_08522dc3db2b639b91f104d6bfb17fc4",
       "sport": "nba",
       "date": "2026-12-10",
@@ -1090,8 +1090,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_456ee3d3fa53a44da6a036690af83fd9-A",
       "type": "safe",
+      "id": "nhl_456ee3d3fa53a44da6a036690af83fd9-A",
       "matchId": "nhl_456ee3d3fa53a44da6a036690af83fd9",
       "sport": "nhl",
       "date": "2026-12-10",
@@ -1125,8 +1125,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-H",
       "type": "safe",
+      "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-H",
       "matchId": "nhl_6dacdae4979ae754c7a39c8bde25ff46",
       "sport": "nhl",
       "date": "2026-12-10",
@@ -1160,8 +1160,8 @@
       "status": "pending"
     },
     {
-      "id": "nba_90fc937b955e4c01e41b871f73b867df-A",
       "type": "safe",
+      "id": "nba_90fc937b955e4c01e41b871f73b867df-A",
       "matchId": "nba_90fc937b955e4c01e41b871f73b867df",
       "sport": "nba",
       "date": "2026-12-10",
@@ -1195,8 +1195,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_35dddd31c396b6cd5573b92259be43a0-H",
       "type": "grosse",
+      "id": "nhl_35dddd31c396b6cd5573b92259be43a0-H",
       "matchId": "nhl_35dddd31c396b6cd5573b92259be43a0",
       "sport": "nhl",
       "date": "2026-12-10",
@@ -1230,8 +1230,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_fdc77c491b14b9cce2d565849c6b7bf9-A",
       "type": "grosse",
+      "id": "nhl_fdc77c491b14b9cce2d565849c6b7bf9-A",
       "matchId": "nhl_fdc77c491b14b9cce2d565849c6b7bf9",
       "sport": "nhl",
       "date": "2026-12-10",
@@ -1265,8 +1265,8 @@
       "status": "pending"
     },
     {
-      "id": "nhl_1b64dc41da9a0ffa7652f67a674cf87d-H",
       "type": "grosse",
+      "id": "nhl_1b64dc41da9a0ffa7652f67a674cf87d-H",
       "matchId": "nhl_1b64dc41da9a0ffa7652f67a674cf87d",
       "sport": "nhl",
       "date": "2026-12-10",
@@ -1329,7 +1329,7 @@
       "profit": 10.26
     }
   },
-  "updatedAt": "2026-12-10T07:36:24.273Z",
+  "updatedAt": "2026-12-10T09:06:33.324Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
