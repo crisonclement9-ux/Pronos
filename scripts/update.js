@@ -575,6 +575,18 @@ const findTeam = (teams, name) => {
   for (const t of teams) { const v = nameSim(t, name); if (v > sc) { sc = v; best = t; } }
   return sc >= 0.5 ? best : null;
 };
+// NHL : les bookmakers français donnent le « Résultat » en 3 issues (temps réglementaire, nul possible).
+// On en déduit le « Vainqueur » (prolongation et tirs au but inclus) : le nul est partagé entre les deux équipes,
+// puis on remet une marge bookmaker de ~9 % (vérifié sur Winamax : Nashville 1,56 / 4,30 / 4,20 → ≈1,35 contre 1,33 réel).
+const VAINQUEUR_MARGIN = 1.09;
+function vainqueur(src) {
+  if (!src || !src.home || !src.away) return null;
+  if (!src.draw) return { home: src.home, away: src.away, approx: false, pH: (1 / src.home) / (1 / src.home + 1 / src.away) };
+  const s = 1 / src.home + 1 / src.draw + 1 / src.away;
+  const pH = (1 / src.home) / s + (1 / src.draw) / s * 0.5;
+  return { home: round(1 / (pH * VAINQUEUR_MARGIN), 2), away: round(1 / ((1 - pH) * VAINQUEUR_MARGIN), 2), approx: true, pH };
+}
+
 // Ligne principale des totaux : celle où les cotes Plus/Moins sont les plus équilibrées
 function mainLine(src) {
   if (!src) return null;
@@ -610,9 +622,9 @@ async function analyseNight(code, today) {
     const ml = mainLine(o.main) || mainLine(o.all);
     const lineAll = ml && o.all.over[String(ml.line)] && o.all.under[String(ml.line)] ? { o: o.all.over[String(ml.line)], u: o.all.under[String(ml.line)] } : null;
 
-    // Probabilités des bookmakers (sans marge)
-    const s2 = 1 / o.all.home + 1 / o.all.away;
-    const bH = 1 / o.all.home / s2, bA = 1 - bH;
+    // Probabilités des bookmakers (sans marge), victoire prolongation incluse
+    const vAll = vainqueur(o.all), vMain = vainqueur(o.main);
+    const bH = vAll.pH, bA = 1 - bH;
     const bOver = lineAll ? (1 / lineAll.o) / (1 / lineAll.o + 1 / lineAll.u) : null;
 
     // Notre modèle
@@ -664,8 +676,8 @@ async function analyseNight(code, today) {
     };
     const lineTxt = ml ? String(ml.line).replace('.', ',') : '';
     const defs = [
-      { key: 'H', label: `Victoire ${H}`, p: pH, pb: bH, main: o.main && o.main.home, avg: o.all.home, an: lines.H },
-      { key: 'A', label: `Victoire ${A}`, p: pH == null ? null : 1 - pH, pb: bA, main: o.main && o.main.away, avg: o.all.away, an: lines.A },
+      { key: 'H', label: `Victoire ${H}`, p: pH, pb: bH, main: vMain && vMain.home, avg: vAll.home, an: lines.H, approx: vAll.approx },
+      { key: 'A', label: `Victoire ${A}`, p: pH == null ? null : 1 - pH, pb: bA, main: vMain && vMain.away, avg: vAll.away, an: lines.A, approx: vAll.approx },
     ];
     if (ml && lineAll) {
       defs.push({ key: 'OV', label: `Plus de ${lineTxt} ${unit}`, p: pOver, pb: bOver, main: o.main && o.main.over[String(ml.line)], avg: lineAll.o, an: lines.T, line: ml.line });
@@ -677,12 +689,12 @@ async function analyseNight(code, today) {
       const oddSource = d.main ? 'Winamax' : 'Moyenne FR';
       const value = d.p != null ? round(pFinal * odd - 1, 3) : null;
       return {
-        key: d.key, matchId: match.id, line: d.line, label: d.label, pFinal, value, odd, oddSource, oddApprox: false,
+        key: d.key, matchId: match.id, line: d.line, label: d.label, pFinal, value, odd, oddSource, oddApprox: !!d.approx,
         build: (type) => ({
           id: `${match.id}-${d.key}`, type, matchId: match.id, sport, date: today, kickoff: ev.commence_time,
           competition: code, competitionName: C.name,
           home: { name: H, fullName: H, crest: null }, away: { name: A, fullName: A, crest: null },
-          market: d.key, line: d.line, label: d.label, odd, oddOpen: odd, oddSource, oddApprox: false,
+          market: d.key, line: d.line, label: d.label, odd, oddOpen: odd, oddSource, oddApprox: !!d.approx,
           prob: round(pFinal, 3), pModel: d.p != null ? round(d.p, 3) : null, value,
           confidence: confidence(pFinal), analysis: d.an(), status: 'pending',
         }),
@@ -997,7 +1009,7 @@ async function refreshNightOdds(items, today) {
     for (const p of items.filter((x) => x.competition === code)) {
       const odds = findOddsEvent(p.home, p.away, p.kickoff, events);
       if (!odds) continue;
-      const pick = (src) => src && (p.market === 'H' ? src.home : p.market === 'A' ? src.away
+      const pick = (src) => src && (p.market === 'H' ? (vainqueur(src) || {}).home : p.market === 'A' ? (vainqueur(src) || {}).away
         : p.market === 'OV' ? src.over[String(p.line)] : p.market === 'UN' ? src.under[String(p.line)] : null);
       const v = pick(odds.main) || pick(odds.all);
       if (!v) continue;
