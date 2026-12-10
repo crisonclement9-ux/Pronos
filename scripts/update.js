@@ -973,6 +973,10 @@ async function generateNightOnly(picksData, history, today) {
   pd.combos = pd.combos.filter((c) => (c.universe || uniOf(c.legs[0] && c.legs[0].competition)) !== 'nuit');
   addUniverse(pd, all, today, 'nuit');
   pd.version = 5;
+  // On remplace les pronos de nuit pas encore commencés (nouvelle analyse avec les cotes actuelles)
+  const isNightPending = (x) => x.status === 'pending' && new Date(x.kickoff) > new Date() && uniOf(x.competition || (x.legs && x.legs[0].competition)) === 'nuit';
+  history.picks = history.picks.filter((x) => !isNightPending(x));
+  history.combos = history.combos.filter((c) => !(c.status === 'pending' && (c.universe === 'nuit') && c.legs.every((l) => new Date(l.kickoff) > new Date())));
   for (const p of [...pd.safe, ...pd.grosse].filter((x) => !notNight(x))) {
     if (!history.picks.some((h) => h.id === p.id && h.type === p.type)) history.picks.push({ ...p });
   }
@@ -982,11 +986,41 @@ async function generateNightOnly(picksData, history, today) {
   return pd;
 }
 
+// Rafraîchit les cotes NBA/NHL (victoire prolongation incluse, plus/moins sur la même ligne)
+async function refreshNightOdds(items, today) {
+  if (!items.length) return false;
+  const reserve = daysLeftInMonth(today) * RESERVE_PER_DAY;
+  let changed = false;
+  for (const code of [...new Set(items.map((p) => p.competition))]) {
+    const events = await fetchOdds(COMPETITIONS[code].odds, ['h2h', 'totals'], reserve);
+    if (!events) continue;
+    for (const p of items.filter((x) => x.competition === code)) {
+      const odds = findOddsEvent(p.home, p.away, p.kickoff, events);
+      if (!odds) continue;
+      const pick = (src) => src && (p.market === 'H' ? src.home : p.market === 'A' ? src.away
+        : p.market === 'OV' ? src.over[String(p.line)] : p.market === 'UN' ? src.under[String(p.line)] : null);
+      const v = pick(odds.main) || pick(odds.all);
+      if (!v) continue;
+      p.odd = round(v, 2);
+      p.oddSource = pick(odds.main) ? 'Winamax' : 'Moyenne FR';
+      p.oddUpdatedAt = new Date().toISOString();
+      changed = true;
+    }
+  }
+  return changed;
+}
+
 // Rafraîchit les cotes des pronos du jour (matchs pas encore commencés)
 async function refreshOdds(picksData, today) {
-  const items = [...picksData.safe, ...picksData.grosse, ...picksData.others, ...picksData.combos.flatMap((c) => c.legs)]
-    .filter((p) => new Date(p.kickoff) > new Date() && MARKETS[p.market] && MARKETS[p.market].api);
-  if (!items.length) { console.log('Aucune cote à rafraîchir.'); return false; }
+  const all = [...picksData.safe, ...picksData.grosse, ...picksData.others, ...picksData.combos.flatMap((c) => c.legs)]
+    .filter((p) => new Date(p.kickoff) > new Date());
+  const changedNight = await refreshNightOdds(all.filter((p) => p.sport), today);
+  const items = all.filter((p) => !p.sport && MARKETS[p.market] && MARKETS[p.market].api);
+  if (!items.length) {
+    for (const c of picksData.combos) c.odd = round(c.legs.reduce((s, l) => s * l.odd, 1), 2);
+    if (changedNight) picksData.oddsUpdatedAt = new Date().toISOString();
+    console.log('Aucune cote foot à rafraîchir.'); return changedNight;
+  }
 
   const byComp = {};
   for (const p of items) {
@@ -1011,8 +1045,8 @@ async function refreshOdds(picksData, today) {
     }
   }
   for (const c of picksData.combos) c.odd = round(c.legs.reduce((s, l) => s * l.odd, 1), 2);
-  if (changed) picksData.oddsUpdatedAt = new Date().toISOString();
-  return changed;
+  if (changed || changedNight) picksData.oddsUpdatedAt = new Date().toISOString();
+  return changed || changedNight;
 }
 
 function settle(market, h, a, line) {
