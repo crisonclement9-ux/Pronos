@@ -371,3 +371,6 @@ b.picked { color: var(--text); background: var(--accent-dim); border-radius: 5px
 .team.picked span { color: var(--accent); }
 .pick.hot .team.picked span { color: var(--hot); }
 .leg .l, .opt .l { color: #aab3c0; }
+
+/* Compétition à côté des matchs (combinés et créateur) */
+.comp { display: inline-block; font-size: 10.5px; font-weight: 700; color: var(--muted); background: rgba(255,255,255,.06); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; margin-right: 6px; vertical-align: 1px; white-space: nowrap; }

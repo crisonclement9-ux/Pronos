@@ -178,7 +178,7 @@ function comboCard(c, i) {
         <div class="leg ${l.status}">
           <span class="m pick-first">${esc(l.label)}</span>
           <span class="o">${l.status !== 'pending' ? `<span class="dot ${l.status}"></span>` : ''}${oddHTML(l, false)}</span>
-          <span class="l">${matchHTML(l)} · ${l.score ? esc(l.score) : hour(l.kickoff)}</span>
+          <span class="l"><span class="comp">${esc(l.competitionName || '')}</span>${matchHTML(l)} · ${l.score ? esc(l.score) : hour(l.kickoff)}</span>
         </div>`).join('')}
     </div>
     <div class="bet"><span class="pick-label">Cote totale</span>${oddHTML(c, false)}</div>
@@ -274,7 +274,7 @@ function renderBuilder() {
         <span class="box">${on ? '✓' : ''}</span>
         <span class="m pick-first">${esc(o.label)}</span>
         <span class="o"><b>${o.oddApprox ? '≈' : ''}${fmt(o.odd)}</b><span class="src">${esc(o.oddSource || '')}</span></span>
-        <span class="l">${matchHTML(o)} · ${off ? (o.status && o.status !== 'pending' ? STATUS[o.status] : 'commencé') : hour(o.kickoff)} · ${pct(o.prob)}${valueBadge(o)}${sameMatch ? ' · remplace ton choix sur ce match' : ''}</span>
+        <span class="l"><span class="comp">${esc(o.competitionName || '')}</span>${matchHTML(o)} · ${off ? (o.status && o.status !== 'pending' ? STATUS[o.status] : 'commencé') : hour(o.kickoff)} · ${pct(o.prob)}${valueBadge(o)}${sameMatch ? ' · remplace ton choix sur ce match' : ''}</span>
       </div>`;
     }).join('');
   }).join('');
