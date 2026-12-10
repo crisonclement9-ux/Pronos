@@ -572,8 +572,16 @@ async function nhlTeams() {
 }
 const findTeam = (teams, name) => {
   let best = null, sc = 0;
-  for (const t of teams) { const v = nameSim(t, name); if (v > sc) { sc = v; best = t; } }
-  return sc >= 0.5 ? best : null;
+  // Bonus si le nom complet couvre tous les mots (évite « Blues » = « Blue Jackets »)
+  const b = tokens(name);
+  for (const t of teams) {
+    const v = nameSim(t, name);
+    if (v < 0.5) continue;
+    const full = tokens(t.fullName || t.name || '');
+    const cover = b.length ? b.filter((w) => full.includes(w)).length / b.length : 0;
+    if (v + cover > sc) { sc = v + cover; best = t; }
+  }
+  return best;
 };
 // NHL : les bookmakers français donnent le « Résultat » en 3 issues (temps réglementaire, nul possible).
 // On en déduit le « Vainqueur » (prolongation et tirs au but inclus) : le nul est partagé entre les deux équipes,
@@ -839,7 +847,7 @@ function selectCombos(all, today, universe = 'europe') {
     // Jusqu'à 3 sélections par match (pour avoir des cotes variées), sur les 12 matchs les plus fiables
     const byMatch = {};
     // Chaque match ne sert que dans UN seul combiné : si une sélection perd, elle ne fait pas tomber les autres combinés
-    for (const c of cands.filter((x) => x.pFinal >= L.minProb && !usedMatches.has(x.matchId) && (L.level !== 'safe' || (x.oddSource === 'Winamax' && (x.value == null || x.value >= -0.04))))) (byMatch[c.matchId] = byMatch[c.matchId] || []).push(c);
+    for (const c of cands.filter((x) => x.pFinal >= L.minProb && !usedMatches.has(x.matchId) && (L.level !== 'safe' || (x.oddSource === 'Winamax' && (x.value == null || x.value >= -0.07))))) (byMatch[c.matchId] = byMatch[c.matchId] || []).push(c);
     const pool = Object.values(byMatch)
       .map((list) => list.sort((a, b) => b.pFinal - a.pFinal).slice(0, 3))
       .sort((a, b) => b[0].pFinal - a[0].pFinal).slice(0, 12).flat();
