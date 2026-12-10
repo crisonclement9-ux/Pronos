@@ -1085,13 +1085,13 @@
       },
       "market": "H",
       "label": "Victoire Orlando Magic",
-      "odd": 1.27,
-      "oddOpen": 1.27,
+      "odd": 1.26,
+      "oddOpen": 1.26,
       "oddSource": "Winamax",
       "oddApprox": false,
       "prob": 0.656,
       "pModel": 0.658,
-      "value": -0.167,
+      "value": -0.173,
       "confidence": 2,
       "analysis": [
         "Orlando Magic (11-10, 1-6 à domicile) : 108,2 pts marqués, 109,7 encaissés par match ; 10 derniers : 7-3.",
@@ -1202,7 +1202,7 @@
       "profit": 8.44
     }
   },
-  "updatedAt": "2026-12-10T22:20:24.274Z",
+  "updatedAt": "2026-12-10T22:24:24.318Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -2658,14 +2658,14 @@
       "status": "lost"
     },
     {
-      "id": "combo-2026-12-10-nuit-safe",
+      "id": "combo-2026-12-10-nuit-moyen",
       "type": "combo",
-      "level": "safe",
+      "level": "moyen",
       "universe": "nuit",
-      "name": "Combiné safe",
-      "icon": "🛡️",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
       "date": "2026-12-10",
-      "kickoff": "2026-12-11T02:10:00Z",
+      "kickoff": "2026-12-11T00:10:00Z",
       "legs": [
         {
           "id": "nba_478c873076947541deaa246014de6935-H",
@@ -2699,94 +2699,6 @@
           "analysis": [
             "Los Angeles Lakers (18-5, 8-2 à domicile) : 117,3 pts marqués, 111,7 encaissés par match ; 10 derniers : 7-3.",
             "Utah Jazz (6-18, 3-8 à l'extérieur) : 109,5 pts marqués, 114,8 encaissés par match ; 10 derniers : 5-5."
-          ],
-          "status": "pending",
-          "adjusted": 0.938
-        },
-        {
-          "id": "nhl_456ee3d3fa53a44da6a036690af83fd9-A",
-          "type": "leg",
-          "matchId": "nhl_456ee3d3fa53a44da6a036690af83fd9",
-          "sport": "nhl",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-11T02:10:00Z",
-          "competition": "NHL",
-          "competitionName": "NHL",
-          "home": {
-            "name": "Vancouver Canucks",
-            "fullName": "Vancouver Canucks",
-            "crest": null
-          },
-          "away": {
-            "name": "Nashville Predators",
-            "fullName": "Nashville Predators",
-            "crest": null
-          },
-          "market": "A",
-          "label": "Victoire Nashville Predators",
-          "odd": 1.35,
-          "oddOpen": 1.35,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.627,
-          "pModel": 0.657,
-          "value": -0.153,
-          "confidence": 1,
-          "analysis": [
-            "Nashville Predators (15-9-7, 7-4-4 à l'extérieur) : 3,1 buts marqués, 3,3 encaissés ; 10 derniers : 4-4-2.",
-            "Vancouver Canucks (6-25-2, 2-13-0 à domicile) : 2,9 buts marqués, 4,6 encaissés ; 10 derniers : 1-8-1."
-          ],
-          "status": "pending",
-          "adjusted": 0.938
-        }
-      ],
-      "odd": 1.88,
-      "oddOpen": 1.88,
-      "prob": 0.427,
-      "status": "pending"
-    },
-    {
-      "id": "combo-2026-12-10-nuit-moyen",
-      "type": "combo",
-      "level": "moyen",
-      "universe": "nuit",
-      "name": "Combiné moyen",
-      "icon": "⚖️",
-      "date": "2026-12-10",
-      "kickoff": "2026-12-11T00:10:00Z",
-      "legs": [
-        {
-          "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-H",
-          "type": "leg",
-          "matchId": "nhl_6dacdae4979ae754c7a39c8bde25ff46",
-          "sport": "nhl",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-11T00:10:00Z",
-          "competition": "NHL",
-          "competitionName": "NHL",
-          "home": {
-            "name": "Winnipeg Jets",
-            "fullName": "Winnipeg Jets",
-            "crest": null
-          },
-          "away": {
-            "name": "Chicago Blackhawks",
-            "fullName": "Chicago Blackhawks",
-            "crest": null
-          },
-          "market": "H",
-          "label": "Victoire Winnipeg Jets",
-          "odd": 1.44,
-          "oddOpen": 1.44,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.604,
-          "pModel": 0.65,
-          "value": -0.13,
-          "confidence": 1,
-          "analysis": [
-            "Winnipeg Jets (15-13-5, 8-6-2 à domicile) : 3,1 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
-            "Chicago Blackhawks (12-18-2, 4-11-1 à l'extérieur) : 2,3 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
           ],
           "status": "pending",
           "adjusted": 0.938
@@ -2864,9 +2776,9 @@
           "status": "pending"
         }
       ],
-      "odd": 3.67,
-      "oddOpen": 3.67,
-      "prob": 0.211,
+      "odd": 3.54,
+      "oddOpen": 3.54,
+      "prob": 0.238,
       "status": "pending"
     },
     {
