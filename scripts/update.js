@@ -1164,7 +1164,17 @@ async function main() {
   if (picksData && !Array.isArray(picksData.grosse)) picksData.grosse = picksData.grosse ? [picksData.grosse] : [];
   if (picksData) { picksData.combos = picksData.combos || []; picksData.others = picksData.others || []; }
 
-  if (MODE === 'recombo') {
+  if (MODE === 'candidates') {
+    // Exporte tous les paris analysés des coupes d'Europe du jour (pour composer des combinés à la main)
+    const out = [];
+    for (const code of Object.keys(COMPETITIONS).filter((c) => COMPETITIONS[c].oddsOnly)) {
+      for (const { cands } of await analyseOddsOnly(code, today)) {
+        for (const c of cands) { const b = c.build('option'); out.push({ ...b, prob: round(c.pFinal, 3) }); }
+      }
+    }
+    writeJSON(path.join(DATA_DIR, 'candidates.json'), { date: today, items: out });
+    console.log(`${out.length} paris exportés dans data/candidates.json`);
+  } else if (MODE === 'recombo') {
     if (picksData && picksData.date === today) await recombo(picksData, history, today);
   } else if (MODE === 'night') {
     picksData = await generateNightOnly(picksData, history, today);

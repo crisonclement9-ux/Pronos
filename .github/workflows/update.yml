@@ -13,7 +13,7 @@ on:
         description: "full = tout · night = NBA/NHL de la nuit · resolve = résultats · odds = cotes · recombo = refaire les combinés"
         type: choice
         default: full
-        options: [full, night, resolve, odds, recombo]
+        options: [full, night, resolve, odds, recombo, candidates]
 
 permissions:
   contents: write
