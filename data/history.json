@@ -1062,8 +1062,9 @@
         "Los Angeles Lakers (18-5, 8-2 à domicile) : 117,3 pts marqués, 111,7 encaissés par match ; 10 derniers : 7-3.",
         "Utah Jazz (6-18, 3-8 à l'extérieur) : 109,5 pts marqués, 114,8 encaissés par match ; 10 derniers : 5-5."
       ],
-      "status": "pending",
-      "adjusted": 0.938
+      "status": "lost",
+      "adjusted": 0.938,
+      "score": "119-120"
     },
     {
       "type": "safe",
@@ -1098,8 +1099,9 @@
         "Orlando Magic (11-10, 1-6 à domicile) : 108,2 pts marqués, 109,7 encaissés par match ; 10 derniers : 7-3.",
         "Chicago Bulls (8-14, 4-6 à l'extérieur) : 114,6 pts marqués, 121,1 encaissés par match ; 10 derniers : 5-5."
       ],
-      "status": "pending",
-      "adjusted": 0.938
+      "status": "lost",
+      "adjusted": 0.938,
+      "score": "101-106"
     },
     {
       "type": "safe",
@@ -1134,8 +1136,9 @@
         "Nashville Predators (15-9-7, 7-4-4 à l'extérieur) : 3,1 buts marqués, 3,3 encaissés ; 10 derniers : 4-4-2.",
         "Vancouver Canucks (6-25-2, 2-13-0 à domicile) : 2,9 buts marqués, 4,6 encaissés ; 10 derniers : 1-8-1."
       ],
-      "status": "pending",
-      "adjusted": 0.938
+      "status": "won",
+      "adjusted": 0.938,
+      "score": "1-5"
     },
     {
       "type": "grosse",
@@ -1170,40 +1173,109 @@
         "Washington Wizards (8-15, 3-7 à domicile) : 110,1 pts marqués, 116,3 encaissés par match ; 10 derniers : 4-6.",
         "Indiana Pacers (9-14, 5-7 à l'extérieur) : 113,3 pts marqués, 114,7 encaissés par match ; 10 derniers : 4-6."
       ],
-      "status": "pending",
-      "adjusted": 0.938
+      "status": "won",
+      "adjusted": 0.938,
+      "score": "106-105"
+    },
+    {
+      "id": "558491-X2",
+      "type": "safe",
+      "matchId": 558491,
+      "date": "2026-12-11",
+      "kickoff": "2026-12-11T19:45:00Z",
+      "competition": "SA",
+      "competitionName": "Serie A",
+      "home": {
+        "name": "Udinese",
+        "fullName": "Udinese Calcio",
+        "crest": "https://crests.football-data.org/115.png"
+      },
+      "away": {
+        "name": "Frosinone",
+        "fullName": "Frosinone Calcio",
+        "crest": "https://crests.football-data.org/470.png"
+      },
+      "market": "X2",
+      "label": "Nul ou Frosinone",
+      "odd": 1.29,
+      "oddOpen": 1.29,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.764,
+      "pModel": 0.841,
+      "value": -0.014,
+      "confidence": 4,
+      "analysis": [
+        "Frosinone (6e) : 2 victoires sur ses 5 derniers matchs.",
+        "Udinese (19e) : 1 victoire sur ses 5 derniers matchs ; Frosinone a gagné 0 des 2 derniers face-à-face."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "565888-1X",
+      "type": "safe",
+      "matchId": 565888,
+      "date": "2026-12-11",
+      "kickoff": "2026-12-11T19:30:00Z",
+      "competition": "BL1",
+      "competitionName": "Bundesliga",
+      "home": {
+        "name": "HSV",
+        "fullName": "Hamburger SV",
+        "crest": "https://crests.football-data.org/7.png"
+      },
+      "away": {
+        "name": "Schalke",
+        "fullName": "FC Schalke 04",
+        "crest": "https://crests.football-data.org/6.png"
+      },
+      "market": "1X",
+      "label": "HSV ou nul",
+      "odd": 1.3,
+      "oddOpen": 1.3,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.74,
+      "pModel": 0.795,
+      "value": -0.038,
+      "confidence": 4,
+      "analysis": [
+        "HSV (11e) : 2 victoires sur ses 5 derniers matchs.",
+        "Schalke (16e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+      ],
+      "status": "pending"
     }
   ],
   "stats": {
     "safe": {
-      "total": 19,
-      "won": 16,
-      "lost": 3,
-      "rate": 0.842,
-      "profit": 3.43,
-      "roi": 0.181
+      "total": 22,
+      "won": 17,
+      "lost": 5,
+      "rate": 0.773,
+      "profit": 1.78,
+      "roi": 0.081
     },
     "grosse": {
-      "total": 10,
-      "won": 1,
+      "total": 11,
+      "won": 2,
       "lost": 9,
-      "rate": 0.1,
-      "profit": -7.15,
-      "roi": -0.715
+      "rate": 0.182,
+      "profit": -5.55,
+      "roi": -0.505
     },
     "combo": {
-      "total": 13,
+      "total": 17,
       "won": 8,
-      "lost": 5,
-      "rate": 0.615,
-      "profit": 14.25,
-      "roi": 1.096
+      "lost": 9,
+      "rate": 0.471,
+      "profit": 10.25,
+      "roi": 0.603
     },
     "all": {
-      "profit": 10.53
+      "profit": 6.48
     }
   },
-  "updatedAt": "2026-12-11T00:52:05.801Z",
+  "updatedAt": "2026-12-11T06:33:10.695Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -2702,8 +2774,9 @@
             "Los Angeles Lakers (18-5, 8-2 à domicile) : 117,3 pts marqués, 111,7 encaissés par match ; 10 derniers : 7-3.",
             "Utah Jazz (6-18, 3-8 à l'extérieur) : 109,5 pts marqués, 114,8 encaissés par match ; 10 derniers : 5-5."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "lost",
+          "adjusted": 0.938,
+          "score": "119-120"
         },
         {
           "id": "nhl_6dacdae4979ae754c7a39c8bde25ff46-H",
@@ -2738,14 +2811,15 @@
             "Winnipeg Jets (15-13-5, 8-6-2 à domicile) : 3,1 buts marqués, 3,0 encaissés ; 10 derniers : 4-4-2.",
             "Chicago Blackhawks (12-18-2, 4-11-1 à l'extérieur) : 2,3 buts marqués, 4,3 encaissés ; 10 derniers : 6-4-0."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "won",
+          "adjusted": 0.938,
+          "score": "5-2"
         }
       ],
       "odd": 2,
       "oddOpen": 2,
       "prob": 0.411,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-10-nuit-moyen",
@@ -2790,8 +2864,9 @@
             "Nashville Predators (15-9-7, 7-4-4 à l'extérieur) : 3,1 buts marqués, 3,3 encaissés ; 10 derniers : 4-4-2.",
             "Vancouver Canucks (6-25-2, 2-13-0 à domicile) : 2,9 buts marqués, 4,6 encaissés ; 10 derniers : 1-8-1."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "won",
+          "adjusted": 0.938,
+          "score": "1-5"
         },
         {
           "id": "nba_9cfc9baa9752f981c0113b26b79b944b-OV",
@@ -2827,7 +2902,8 @@
             "Charlotte Hornets : 102,7 pts marqués / 110,7 encaissés ; New York Knicks : 109,5 / 106,5 par match.",
             "Total attendu ≈ 214,6 points pour une ligne à 207,5."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "103-114"
         },
         {
           "id": "nba_082229b34046755cce9df8b6652744d5-UN",
@@ -2863,13 +2939,14 @@
             "Golden State Warriors : 111,3 pts marqués / 112,1 encaissés ; Denver Nuggets : 114,2 / 114,6 par match.",
             "Total attendu ≈ 226,1 points pour une ligne à 233,5."
           ],
-          "status": "pending"
+          "status": "lost",
+          "score": "142-117"
         }
       ],
       "odd": 3.83,
       "oddOpen": 3.83,
       "prob": 0.216,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-10-nuit-risque",
@@ -2915,7 +2992,8 @@
             "Philadelphia 76ers : 112,9 pts marqués / 111,3 encaissés ; Detroit Pistons : 111,1 / 106,1 par match.",
             "Total attendu ≈ 220,7 points pour une ligne à 213,5."
           ],
-          "status": "pending"
+          "status": "lost",
+          "score": "93-110"
         },
         {
           "id": "nhl_b62920451369fd2629189d8714720a53-H",
@@ -2950,8 +3028,9 @@
             "Florida Panthers (18-10-3, 8-4-0 à domicile) : 4,1 buts marqués, 3,3 encaissés ; 10 derniers : 6-3-1.",
             "Pittsburgh Penguins (12-17-2, 5-9-1 à l'extérieur) : 3,3 buts marqués, 3,5 encaissés ; 10 derniers : 5-5-0."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "won",
+          "adjusted": 0.938,
+          "score": "2-0"
         },
         {
           "id": "nba_ab300cf206757206cdec046fb0c4c002-OV",
@@ -2987,7 +3066,8 @@
             "Sacramento Kings : 106,0 pts marqués / 119,0 encaissés ; Minnesota Timberwolves : 115,6 / 106,3 par match.",
             "Total attendu ≈ 223,5 points pour une ligne à 216,5."
           ],
-          "status": "pending"
+          "status": "lost",
+          "score": "109-106"
         },
         {
           "id": "nhl_027ce7222f959cf0edd896132754de3b-A",
@@ -3022,14 +3102,15 @@
             "Edmonton Oilers (22-7-4, 13-2-2 à l'extérieur) : 4,1 buts marqués, 2,5 encaissés ; 10 derniers : 5-4-1.",
             "Buffalo Sabres (13-12-5, 5-7-0 à domicile) : 2,7 buts marqués, 3,5 encaissés ; 10 derniers : 5-4-1."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "won",
+          "adjusted": 0.938,
+          "score": "1-3"
         }
       ],
       "odd": 7.39,
       "oddOpen": 7.39,
       "prob": 0.111,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-10-nuit-ultra",
@@ -3075,7 +3156,8 @@
             "Charlotte Hornets : 102,7 pts marqués / 110,7 encaissés ; New York Knicks : 109,5 / 106,5 par match.",
             "Total attendu ≈ 214,6 points pour une ligne à 207,5."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "103-114"
         },
         {
           "id": "nba_08522dc3db2b639b91f104d6bfb17fc4-OV",
@@ -3111,7 +3193,8 @@
             "Orlando Magic : 108,2 pts marqués / 109,7 encaissés ; Chicago Bulls : 114,6 / 121,1 par match.",
             "Total attendu ≈ 226,8 points pour une ligne à 221,5."
           ],
-          "status": "pending"
+          "status": "lost",
+          "score": "101-106"
         },
         {
           "id": "nba_0127f11f2b5ec6f56a381eb4782930f2-OV",
@@ -3147,7 +3230,8 @@
             "Philadelphia 76ers : 112,9 pts marqués / 111,3 encaissés ; Detroit Pistons : 111,1 / 106,1 par match.",
             "Total attendu ≈ 220,7 points pour une ligne à 213,5."
           ],
-          "status": "pending"
+          "status": "lost",
+          "score": "93-110"
         },
         {
           "id": "nba_97c753cd144d320869fe16855811442c-UN",
@@ -3183,7 +3267,8 @@
             "Washington Wizards : 110,1 pts marqués / 116,3 encaissés ; Indiana Pacers : 113,3 / 114,7 par match.",
             "Total attendu ≈ 227,2 points pour une ligne à 232,5."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "106-105"
         },
         {
           "id": "nba_082229b34046755cce9df8b6652744d5-UN",
@@ -3219,7 +3304,8 @@
             "Golden State Warriors : 111,3 pts marqués / 112,1 encaissés ; Denver Nuggets : 114,2 / 114,6 par match.",
             "Total attendu ≈ 226,1 points pour une ligne à 233,5."
           ],
-          "status": "pending"
+          "status": "lost",
+          "score": "142-117"
         },
         {
           "id": "nba_478c873076947541deaa246014de6935-H",
@@ -3254,8 +3340,9 @@
             "Los Angeles Lakers (18-5, 8-2 à domicile) : 117,3 pts marqués, 111,7 encaissés par match ; 10 derniers : 7-3.",
             "Utah Jazz (6-18, 3-8 à l'extérieur) : 109,5 pts marqués, 114,8 encaissés par match ; 10 derniers : 5-5."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "lost",
+          "adjusted": 0.938,
+          "score": "119-120"
         },
         {
           "id": "nba_ab300cf206757206cdec046fb0c4c002-OV",
@@ -3291,7 +3378,8 @@
             "Sacramento Kings : 106,0 pts marqués / 119,0 encaissés ; Minnesota Timberwolves : 115,6 / 106,3 par match.",
             "Total attendu ≈ 223,5 points pour une ligne à 216,5."
           ],
-          "status": "pending"
+          "status": "lost",
+          "score": "109-106"
         },
         {
           "id": "nba_34ff61dda661c447d568b9cfa765c26d-OV",
@@ -3362,13 +3450,256 @@
             "Edmonton Oilers (22-7-4, 13-2-2 à l'extérieur) : 4,1 buts marqués, 2,5 encaissés ; 10 derniers : 5-4-1.",
             "Buffalo Sabres (13-12-5, 5-7-0 à domicile) : 2,7 buts marqués, 3,5 encaissés ; 10 derniers : 5-4-1."
           ],
-          "status": "pending",
-          "adjusted": 0.938
+          "status": "won",
+          "adjusted": 0.938,
+          "score": "1-3"
         }
       ],
       "odd": 100.39,
       "oddOpen": 100.39,
       "prob": 0.0079,
+      "status": "lost"
+    },
+    {
+      "id": "combo-2026-12-11-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "europe",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-11",
+      "kickoff": "2026-12-11T19:30:00Z",
+      "legs": [
+        {
+          "id": "565888-1X",
+          "type": "leg",
+          "matchId": 565888,
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:30:00Z",
+          "competition": "BL1",
+          "competitionName": "Bundesliga",
+          "home": {
+            "name": "HSV",
+            "fullName": "Hamburger SV",
+            "crest": "https://crests.football-data.org/7.png"
+          },
+          "away": {
+            "name": "Schalke",
+            "fullName": "FC Schalke 04",
+            "crest": "https://crests.football-data.org/6.png"
+          },
+          "market": "1X",
+          "label": "HSV ou nul",
+          "odd": 1.3,
+          "oddOpen": 1.3,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.74,
+          "pModel": 0.795,
+          "value": -0.038,
+          "confidence": 4,
+          "analysis": [
+            "HSV (11e) : 2 victoires sur ses 5 derniers matchs.",
+            "Schalke (16e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "559602-O25",
+          "type": "leg",
+          "matchId": 559602,
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:45:00Z",
+          "competition": "FL1",
+          "competitionName": "Ligue 1",
+          "home": {
+            "name": "Auxerre",
+            "fullName": "AJ Auxerre",
+            "crest": "https://crests.football-data.org/519.png"
+          },
+          "away": {
+            "name": "Toulouse",
+            "fullName": "Toulouse FC",
+            "crest": "https://crests.football-data.org/511.png"
+          },
+          "market": "O25",
+          "label": "Plus de 2,5 buts",
+          "odd": 1.62,
+          "oddOpen": 1.62,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.574,
+          "pModel": 0.606,
+          "value": -0.07,
+          "confidence": 1,
+          "analysis": [
+            "Auxerre marque 0,6 et Toulouse 1,4 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 3,1 buts ; 1/5 face-à-face à 3 buts ou plus."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "564783-O25",
+          "type": "leg",
+          "matchId": 564783,
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T20:00:00Z",
+          "competition": "PD",
+          "competitionName": "Liga",
+          "home": {
+            "name": "Elche",
+            "fullName": "Elche CF",
+            "crest": "https://crests.football-data.org/285.png"
+          },
+          "away": {
+            "name": "Sevilla FC",
+            "fullName": "Sevilla FC",
+            "crest": "https://crests.football-data.org/559.png"
+          },
+          "market": "O25",
+          "label": "Plus de 2,5 buts",
+          "odd": 1.77,
+          "oddOpen": 1.77,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.558,
+          "pModel": 0.62,
+          "value": -0.012,
+          "confidence": 1,
+          "analysis": [
+            "Elche marque 0,6 et Sevilla FC 2,4 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 3,2 buts ; 3/5 face-à-face à 3 buts ou plus."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 3.73,
+      "oddOpen": 3.73,
+      "prob": 0.237,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-11-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-11",
+      "kickoff": "2026-12-12T00:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_c2118d4a94590da00a033fa52ad00cf5-UN",
+          "type": "leg",
+          "matchId": "nhl_c2118d4a94590da00a033fa52ad00cf5",
+          "sport": "nhl",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-12T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Carolina Hurricanes",
+            "fullName": "Carolina Hurricanes",
+            "crest": null
+          },
+          "away": {
+            "name": "New York Islanders",
+            "fullName": "New York Islanders",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.55,
+          "oddOpen": 1.55,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.545,
+          "pModel": 0.559,
+          "value": -0.156,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,6 pour Carolina Hurricanes, 2,4 pour New York Islanders.",
+            "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_095c22fcdc6cd93b03694aac1bb73274-A",
+          "type": "leg",
+          "matchId": "nhl_095c22fcdc6cd93b03694aac1bb73274",
+          "sport": "nhl",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-12T03:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "San Jose Sharks",
+            "fullName": "San Jose Sharks",
+            "crest": null
+          },
+          "away": {
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Los Angeles Kings",
+          "odd": 1.7,
+          "oddOpen": 1.7,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.543,
+          "pModel": 0.62,
+          "value": -0.077,
+          "confidence": 1,
+          "analysis": [
+            "Los Angeles Kings (13-13-2, 7-4-2 à l'extérieur) : 3,2 buts marqués, 2,9 encaissés ; 10 derniers : 8-2-0.",
+            "San Jose Sharks (14-18-3, 8-7-1 à domicile) : 2,8 buts marqués, 3,3 encaissés ; 10 derniers : 3-6-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.938
+        },
+        {
+          "id": "nhl_4563ee054876f9ae7b70e88f7c86041f-OV",
+          "type": "leg",
+          "matchId": "nhl_4563ee054876f9ae7b70e88f7c86041f",
+          "sport": "nhl",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-12T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Philadelphia Flyers",
+            "fullName": "Philadelphia Flyers",
+            "crest": null
+          },
+          "away": {
+            "name": "Calgary Flames",
+            "fullName": "Calgary Flames",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.53,
+          "pModel": 0.511,
+          "value": -0.2,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 2,9 pour Philadelphia Flyers, 2,8 pour Calgary Flames.",
+            "Total attendu ≈ 5,9 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 3.98,
+      "oddOpen": 3.98,
+      "prob": 0.157,
       "status": "pending"
     }
   ]
