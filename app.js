@@ -213,7 +213,7 @@ function renderToday() {
   const safe = T.safe(), grosse = T.grosse();
   $('#safe').innerHTML = safe.length
     ? safe.map((p, i) => pickCard(p, i)).join('')
-    : emptyBig('🛑', 'Aucun pari safe aujourd\'hui', `${nMatches() ? `${nMatches()} match(s) analysé(s), aucun ne passe nos critères.` : (UNI === 'nuit' ? 'Pas de match NBA ou NHL cette nuit.' : 'Pas de match aujourd\'hui dans ces compétitions.')} Parfois, le meilleur pari, c'est de ne pas parier.`);
+    : emptyBig('🛑', 'Aucun pari safe aujourd\'hui', `${nMatches() ? `${nMatches()} match(s) analysé(s), aucun ne passe nos critères.` : (UNI === 'nuit' ? 'Pas de match NHL cette nuit.' : 'Pas de match aujourd\'hui dans ces compétitions.')} Parfois, le meilleur pari, c'est de ne pas parier.`);
   $('#grosse').innerHTML = grosse.length
     ? grosse.map((p, i) => pickCard(p, i, true)).join('') + '<p class="warn">⚠️ Paris risqués : ils seront perdus plus souvent qu\'ils ne seront gagnés. Petites mises seulement.</p>'
     : '<div class="small-empty">Pas de grosse cote crédible aujourd\'hui.</div>';
