@@ -1209,8 +1209,9 @@
         "Frosinone (6e) : 2 victoires sur ses 5 derniers matchs.",
         "Udinese (19e) : 1 victoire sur ses 5 derniers matchs ; Frosinone a gagné 0 des 2 derniers face-à-face."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-11T16:36:36.777Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-11T16:36:36.777Z",
+      "score": "2-3"
     },
     {
       "type": "safe",
@@ -1244,18 +1245,19 @@
         "HSV (11e) : 2 victoires sur ses 5 derniers matchs.",
         "Schalke (16e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-11T16:36:36.971Z"
+      "status": "lost",
+      "oddUpdatedAt": "2026-12-11T16:36:36.971Z",
+      "score": "1-3"
     }
   ],
   "stats": {
     "safe": {
-      "total": 22,
-      "won": 17,
-      "lost": 5,
-      "rate": 0.773,
-      "profit": 1.78,
-      "roi": 0.081
+      "total": 24,
+      "won": 18,
+      "lost": 6,
+      "rate": 0.75,
+      "profit": 1.13,
+      "roi": 0.047
     },
     "grosse": {
       "total": 11,
@@ -1266,18 +1268,18 @@
       "roi": -0.505
     },
     "combo": {
-      "total": 17,
+      "total": 18,
       "won": 8,
-      "lost": 9,
-      "rate": 0.471,
-      "profit": 10.25,
-      "roi": 0.603
+      "lost": 10,
+      "rate": 0.444,
+      "profit": 9.25,
+      "roi": 0.514
     },
     "all": {
-      "profit": 6.48
+      "profit": 4.83
     }
   },
-  "updatedAt": "2026-12-11T16:36:37.355Z",
+  "updatedAt": "2026-12-11T23:46:23.112Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -3504,8 +3506,9 @@
             "HSV (11e) : 2 victoires sur ses 5 derniers matchs.",
             "Schalke (16e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-11T16:36:36.971Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-11T16:36:36.971Z",
+          "score": "1-3"
         },
         {
           "id": "559602-O25",
@@ -3539,8 +3542,9 @@
             "Auxerre marque 0,6 et Toulouse 1,4 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts ; 1/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-11T16:36:37.162Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-11T16:36:37.162Z",
+          "score": "1-1"
         },
         {
           "id": "564783-O25",
@@ -3581,7 +3585,7 @@
       "odd": 3.86,
       "oddOpen": 3.73,
       "prob": 0.237,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-11-nuit-moyen",
