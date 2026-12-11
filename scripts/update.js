@@ -48,7 +48,7 @@ const COMPETITIONS = {
   EL:   { name: 'Europa League', odds: 'soccer_uefa_europa_league', universe: 'europe', oddsOnly: true, find: 'europa_league' },
   UECL: { name: 'Conference League', odds: 'soccer_uefa_europa_conference_league', universe: 'europe', oddsOnly: true, find: 'conference' },
   // 🌙 Paris de la nuit (stats gratuites officielles : ESPN pour la NBA, NHL.com pour la NHL)
-  NBA: { name: 'NBA', odds: 'basketball_nba', universe: 'nuit', night: 'nba' },
+  NBA: { name: 'NBA', odds: 'basketball_nba', universe: 'nuit', night: 'nba', off: true }, // arrêtée à la demande (11/12) : plus de nouveaux paris, les anciens sont quand même vérifiés
   NHL: { name: 'NHL', odds: 'icehockey_nhl', universe: 'nuit', night: 'nhl' },
 };
 const uniOf = (code) => (COMPETITIONS[code] || {}).universe || 'autres';
@@ -963,7 +963,7 @@ async function generatePicks(today) {
   }
 
   // 🌙 NBA / NHL de la nuit
-  for (const code of Object.keys(COMPETITIONS).filter((c) => COMPETITIONS[c].night)) {
+  for (const code of Object.keys(COMPETITIONS).filter((c) => COMPETITIONS[c].night && !COMPETITIONS[c].off)) {
     try { all.push(...(await analyseNight(code, today))); } catch (e) { console.log(`${code} : ${e.message}`); }
   }
 
@@ -1020,7 +1020,7 @@ async function recombo(pd, history, today) {
 // Mode "night" : génère seulement les paris NBA/NHL (sans toucher aux pronos Europe déjà publiés)
 async function generateNightOnly(picksData, history, today) {
   const all = [];
-  for (const code of Object.keys(COMPETITIONS).filter((c) => COMPETITIONS[c].night)) {
+  for (const code of Object.keys(COMPETITIONS).filter((c) => COMPETITIONS[c].night && !COMPETITIONS[c].off)) {
     try { all.push(...(await analyseNight(code, today))); } catch (e) { console.log(`${code} : ${e.message}`); }
   }
   applyCalibration(all, CAL);
