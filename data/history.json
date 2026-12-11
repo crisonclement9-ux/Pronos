@@ -1197,7 +1197,7 @@
       },
       "market": "X2",
       "label": "Nul ou Frosinone",
-      "odd": 1.29,
+      "odd": 1.35,
       "oddOpen": 1.29,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1209,7 +1209,8 @@
         "Frosinone (6e) : 2 victoires sur ses 5 derniers matchs.",
         "Udinese (19e) : 1 victoire sur ses 5 derniers matchs ; Frosinone a gagné 0 des 2 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-11T16:36:36.777Z"
     },
     {
       "type": "safe",
@@ -1231,7 +1232,7 @@
       },
       "market": "1X",
       "label": "HSV ou nul",
-      "odd": 1.3,
+      "odd": 1.33,
       "oddOpen": 1.3,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1243,7 +1244,8 @@
         "HSV (11e) : 2 victoires sur ses 5 derniers matchs.",
         "Schalke (16e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-11T16:36:36.971Z"
     }
   ],
   "stats": {
@@ -1275,7 +1277,7 @@
       "profit": 6.48
     }
   },
-  "updatedAt": "2026-12-11T08:17:12.352Z",
+  "updatedAt": "2026-12-11T16:36:37.355Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -3490,7 +3492,7 @@
           },
           "market": "1X",
           "label": "HSV ou nul",
-          "odd": 1.3,
+          "odd": 1.33,
           "oddOpen": 1.3,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -3502,7 +3504,8 @@
             "HSV (11e) : 2 victoires sur ses 5 derniers matchs.",
             "Schalke (16e) : 0 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-11T16:36:36.971Z"
         },
         {
           "id": "559602-O25",
@@ -3524,7 +3527,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.62,
+          "odd": 1.63,
           "oddOpen": 1.62,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -3536,7 +3539,8 @@
             "Auxerre marque 0,6 et Toulouse 1,4 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts ; 1/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-11T16:36:37.162Z"
         },
         {
           "id": "564783-O25",
@@ -3558,7 +3562,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.77,
+          "odd": 1.78,
           "oddOpen": 1.77,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -3570,10 +3574,11 @@
             "Elche marque 0,6 et Sevilla FC 2,4 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,2 buts ; 3/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-11T16:36:37.354Z"
         }
       ],
-      "odd": 3.73,
+      "odd": 3.86,
       "oddOpen": 3.73,
       "prob": 0.237,
       "status": "pending"
@@ -3610,7 +3615,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.55,
+          "odd": 1.6,
           "oddOpen": 1.55,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -3622,7 +3627,8 @@
             "Buts attendus : 3,6 pour Carolina Hurricanes, 2,4 pour New York Islanders.",
             "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-11T16:36:36.581Z"
         },
         {
           "id": "nhl_095c22fcdc6cd93b03694aac1bb73274-A",
@@ -3645,7 +3651,7 @@
           },
           "market": "A",
           "label": "Victoire Los Angeles Kings",
-          "odd": 1.7,
+          "odd": 1.68,
           "oddOpen": 1.7,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -3658,7 +3664,8 @@
             "San Jose Sharks (14-18-3, 8-7-1 à domicile) : 2,8 buts marqués, 3,3 encaissés ; 10 derniers : 3-6-1."
           ],
           "status": "pending",
-          "adjusted": 0.938
+          "adjusted": 0.938,
+          "oddUpdatedAt": "2026-12-11T16:36:36.581Z"
         },
         {
           "id": "nhl_4563ee054876f9ae7b70e88f7c86041f-OV",
@@ -3682,7 +3689,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.51,
+          "odd": 1.48,
           "oddOpen": 1.51,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -3694,7 +3701,8 @@
             "Buts attendus : 2,9 pour Philadelphia Flyers, 2,8 pour Calgary Flames.",
             "Total attendu ≈ 5,9 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-11T16:36:36.582Z"
         }
       ],
       "odd": 3.98,
