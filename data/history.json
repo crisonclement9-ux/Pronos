@@ -1303,7 +1303,7 @@
       },
       "market": "X2",
       "label": "Nul ou Frankfurt",
-      "odd": 1.31,
+      "odd": 1.35,
       "oddOpen": 1.31,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1315,7 +1315,8 @@
         "Frankfurt (7e) : 3 victoires sur ses 5 derniers matchs.",
         "M'gladbach (18e) : 0 victoire sur ses 5 derniers matchs ; Frankfurt a gagné 3 des 5 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-12T16:10:13.930Z"
     },
     {
       "type": "safe",
@@ -1337,7 +1338,7 @@
       },
       "market": "1X",
       "label": "Nice ou nul",
-      "odd": 1.32,
+      "odd": 1.36,
       "oddOpen": 1.32,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1349,7 +1350,8 @@
         "Nice (8e) : 3 victoires sur ses 5 derniers matchs.",
         "RC Lens (12e) : 2 victoires sur ses 5 derniers matchs ; Nice a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-12T16:10:14.123Z"
     },
     {
       "type": "safe",
@@ -1405,7 +1407,7 @@
       },
       "market": "X2",
       "label": "Nul ou Le Mans",
-      "odd": 1.34,
+      "odd": 1.41,
       "oddOpen": 1.34,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1417,7 +1419,8 @@
         "Le Mans (13e) : 2 victoires sur ses 5 derniers matchs.",
         "Le Havre (18e) : 1 victoire sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-12T16:10:14.123Z"
     },
     {
       "type": "safe",
@@ -1440,7 +1443,7 @@
       },
       "market": "H",
       "label": "Victoire Los Angeles Kings",
-      "odd": 1.37,
+      "odd": 1.39,
       "oddOpen": 1.37,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1453,7 +1456,8 @@
         "Vancouver Canucks (6-26-2, 4-12-2 à l'extérieur) : 2,5 buts marqués, 4,3 encaissés ; 10 derniers : 1-8-1."
       ],
       "status": "pending",
-      "adjusted": 0.931
+      "adjusted": 0.931,
+      "oddUpdatedAt": "2026-12-12T16:10:13.831Z"
     },
     {
       "type": "grosse",
@@ -1475,7 +1479,7 @@
       },
       "market": "1",
       "label": "Victoire Lecce",
-      "odd": 2.5,
+      "odd": 2.6,
       "oddOpen": 2.5,
       "oddSource": "Winamax",
       "oddApprox": false,
@@ -1488,7 +1492,8 @@
         "Sassuolo (18e) : 0 victoire sur ses 5 derniers matchs ; Lecce a gagné 2 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.931
+      "adjusted": 0.931,
+      "oddUpdatedAt": "2026-12-12T16:10:14.211Z"
     },
     {
       "type": "grosse",
@@ -1555,7 +1560,7 @@
       "profit": 3.83
     }
   },
-  "updatedAt": "2026-12-12T08:02:25.932Z",
+  "updatedAt": "2026-12-12T16:10:14.424Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -4023,7 +4028,7 @@
           },
           "market": "X2",
           "label": "Nul ou Frankfurt",
-          "odd": 1.31,
+          "odd": 1.35,
           "oddOpen": 1.31,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -4035,7 +4040,8 @@
             "Frankfurt (7e) : 3 victoires sur ses 5 derniers matchs.",
             "M'gladbach (18e) : 0 victoire sur ses 5 derniers matchs ; Frankfurt a gagné 3 des 5 derniers face-à-face."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.930Z"
         },
         {
           "id": "559598-1",
@@ -4057,7 +4063,7 @@
           },
           "market": "1",
           "label": "Victoire Brest",
-          "odd": 1.68,
+          "odd": 1.72,
           "oddOpen": 1.68,
           "oddSource": "Winamax",
           "oddApprox": false,
@@ -4070,10 +4076,11 @@
             "Troyes (16e) : 2 victoires sur ses 5 derniers matchs ; Brest a gagné 2 des 4 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 0.931
+          "adjusted": 0.931,
+          "oddUpdatedAt": "2026-12-12T16:10:14.123Z"
         }
       ],
-      "odd": 2.2,
+      "odd": 2.32,
       "oddOpen": 2.2,
       "prob": 0.445,
       "status": "pending"
@@ -4142,7 +4149,7 @@
           },
           "market": "U35",
           "label": "Moins de 3,5 buts",
-          "odd": 1.61,
+          "odd": 1.54,
           "oddOpen": 1.61,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -4154,7 +4161,8 @@
             "PSG encaisse 1,0 et Paris FC 0,4 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 2,6 buts ; 0/2 face-à-face à 2 buts ou moins."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:14.123Z"
         },
         {
           "id": "564784-1",
@@ -4192,7 +4200,7 @@
           "adjusted": 0.931
         }
       ],
-      "odd": 3.63,
+      "odd": 3.47,
       "oddOpen": 3.63,
       "prob": 0.264,
       "status": "pending"
@@ -4227,7 +4235,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.67,
+          "odd": 1.78,
           "oddOpen": 1.67,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -4239,7 +4247,8 @@
             "Lecce marque 0,8 et Sassuolo 0,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts ; 2/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:14.211Z"
         },
         {
           "id": "559597-O25",
@@ -4261,7 +4270,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.53,
+          "odd": 1.63,
           "oddOpen": 1.53,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -4273,7 +4282,8 @@
             "Angers SCO marque 0,6 et Strasbourg 1,8 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,5 buts ; 3/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:14.123Z"
         },
         {
           "id": "560686-O25",
@@ -4344,7 +4354,7 @@
           "status": "pending"
         }
       ],
-      "odd": 7.02,
+      "odd": 7.97,
       "oddOpen": 7.02,
       "prob": 0.118,
       "status": "pending"
@@ -4380,7 +4390,7 @@
           },
           "market": "H",
           "label": "Victoire Los Angeles Kings",
-          "odd": 1.37,
+          "odd": 1.39,
           "oddOpen": 1.37,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -4393,7 +4403,8 @@
             "Vancouver Canucks (6-26-2, 4-12-2 à l'extérieur) : 2,5 buts marqués, 4,3 encaissés ; 10 derniers : 1-8-1."
           ],
           "status": "pending",
-          "adjusted": 0.931
+          "adjusted": 0.931,
+          "oddUpdatedAt": "2026-12-12T16:10:13.832Z"
         },
         {
           "id": "nhl_25ac7d975297fc5f07966b2e275c18df-UN",
@@ -4429,7 +4440,8 @@
             "Buts attendus : 2,9 pour Columbus Blue Jackets, 2,7 pour Montréal Canadiens.",
             "Total attendu ≈ 5,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.832Z"
         },
         {
           "id": "nhl_cd4d6c252dcada028532b63ea337796f-OV",
@@ -4465,10 +4477,11 @@
             "Buts attendus : 3,4 pour Boston Bruins, 4,0 pour New Jersey Devils.",
             "Total attendu ≈ 7,5 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.832Z"
         }
       ],
-      "odd": 3.56,
+      "odd": 3.61,
       "oddOpen": 3.56,
       "prob": 0.206,
       "status": "pending"
@@ -4504,7 +4517,7 @@
           },
           "market": "H",
           "label": "Victoire Colorado Avalanche",
-          "odd": 1.63,
+          "odd": 1.68,
           "oddOpen": 1.63,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -4517,7 +4530,8 @@
             "Washington Capitals (16-13-0, 7-6-0 à l'extérieur) : 3,8 buts marqués, 3,4 encaissés ; 10 derniers : 6-4-0."
           ],
           "status": "pending",
-          "adjusted": 0.931
+          "adjusted": 0.931,
+          "oddUpdatedAt": "2026-12-12T16:10:13.832Z"
         },
         {
           "id": "nhl_9b364c91baaa73e1c8f6e30294dcaf0e-OV",
@@ -4541,7 +4555,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.53,
+          "odd": 1.55,
           "oddOpen": 1.53,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -4553,7 +4567,8 @@
             "Buts attendus : 3,0 pour Ottawa Senators, 3,4 pour Edmonton Oilers.",
             "Total attendu ≈ 6,5 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.833Z"
         },
         {
           "id": "nhl_b4047c12d26cd05e2b535cbad982602a-A",
@@ -4576,7 +4591,7 @@
           },
           "market": "A",
           "label": "Victoire Vegas Golden Knights",
-          "odd": 1.63,
+          "odd": 1.66,
           "oddOpen": 1.63,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -4589,7 +4604,8 @@
             "Toronto Maple Leafs (11-16-5, 5-11-2 à domicile) : 2,4 buts marqués, 3,3 encaissés ; 10 derniers : 3-4-3."
           ],
           "status": "pending",
-          "adjusted": 0.931
+          "adjusted": 0.931,
+          "oddUpdatedAt": "2026-12-12T16:10:13.833Z"
         },
         {
           "id": "nhl_c6256585fbe453140d5f7901e7df4030-OV",
@@ -4625,10 +4641,11 @@
             "Buts attendus : 3,3 pour Chicago Blackhawks, 3,2 pour Utah Mammoth.",
             "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.834Z"
         }
       ],
-      "odd": 7.03,
+      "odd": 7.48,
       "oddOpen": 7.03,
       "prob": 0.092,
       "status": "pending"
@@ -4677,7 +4694,8 @@
             "Buts attendus : 3,4 pour Boston Bruins, 4,0 pour New Jersey Devils.",
             "Total attendu ≈ 7,5 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.834Z"
         },
         {
           "id": "nhl_25ac7d975297fc5f07966b2e275c18df-UN",
@@ -4713,7 +4731,8 @@
             "Buts attendus : 2,9 pour Columbus Blue Jackets, 2,7 pour Montréal Canadiens.",
             "Total attendu ≈ 5,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.834Z"
         },
         {
           "id": "nhl_841609ac3b663bebe3c992a14ad278a8-H",
@@ -4736,7 +4755,7 @@
           },
           "market": "H",
           "label": "Victoire Tampa Bay Lightning",
-          "odd": 1.62,
+          "odd": 1.63,
           "oddOpen": 1.62,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -4749,7 +4768,8 @@
             "Pittsburgh Penguins (12-18-2, 5-10-1 à l'extérieur) : 3,1 buts marqués, 3,4 encaissés ; 10 derniers : 5-5-0."
           ],
           "status": "pending",
-          "adjusted": 0.931
+          "adjusted": 0.931,
+          "oddUpdatedAt": "2026-12-12T16:10:13.834Z"
         },
         {
           "id": "nhl_c6256585fbe453140d5f7901e7df4030-OV",
@@ -4785,7 +4805,8 @@
             "Buts attendus : 3,3 pour Chicago Blackhawks, 3,2 pour Utah Mammoth.",
             "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.834Z"
         },
         {
           "id": "nhl_02990df1da855144ec73b4ac0382ee9e-A",
@@ -4808,7 +4829,7 @@
           },
           "market": "A",
           "label": "Victoire Florida Panthers",
-          "odd": 1.53,
+          "odd": 1.5,
           "oddOpen": 1.53,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -4821,7 +4842,8 @@
             "Detroit Red Wings (10-17-4, 5-10-2 à domicile) : 2,6 buts marqués, 3,2 encaissés ; 10 derniers : 2-7-1."
           ],
           "status": "pending",
-          "adjusted": 0.931
+          "adjusted": 0.931,
+          "oddUpdatedAt": "2026-12-12T16:10:13.834Z"
         },
         {
           "id": "nhl_9b364c91baaa73e1c8f6e30294dcaf0e-OV",
@@ -4845,7 +4867,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.53,
+          "odd": 1.55,
           "oddOpen": 1.53,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -4857,7 +4879,8 @@
             "Buts attendus : 3,0 pour Ottawa Senators, 3,4 pour Edmonton Oilers.",
             "Total attendu ≈ 6,5 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.834Z"
         },
         {
           "id": "nhl_b4047c12d26cd05e2b535cbad982602a-A",
@@ -4880,7 +4903,7 @@
           },
           "market": "A",
           "label": "Victoire Vegas Golden Knights",
-          "odd": 1.63,
+          "odd": 1.66,
           "oddOpen": 1.63,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -4893,7 +4916,8 @@
             "Toronto Maple Leafs (11-16-5, 5-11-2 à domicile) : 2,4 buts marqués, 3,3 encaissés ; 10 derniers : 3-4-3."
           ],
           "status": "pending",
-          "adjusted": 0.931
+          "adjusted": 0.931,
+          "oddUpdatedAt": "2026-12-12T16:10:13.834Z"
         },
         {
           "id": "nhl_2487a8e959551ef4e5f6ebdffddcf493-H",
@@ -4916,7 +4940,7 @@
           },
           "market": "H",
           "label": "Victoire Colorado Avalanche",
-          "odd": 1.63,
+          "odd": 1.68,
           "oddOpen": 1.63,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -4929,7 +4953,8 @@
             "Washington Capitals (16-13-0, 7-6-0 à l'extérieur) : 3,8 buts marqués, 3,4 encaissés ; 10 derniers : 6-4-0."
           ],
           "status": "pending",
-          "adjusted": 0.931
+          "adjusted": 0.931,
+          "oddUpdatedAt": "2026-12-12T16:10:13.834Z"
         },
         {
           "id": "nhl_5f054b2711b045e762f56ce49f345520-H",
@@ -4952,7 +4977,7 @@
           },
           "market": "H",
           "label": "Victoire Los Angeles Kings",
-          "odd": 1.37,
+          "odd": 1.39,
           "oddOpen": 1.37,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -4965,7 +4990,8 @@
             "Vancouver Canucks (6-26-2, 4-12-2 à l'extérieur) : 2,5 buts marqués, 4,3 encaissés ; 10 derniers : 1-8-1."
           ],
           "status": "pending",
-          "adjusted": 0.931
+          "adjusted": 0.931,
+          "oddUpdatedAt": "2026-12-12T16:10:13.835Z"
         },
         {
           "id": "nhl_651812cd9f87fb995b4d36ecb9475ec6-OV",
@@ -5001,10 +5027,11 @@
             "Buts attendus : 3,1 pour Seattle Kraken, 3,3 pour Nashville Predators.",
             "Total attendu ≈ 6,6 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-12T16:10:13.835Z"
         }
       ],
-      "odd": 102.34,
+      "odd": 108.91,
       "oddOpen": 102.34,
       "prob": 0.0028,
       "status": "pending"
