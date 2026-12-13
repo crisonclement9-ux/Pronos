@@ -7,11 +7,19 @@
   "calibration": [
     {
       "kind": "market",
+      "name": "Double chance",
+      "n": 15,
+      "rate": 0.733,
+      "expected": 0.71,
+      "factor": 1.011
+    },
+    {
+      "kind": "market",
       "name": "Victoire",
-      "n": 20,
-      "rate": 0.4,
-      "expected": 0.507,
-      "factor": 0.916
+      "n": 21,
+      "rate": 0.381,
+      "expected": 0.5,
+      "factor": 0.902
     }
   ]
 }
