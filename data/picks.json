@@ -35,7 +35,8 @@
         "Lille (6e) : 2 victoires sur ses 5 derniers matchs.",
         "Lorient (11e) : 2 victoires sur ses 5 derniers matchs ; Lille a gagné 3 des 5 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "lost",
+      "score": "2-0"
     },
     {
       "id": "565889-X2",
@@ -69,7 +70,8 @@
         "Freiburg (4e) : 3 victoires sur ses 5 derniers matchs.",
         "Mainz (12e) : 2 victoires sur ses 5 derniers matchs ; Freiburg a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "won",
+      "score": "1-4"
     },
     {
       "id": "564787-1",
@@ -103,8 +105,9 @@
         "Atleti (3e) : 2 victoires sur ses 5 derniers matchs.",
         "Valencia (15e) : 3 victoires sur ses 5 derniers matchs ; Atleti a gagné 5 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 0.916
+      "status": "lost",
+      "adjusted": 0.916,
+      "score": "2-2"
     },
     {
       "id": "558489-X2",
@@ -138,8 +141,9 @@
         "Milan (4e) : 5 victoires sur ses 5 derniers matchs.",
         "Napoli (9e) : 2 victoires sur ses 5 derniers matchs ; Milan a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-13T16:09:01.574Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-13T16:09:01.574Z",
+      "score": "1-1"
     },
     {
       "id": "560683-X2",
@@ -173,8 +177,9 @@
         "Man United (19e) : 1 victoire sur ses 5 derniers matchs.",
         "Crystal Palace (20e) : 0 victoire sur ses 5 derniers matchs ; Man United a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-13T16:09:01.671Z"
+      "status": "lost",
+      "oddUpdatedAt": "2026-12-13T16:09:01.671Z",
+      "score": "2-1"
     }
   ],
   "grosse": [
@@ -210,8 +215,9 @@
         "Freiburg (4e) : 3 victoires sur ses 5 derniers matchs.",
         "Mainz (12e) : 2 victoires sur ses 5 derniers matchs ; Freiburg a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 0.916
+      "status": "won",
+      "adjusted": 0.916,
+      "score": "1-4"
     },
     {
       "id": "558489-2",
@@ -245,9 +251,10 @@
         "Milan (4e) : 5 victoires sur ses 5 derniers matchs.",
         "Napoli (9e) : 2 victoires sur ses 5 derniers matchs ; Milan a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "lost",
       "adjusted": 0.916,
-      "oddUpdatedAt": "2026-12-13T16:09:01.574Z"
+      "oddUpdatedAt": "2026-12-13T16:09:01.574Z",
+      "score": "1-1"
     },
     {
       "id": "559601-X",
@@ -281,7 +288,8 @@
         "Match serré : 0,8 but(s) attendu(s) pour Lorient contre 0,8 pour Lille.",
         "Lorient (11e) et Lille (6e) ; 1 nul(s) sur les 5 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "lost",
+      "score": "2-0"
     }
   ],
   "combos": [
@@ -327,7 +335,8 @@
             "Freiburg (4e) : 3 victoires sur ses 5 derniers matchs.",
             "Mainz (12e) : 2 victoires sur ses 5 derniers matchs ; Freiburg a gagné 2 des 5 derniers face-à-face."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "1-4"
         },
         {
           "id": "558489-X2",
@@ -361,14 +370,15 @@
             "Milan (4e) : 5 victoires sur ses 5 derniers matchs.",
             "Napoli (9e) : 2 victoires sur ses 5 derniers matchs ; Milan a gagné 2 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-13T16:09:01.574Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-13T16:09:01.574Z",
+          "score": "1-1"
         }
       ],
       "odd": 2.27,
       "oddOpen": 2.11,
       "prob": 0.447,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-13-moyen",
@@ -412,7 +422,8 @@
             "Crystal Palace marque 1,8 et Man United 1,4 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 4,0 buts ; 3/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "2-1"
         },
         {
           "id": "559601-1X",
@@ -446,7 +457,8 @@
             "Lorient (11e) : 2 victoires sur ses 5 derniers matchs.",
             "Lille (6e) : 2 victoires sur ses 5 derniers matchs ; Lorient a gagné 1 des 5 derniers face-à-face."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "2-0"
         },
         {
           "id": "565891-2",
@@ -480,15 +492,16 @@
             "Bayern (2e) : 1 victoire sur ses 5 derniers matchs.",
             "Hoffenheim (15e) : 1 victoire sur ses 5 derniers matchs ; Bayern a gagné 4 des 5 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 0.916,
-          "oddUpdatedAt": "2026-12-13T16:09:01.749Z"
+          "oddUpdatedAt": "2026-12-13T16:09:01.749Z",
+          "score": "3-1"
         }
       ],
       "odd": 3.7,
       "oddOpen": 3.6,
       "prob": 0.247,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-13-risque",
@@ -532,8 +545,9 @@
             "Coventry City marque 1,4 et Aston Villa 1,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,2 buts."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-13T16:09:01.672Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-13T16:09:01.672Z",
+          "score": "0-6"
         },
         {
           "id": "558498-1X",
@@ -567,7 +581,8 @@
             "Lazio (1er) : 3 victoires sur ses 5 derniers matchs.",
             "Roma (2e) : 2 victoires sur ses 5 derniers matchs ; Lazio a gagné 0 des 5 derniers face-à-face."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "2-1"
         },
         {
           "id": "560685-1",
@@ -601,8 +616,9 @@
             "Brighton Hove (5e) : 1 victoire sur ses 5 derniers matchs.",
             "Everton (13e) : 1 victoire sur ses 5 derniers matchs ; Brighton Hove a gagné 1 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 0.916
+          "status": "won",
+          "adjusted": 0.916,
+          "score": "2-1"
         },
         {
           "id": "565885-1X",
@@ -636,14 +652,15 @@
             "Bremen (7e) : 2 victoires sur ses 5 derniers matchs.",
             "Leverkusen (3e) : 4 victoires sur ses 5 derniers matchs ; Bremen a gagné 1 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-13T16:09:01.749Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-13T16:09:01.749Z",
+          "score": "0-3"
         }
       ],
       "odd": 7.29,
       "oddOpen": 7.04,
       "prob": 0.108,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-13-nuit-moyen",
@@ -763,8 +780,9 @@
             "Selon les bookmakers : Carolina Hurricanes 75 % · Boston Bruins 25 %.",
             "Stats d'équipe indisponibles ce jour : analyse basée sur les cotes."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-13T16:09:01.497Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-13T16:09:01.497Z",
+          "score": "4-1"
         }
       ],
       "odd": 3.55,
@@ -806,8 +824,9 @@
         "Bayern (2e) : 1 victoire sur ses 5 derniers matchs.",
         "Hoffenheim (15e) : 1 victoire sur ses 5 derniers matchs ; Bayern a gagné 4 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-13T16:09:01.749Z"
+      "status": "lost",
+      "oddUpdatedAt": "2026-12-13T16:09:01.749Z",
+      "score": "3-1"
     },
     {
       "id": "564781-X2",
@@ -910,7 +929,8 @@
         "Roma (2e) : 2 victoires sur ses 5 derniers matchs.",
         "Lazio (1er) : 3 victoires sur ses 5 derniers matchs ; Roma a gagné 4 des 5 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "lost",
+      "score": "2-1"
     },
     {
       "id": "560687-O25",
@@ -944,8 +964,9 @@
         "Coventry City marque 1,4 et Aston Villa 1,6 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,2 buts."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-13T16:09:01.671Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-13T16:09:01.671Z",
+      "score": "0-6"
     },
     {
       "id": "560682-1X",
@@ -1049,8 +1070,9 @@
         "Brighton Hove (5e) : 1 victoire sur ses 5 derniers matchs.",
         "Everton (13e) : 1 victoire sur ses 5 derniers matchs ; Brighton Hove a gagné 1 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 0.916
+      "status": "won",
+      "adjusted": 0.916,
+      "score": "2-1"
     },
     {
       "id": "nhl_6074c2820bced8cf7d8d9bc4e218cbdc-H",
@@ -1085,15 +1107,16 @@
         "Selon les bookmakers : Carolina Hurricanes 75 % · Boston Bruins 25 %.",
         "Stats d'équipe indisponibles ce jour : analyse basée sur les cotes."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 0.916,
-      "oddUpdatedAt": "2026-12-13T16:09:01.496Z"
+      "oddUpdatedAt": "2026-12-13T16:09:01.496Z",
+      "score": "4-1"
     }
   ],
   "counts": {
     "europe": 19,
     "nuit": 4
   },
-  "updatedAt": "2026-12-13T16:09:01.976Z",
+  "updatedAt": "2026-12-13T23:41:19.619Z",
   "oddsUpdatedAt": "2026-12-13T16:09:01.975Z"
 }
