@@ -1661,7 +1661,7 @@
       },
       "market": "X2",
       "label": "Nul ou Milan",
-      "odd": 1.51,
+      "odd": 1.62,
       "oddOpen": 1.51,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1673,7 +1673,8 @@
         "Milan (4e) : 5 victoires sur ses 5 derniers matchs.",
         "Napoli (9e) : 2 victoires sur ses 5 derniers matchs ; Milan a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-13T16:09:01.574Z"
     },
     {
       "type": "safe",
@@ -1695,7 +1696,7 @@
       },
       "market": "X2",
       "label": "Nul ou Man United",
-      "odd": 1.26,
+      "odd": 1.29,
       "oddOpen": 1.26,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1707,7 +1708,8 @@
         "Man United (19e) : 1 victoire sur ses 5 derniers matchs.",
         "Crystal Palace (20e) : 0 victoire sur ses 5 derniers matchs ; Man United a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-13T16:09:01.671Z"
     },
     {
       "type": "grosse",
@@ -1764,7 +1766,7 @@
       },
       "market": "2",
       "label": "Victoire Milan",
-      "odd": 2.9,
+      "odd": 3.1,
       "oddOpen": 2.9,
       "oddSource": "Winamax",
       "oddApprox": false,
@@ -1777,7 +1779,8 @@
         "Napoli (9e) : 2 victoires sur ses 5 derniers matchs ; Milan a gagné 2 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.916
+      "adjusted": 0.916,
+      "oddUpdatedAt": "2026-12-13T16:09:01.574Z"
     },
     {
       "type": "grosse",
@@ -1843,7 +1846,7 @@
       "profit": -2.71
     }
   },
-  "updatedAt": "2026-12-13T08:25:28.988Z",
+  "updatedAt": "2026-12-13T16:09:01.977Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -5400,7 +5403,7 @@
           },
           "market": "X2",
           "label": "Nul ou Milan",
-          "odd": 1.51,
+          "odd": 1.62,
           "oddOpen": 1.51,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -5412,10 +5415,11 @@
             "Milan (4e) : 5 victoires sur ses 5 derniers matchs.",
             "Napoli (9e) : 2 victoires sur ses 5 derniers matchs ; Milan a gagné 2 des 5 derniers face-à-face."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-13T16:09:01.574Z"
         }
       ],
-      "odd": 2.11,
+      "odd": 2.27,
       "oddOpen": 2.11,
       "prob": 0.447,
       "status": "pending"
@@ -5518,7 +5522,7 @@
           },
           "market": "2",
           "label": "Victoire Bayern",
-          "odd": 1.8,
+          "odd": 1.85,
           "oddOpen": 1.8,
           "oddSource": "Winamax",
           "oddApprox": false,
@@ -5531,10 +5535,11 @@
             "Hoffenheim (15e) : 1 victoire sur ses 5 derniers matchs ; Bayern a gagné 4 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 0.916
+          "adjusted": 0.916,
+          "oddUpdatedAt": "2026-12-13T16:09:01.749Z"
         }
       ],
-      "odd": 3.6,
+      "odd": 3.7,
       "oddOpen": 3.6,
       "prob": 0.247,
       "status": "pending"
@@ -5569,7 +5574,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.49,
+          "odd": 1.5,
           "oddOpen": 1.49,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -5581,7 +5586,8 @@
             "Coventry City marque 1,4 et Aston Villa 1,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,2 buts."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-13T16:09:01.672Z"
         },
         {
           "id": "558498-1X",
@@ -5672,7 +5678,7 @@
           },
           "market": "1X",
           "label": "Bremen ou nul",
-          "odd": 1.77,
+          "odd": 1.82,
           "oddOpen": 1.77,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -5684,10 +5690,11 @@
             "Bremen (7e) : 2 victoires sur ses 5 derniers matchs.",
             "Leverkusen (3e) : 4 victoires sur ses 5 derniers matchs ; Bremen a gagné 1 des 5 derniers face-à-face."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-13T16:09:01.749Z"
         }
       ],
-      "odd": 7.04,
+      "odd": 7.29,
       "oddOpen": 7.04,
       "prob": 0.108,
       "status": "pending"
@@ -5724,7 +5731,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.48,
+          "odd": 1.43,
           "oddOpen": 1.48,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -5736,7 +5743,8 @@
             "Selon les bookmakers : Toronto Maple Leafs 53 % · Anaheim Ducks 47 %.",
             "Stats d'équipe indisponibles ce jour : analyse basée sur les cotes."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-13T16:09:01.497Z"
         },
         {
           "id": "nhl_276ad6717232798cfd35865859193bef-UN",
@@ -5760,7 +5768,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.53,
+          "odd": 1.55,
           "oddOpen": 1.53,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -5772,7 +5780,8 @@
             "Selon les bookmakers : St Louis Blues 46 % · Tampa Bay Lightning 54 %.",
             "Stats d'équipe indisponibles ce jour : analyse basée sur les cotes."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-13T16:09:01.497Z"
         },
         {
           "id": "nhl_6074c2820bced8cf7d8d9bc4e218cbdc-UN",
@@ -5796,7 +5805,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.58,
+          "odd": 1.6,
           "oddOpen": 1.58,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -5808,10 +5817,11 @@
             "Selon les bookmakers : Carolina Hurricanes 75 % · Boston Bruins 25 %.",
             "Stats d'équipe indisponibles ce jour : analyse basée sur les cotes."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-13T16:09:01.497Z"
         }
       ],
-      "odd": 3.58,
+      "odd": 3.55,
       "oddOpen": 3.58,
       "prob": 0.144,
       "status": "pending"
