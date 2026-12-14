@@ -1844,7 +1844,7 @@
       },
       "market": "1X",
       "label": "Espanyol ou nul",
-      "odd": 1.34,
+      "odd": 1.37,
       "oddOpen": 1.34,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1857,7 +1857,8 @@
         "Celta (16e) : 0 victoire sur ses 5 derniers matchs ; Espanyol a gagné 3 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.991
+      "adjusted": 0.991,
+      "oddUpdatedAt": "2026-12-14T16:42:19.808Z"
     }
   ],
   "stats": {
@@ -1889,7 +1890,7 @@
       "profit": -6.87
     }
   },
-  "updatedAt": "2026-12-14T08:56:39.456Z",
+  "updatedAt": "2026-12-14T16:42:19.953Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -5911,7 +5912,7 @@
           },
           "market": "1X",
           "label": "Espanyol ou nul",
-          "odd": 1.34,
+          "odd": 1.37,
           "oddOpen": 1.34,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -5924,7 +5925,8 @@
             "Celta (16e) : 0 victoire sur ses 5 derniers matchs ; Espanyol a gagné 3 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 0.991
+          "adjusted": 0.991,
+          "oddUpdatedAt": "2026-12-14T16:42:19.808Z"
         },
         {
           "id": "560684-1X",
@@ -5946,7 +5948,7 @@
           },
           "market": "1X",
           "label": "Hull City ou nul",
-          "odd": 1.76,
+          "odd": 1.84,
           "oddOpen": 1.76,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -5959,10 +5961,11 @@
             "Tottenham (12e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
           "status": "pending",
-          "adjusted": 0.991
+          "adjusted": 0.991,
+          "oddUpdatedAt": "2026-12-14T16:42:19.952Z"
         }
       ],
-      "odd": 2.36,
+      "odd": 2.52,
       "oddOpen": 2.36,
       "prob": 0.451,
       "status": "pending"
@@ -6011,7 +6014,8 @@
             "Buts attendus : 3,4 pour Ottawa Senators, 3,1 pour Buffalo Sabres.",
             "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-14T16:42:19.737Z"
         },
         {
           "id": "nhl_bd20d3f4bacbceffcebb8afae3e454b3-H",
@@ -6034,7 +6038,7 @@
           },
           "market": "H",
           "label": "Victoire Colorado Avalanche",
-          "odd": 1.63,
+          "odd": 1.64,
           "oddOpen": 1.63,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -6047,7 +6051,8 @@
             "Utah Mammoth (18-13-3, 9-10-1 à l'extérieur) : 3,4 buts marqués, 3,9 encaissés ; 10 derniers : 6-4-0."
           ],
           "status": "pending",
-          "adjusted": 0.872
+          "adjusted": 0.872,
+          "oddUpdatedAt": "2026-12-14T16:42:19.737Z"
         },
         {
           "id": "nhl_c7ed911153c1c0493da9e34be3a3e19e-UN",
@@ -6071,7 +6076,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.51,
+          "odd": 1.53,
           "oddOpen": 1.51,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -6083,10 +6088,11 @@
             "Buts attendus : 2,4 pour Montréal Canadiens, 3,9 pour Edmonton Oilers.",
             "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-14T16:42:19.738Z"
         }
       ],
-      "odd": 3.64,
+      "odd": 3.71,
       "oddOpen": 3.64,
       "prob": 0.177,
       "status": "pending"
