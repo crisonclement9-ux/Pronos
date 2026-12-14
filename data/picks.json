@@ -1,1122 +1,473 @@
 {
   "version": 5,
-  "date": "2026-12-13",
-  "analysedMatches": 23,
+  "date": "2026-12-14",
+  "analysedMatches": 9,
   "safe": [
     {
-      "id": "559601-X2",
+      "id": "564778-1X",
       "type": "safe",
-      "matchId": 559601,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "competition": "FL1",
-      "competitionName": "Ligue 1",
-      "home": {
-        "name": "Lorient",
-        "fullName": "FC Lorient",
-        "crest": "https://crests.football-data.org/525.png"
-      },
-      "away": {
-        "name": "Lille",
-        "fullName": "Lille OSC",
-        "crest": "https://crests.football-data.org/521.png"
-      },
-      "market": "X2",
-      "label": "Nul ou Lille",
-      "odd": 1.29,
-      "oddOpen": 1.29,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.69,
-      "pModel": 0.693,
-      "value": -0.11,
-      "confidence": 3,
-      "analysis": [
-        "Lille (6e) : 2 victoires sur ses 5 derniers matchs.",
-        "Lorient (11e) : 2 victoires sur ses 5 derniers matchs ; Lille a gagné 3 des 5 derniers face-à-face."
-      ],
-      "status": "lost",
-      "score": "2-0"
-    },
-    {
-      "id": "565889-X2",
-      "type": "safe",
-      "matchId": 565889,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T14:30:00Z",
-      "competition": "BL1",
-      "competitionName": "Bundesliga",
-      "home": {
-        "name": "Mainz",
-        "fullName": "1. FSV Mainz 05",
-        "crest": "https://crests.football-data.org/15.png"
-      },
-      "away": {
-        "name": "Freiburg",
-        "fullName": "SC Freiburg",
-        "crest": "https://crests.football-data.org/17.png"
-      },
-      "market": "X2",
-      "label": "Nul ou Freiburg",
-      "odd": 1.4,
-      "oddOpen": 1.4,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.685,
-      "pModel": 0.749,
-      "value": -0.041,
-      "confidence": 3,
-      "analysis": [
-        "Freiburg (4e) : 3 victoires sur ses 5 derniers matchs.",
-        "Mainz (12e) : 2 victoires sur ses 5 derniers matchs ; Freiburg a gagné 2 des 5 derniers face-à-face."
-      ],
-      "status": "won",
-      "score": "1-4"
-    },
-    {
-      "id": "564787-1",
-      "type": "safe",
-      "matchId": 564787,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T13:00:00Z",
+      "matchId": 564778,
+      "date": "2026-12-14",
+      "kickoff": "2026-12-14T20:00:00Z",
       "competition": "PD",
       "competitionName": "Liga",
       "home": {
-        "name": "Atleti",
-        "fullName": "Club Atlético de Madrid",
-        "crest": "https://crests.football-data.org/78.png"
+        "name": "Espanyol",
+        "fullName": "RCD Espanyol de Barcelona",
+        "crest": "https://crests.football-data.org/80.png"
       },
       "away": {
-        "name": "Valencia",
-        "fullName": "Valencia CF",
-        "crest": "https://crests.football-data.org/95.png"
+        "name": "Celta",
+        "fullName": "RC Celta de Vigo",
+        "crest": "https://crests.football-data.org/558.png"
       },
-      "market": "1",
-      "label": "Victoire Atleti",
-      "odd": 1.3,
-      "oddOpen": 1.3,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.658,
-      "pModel": 0.748,
-      "value": -0.145,
-      "confidence": 2,
-      "analysis": [
-        "Atleti (3e) : 2 victoires sur ses 5 derniers matchs.",
-        "Valencia (15e) : 3 victoires sur ses 5 derniers matchs ; Atleti a gagné 5 des 5 derniers face-à-face."
-      ],
-      "status": "lost",
-      "adjusted": 0.916,
-      "score": "2-2"
-    },
-    {
-      "id": "558489-X2",
-      "type": "safe",
-      "matchId": 558489,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T19:45:00Z",
-      "competition": "SA",
-      "competitionName": "Serie A",
-      "home": {
-        "name": "Napoli",
-        "fullName": "SSC Napoli",
-        "crest": "https://crests.football-data.org/113.png"
-      },
-      "away": {
-        "name": "Milan",
-        "fullName": "AC Milan",
-        "crest": "https://crests.football-data.org/98.png"
-      },
-      "market": "X2",
-      "label": "Nul ou Milan",
-      "odd": 1.62,
-      "oddOpen": 1.51,
+      "market": "1X",
+      "label": "Espanyol ou nul",
+      "odd": 1.34,
+      "oddOpen": 1.34,
       "oddSource": "Winamax",
       "oddApprox": true,
-      "prob": 0.652,
-      "pModel": 0.723,
-      "value": -0.015,
-      "confidence": 2,
+      "prob": 0.731,
+      "pModel": 0.81,
+      "value": -0.021,
+      "confidence": 4,
       "analysis": [
-        "Milan (4e) : 5 victoires sur ses 5 derniers matchs.",
-        "Napoli (9e) : 2 victoires sur ses 5 derniers matchs ; Milan a gagné 2 des 5 derniers face-à-face."
+        "Espanyol (14e) : 2 victoires sur ses 5 derniers matchs.",
+        "Celta (16e) : 0 victoire sur ses 5 derniers matchs ; Espanyol a gagné 3 des 5 derniers face-à-face."
       ],
-      "status": "won",
-      "oddUpdatedAt": "2026-12-13T16:09:01.574Z",
-      "score": "1-1"
-    },
-    {
-      "id": "560683-X2",
-      "type": "safe",
-      "matchId": 560683,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T19:00:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Crystal Palace",
-        "fullName": "Crystal Palace FC",
-        "crest": "https://crests.football-data.org/354.png"
-      },
-      "away": {
-        "name": "Man United",
-        "fullName": "Manchester United FC",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "market": "X2",
-      "label": "Nul ou Man United",
-      "odd": 1.29,
-      "oddOpen": 1.26,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.645,
-      "pModel": 0.591,
-      "value": -0.188,
-      "confidence": 2,
-      "analysis": [
-        "Man United (19e) : 1 victoire sur ses 5 derniers matchs.",
-        "Crystal Palace (20e) : 0 victoire sur ses 5 derniers matchs ; Man United a gagné 2 des 5 derniers face-à-face."
-      ],
-      "status": "lost",
-      "oddUpdatedAt": "2026-12-13T16:09:01.671Z",
-      "score": "2-1"
+      "status": "pending",
+      "adjusted": 0.991
     }
   ],
-  "grosse": [
-    {
-      "id": "565889-2",
-      "type": "grosse",
-      "matchId": 565889,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T14:30:00Z",
-      "competition": "BL1",
-      "competitionName": "Bundesliga",
-      "home": {
-        "name": "Mainz",
-        "fullName": "1. FSV Mainz 05",
-        "crest": "https://crests.football-data.org/15.png"
-      },
-      "away": {
-        "name": "Freiburg",
-        "fullName": "SC Freiburg",
-        "crest": "https://crests.football-data.org/17.png"
-      },
-      "market": "2",
-      "label": "Victoire Freiburg",
-      "odd": 2.55,
-      "oddOpen": 2.55,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.402,
-      "pModel": 0.54,
-      "value": 0.024,
-      "confidence": 1,
-      "analysis": [
-        "Freiburg (4e) : 3 victoires sur ses 5 derniers matchs.",
-        "Mainz (12e) : 2 victoires sur ses 5 derniers matchs ; Freiburg a gagné 2 des 5 derniers face-à-face."
-      ],
-      "status": "won",
-      "adjusted": 0.916,
-      "score": "1-4"
-    },
-    {
-      "id": "558489-2",
-      "type": "grosse",
-      "matchId": 558489,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T19:45:00Z",
-      "competition": "SA",
-      "competitionName": "Serie A",
-      "home": {
-        "name": "Napoli",
-        "fullName": "SSC Napoli",
-        "crest": "https://crests.football-data.org/113.png"
-      },
-      "away": {
-        "name": "Milan",
-        "fullName": "AC Milan",
-        "crest": "https://crests.football-data.org/98.png"
-      },
-      "market": "2",
-      "label": "Victoire Milan",
-      "odd": 3.1,
-      "oddOpen": 2.9,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.351,
-      "pModel": 0.46,
-      "value": 0.019,
-      "confidence": 1,
-      "analysis": [
-        "Milan (4e) : 5 victoires sur ses 5 derniers matchs.",
-        "Napoli (9e) : 2 victoires sur ses 5 derniers matchs ; Milan a gagné 2 des 5 derniers face-à-face."
-      ],
-      "status": "lost",
-      "adjusted": 0.916,
-      "oddUpdatedAt": "2026-12-13T16:09:01.574Z",
-      "score": "1-1"
-    },
-    {
-      "id": "559601-X",
-      "type": "grosse",
-      "matchId": 559601,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "competition": "FL1",
-      "competitionName": "Ligue 1",
-      "home": {
-        "name": "Lorient",
-        "fullName": "FC Lorient",
-        "crest": "https://crests.football-data.org/525.png"
-      },
-      "away": {
-        "name": "Lille",
-        "fullName": "Lille OSC",
-        "crest": "https://crests.football-data.org/521.png"
-      },
-      "market": "X",
-      "label": "Match nul",
-      "odd": 3.05,
-      "oddOpen": 3.05,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.328,
-      "pModel": 0.358,
-      "value": 0.001,
-      "confidence": 1,
-      "analysis": [
-        "Match serré : 0,8 but(s) attendu(s) pour Lorient contre 0,8 pour Lille.",
-        "Lorient (11e) et Lille (6e) ; 1 nul(s) sur les 5 derniers face-à-face."
-      ],
-      "status": "lost",
-      "score": "2-0"
-    }
-  ],
+  "grosse": [],
   "combos": [
     {
-      "id": "combo-2026-12-13-safe",
+      "id": "combo-2026-12-14-safe",
       "type": "combo",
       "level": "safe",
       "universe": "europe",
       "name": "Combiné safe",
       "icon": "🛡️",
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T14:30:00Z",
+      "date": "2026-12-14",
+      "kickoff": "2026-12-14T20:00:00Z",
       "legs": [
         {
-          "id": "565889-X2",
+          "id": "564778-1X",
           "type": "leg",
-          "matchId": 565889,
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T14:30:00Z",
-          "competition": "BL1",
-          "competitionName": "Bundesliga",
+          "matchId": 564778,
+          "date": "2026-12-14",
+          "kickoff": "2026-12-14T20:00:00Z",
+          "competition": "PD",
+          "competitionName": "Liga",
           "home": {
-            "name": "Mainz",
-            "fullName": "1. FSV Mainz 05",
-            "crest": "https://crests.football-data.org/15.png"
+            "name": "Espanyol",
+            "fullName": "RCD Espanyol de Barcelona",
+            "crest": "https://crests.football-data.org/80.png"
           },
           "away": {
-            "name": "Freiburg",
-            "fullName": "SC Freiburg",
-            "crest": "https://crests.football-data.org/17.png"
+            "name": "Celta",
+            "fullName": "RC Celta de Vigo",
+            "crest": "https://crests.football-data.org/558.png"
           },
-          "market": "X2",
-          "label": "Nul ou Freiburg",
-          "odd": 1.4,
-          "oddOpen": 1.4,
+          "market": "1X",
+          "label": "Espanyol ou nul",
+          "odd": 1.34,
+          "oddOpen": 1.34,
           "oddSource": "Winamax",
           "oddApprox": true,
-          "prob": 0.685,
-          "pModel": 0.749,
-          "value": -0.041,
-          "confidence": 3,
+          "prob": 0.731,
+          "pModel": 0.81,
+          "value": -0.021,
+          "confidence": 4,
           "analysis": [
-            "Freiburg (4e) : 3 victoires sur ses 5 derniers matchs.",
-            "Mainz (12e) : 2 victoires sur ses 5 derniers matchs ; Freiburg a gagné 2 des 5 derniers face-à-face."
+            "Espanyol (14e) : 2 victoires sur ses 5 derniers matchs.",
+            "Celta (16e) : 0 victoire sur ses 5 derniers matchs ; Espanyol a gagné 3 des 5 derniers face-à-face."
           ],
-          "status": "won",
-          "score": "1-4"
+          "status": "pending",
+          "adjusted": 0.991
         },
         {
-          "id": "558489-X2",
+          "id": "560684-1X",
           "type": "leg",
-          "matchId": 558489,
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T19:45:00Z",
-          "competition": "SA",
-          "competitionName": "Serie A",
-          "home": {
-            "name": "Napoli",
-            "fullName": "SSC Napoli",
-            "crest": "https://crests.football-data.org/113.png"
-          },
-          "away": {
-            "name": "Milan",
-            "fullName": "AC Milan",
-            "crest": "https://crests.football-data.org/98.png"
-          },
-          "market": "X2",
-          "label": "Nul ou Milan",
-          "odd": 1.62,
-          "oddOpen": 1.51,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.652,
-          "pModel": 0.723,
-          "value": -0.015,
-          "confidence": 2,
-          "analysis": [
-            "Milan (4e) : 5 victoires sur ses 5 derniers matchs.",
-            "Napoli (9e) : 2 victoires sur ses 5 derniers matchs ; Milan a gagné 2 des 5 derniers face-à-face."
-          ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-13T16:09:01.574Z",
-          "score": "1-1"
-        }
-      ],
-      "odd": 2.27,
-      "oddOpen": 2.11,
-      "prob": 0.447,
-      "status": "won"
-    },
-    {
-      "id": "combo-2026-12-13-moyen",
-      "type": "combo",
-      "level": "moyen",
-      "universe": "europe",
-      "name": "Combiné moyen",
-      "icon": "⚖️",
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "legs": [
-        {
-          "id": "560683-O25",
-          "type": "leg",
-          "matchId": 560683,
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T19:00:00Z",
+          "matchId": 560684,
+          "date": "2026-12-14",
+          "kickoff": "2026-12-14T20:00:00Z",
           "competition": "PL",
           "competitionName": "Premier League",
           "home": {
-            "name": "Crystal Palace",
-            "fullName": "Crystal Palace FC",
-            "crest": "https://crests.football-data.org/354.png"
+            "name": "Hull City",
+            "fullName": "Hull City AFC",
+            "crest": "https://crests.football-data.org/322.png"
           },
           "away": {
-            "name": "Man United",
-            "fullName": "Manchester United FC",
-            "crest": "https://crests.football-data.org/66.png"
-          },
-          "market": "O25",
-          "label": "Plus de 2,5 buts",
-          "odd": 1.43,
-          "oddOpen": 1.43,
-          "oddSource": "Moyenne FR",
-          "oddApprox": false,
-          "prob": 0.689,
-          "pModel": 0.758,
-          "value": -0.015,
-          "confidence": 3,
-          "analysis": [
-            "Crystal Palace marque 1,8 et Man United 1,4 but(s) par match sur leurs 5 derniers.",
-            "Total attendu ≈ 4,0 buts ; 3/5 face-à-face à 3 buts ou plus."
-          ],
-          "status": "won",
-          "score": "2-1"
-        },
-        {
-          "id": "559601-1X",
-          "type": "leg",
-          "matchId": 559601,
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T14:00:00Z",
-          "competition": "FL1",
-          "competitionName": "Ligue 1",
-          "home": {
-            "name": "Lorient",
-            "fullName": "FC Lorient",
-            "crest": "https://crests.football-data.org/525.png"
-          },
-          "away": {
-            "name": "Lille",
-            "fullName": "Lille OSC",
-            "crest": "https://crests.football-data.org/521.png"
+            "name": "Tottenham",
+            "fullName": "Tottenham Hotspur FC",
+            "crest": "https://crests.football-data.org/73.png"
           },
           "market": "1X",
-          "label": "Lorient ou nul",
-          "odd": 1.4,
-          "oddOpen": 1.4,
+          "label": "Hull City ou nul",
+          "odd": 1.76,
+          "oddOpen": 1.76,
           "oddSource": "Winamax",
           "oddApprox": true,
-          "prob": 0.638,
-          "pModel": 0.664,
-          "value": -0.106,
+          "prob": 0.616,
+          "pModel": 0.745,
+          "value": 0.085,
           "confidence": 1,
           "analysis": [
-            "Lorient (11e) : 2 victoires sur ses 5 derniers matchs.",
-            "Lille (6e) : 2 victoires sur ses 5 derniers matchs ; Lorient a gagné 1 des 5 derniers face-à-face."
+            "Hull City (11e) : 3 victoires sur ses 5 derniers matchs.",
+            "Tottenham (12e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "won",
-          "score": "2-0"
-        },
-        {
-          "id": "565891-2",
-          "type": "leg",
-          "matchId": 565891,
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T16:30:00Z",
-          "competition": "BL1",
-          "competitionName": "Bundesliga",
-          "home": {
-            "name": "Hoffenheim",
-            "fullName": "TSG 1899 Hoffenheim",
-            "crest": "https://crests.football-data.org/2.png"
-          },
-          "away": {
-            "name": "Bayern",
-            "fullName": "FC Bayern München",
-            "crest": "https://crests.football-data.org/5.png"
-          },
-          "market": "2",
-          "label": "Victoire Bayern",
-          "odd": 1.85,
-          "oddOpen": 1.8,
-          "oddSource": "Winamax",
-          "oddApprox": false,
-          "prob": 0.562,
-          "pModel": 0.723,
-          "value": 0.011,
-          "confidence": 1,
-          "analysis": [
-            "Bayern (2e) : 1 victoire sur ses 5 derniers matchs.",
-            "Hoffenheim (15e) : 1 victoire sur ses 5 derniers matchs ; Bayern a gagné 4 des 5 derniers face-à-face."
-          ],
-          "status": "lost",
-          "adjusted": 0.916,
-          "oddUpdatedAt": "2026-12-13T16:09:01.749Z",
-          "score": "3-1"
+          "status": "pending",
+          "adjusted": 0.991
         }
       ],
-      "odd": 3.7,
-      "oddOpen": 3.6,
-      "prob": 0.247,
-      "status": "lost"
+      "odd": 2.36,
+      "oddOpen": 2.36,
+      "prob": 0.451,
+      "status": "pending"
     },
     {
-      "id": "combo-2026-12-13-risque",
-      "type": "combo",
-      "level": "risque",
-      "universe": "europe",
-      "name": "Combiné risqué",
-      "icon": "🔥",
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T11:30:00Z",
-      "legs": [
-        {
-          "id": "560687-O25",
-          "type": "leg",
-          "matchId": 560687,
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T16:30:00Z",
-          "competition": "PL",
-          "competitionName": "Premier League",
-          "home": {
-            "name": "Coventry City",
-            "fullName": "Coventry City FC",
-            "crest": "https://crests.football-data.org/1076.png"
-          },
-          "away": {
-            "name": "Aston Villa",
-            "fullName": "Aston Villa FC",
-            "crest": "https://crests.football-data.org/58.png"
-          },
-          "market": "O25",
-          "label": "Plus de 2,5 buts",
-          "odd": 1.5,
-          "oddOpen": 1.49,
-          "oddSource": "Moyenne FR",
-          "oddApprox": false,
-          "prob": 0.609,
-          "pModel": 0.629,
-          "value": -0.093,
-          "confidence": 1,
-          "analysis": [
-            "Coventry City marque 1,4 et Aston Villa 1,6 but(s) par match sur leurs 5 derniers.",
-            "Total attendu ≈ 3,2 buts."
-          ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-13T16:09:01.672Z",
-          "score": "0-6"
-        },
-        {
-          "id": "558498-1X",
-          "type": "leg",
-          "matchId": 558498,
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T11:30:00Z",
-          "competition": "SA",
-          "competitionName": "Serie A",
-          "home": {
-            "name": "Lazio",
-            "fullName": "SS Lazio",
-            "crest": "https://crests.football-data.org/110.png"
-          },
-          "away": {
-            "name": "Roma",
-            "fullName": "AS Roma",
-            "crest": "https://crests.football-data.org/100.png"
-          },
-          "market": "1X",
-          "label": "Lazio ou nul",
-          "odd": 1.59,
-          "oddOpen": 1.59,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.583,
-          "pModel": 0.625,
-          "value": -0.073,
-          "confidence": 1,
-          "analysis": [
-            "Lazio (1er) : 3 victoires sur ses 5 derniers matchs.",
-            "Roma (2e) : 2 victoires sur ses 5 derniers matchs ; Lazio a gagné 0 des 5 derniers face-à-face."
-          ],
-          "status": "won",
-          "score": "2-1"
-        },
-        {
-          "id": "560685-1",
-          "type": "leg",
-          "matchId": 560685,
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T14:00:00Z",
-          "competition": "PL",
-          "competitionName": "Premier League",
-          "home": {
-            "name": "Brighton Hove",
-            "fullName": "Brighton & Hove Albion FC",
-            "crest": "https://crests.football-data.org/397.png"
-          },
-          "away": {
-            "name": "Everton",
-            "fullName": "Everton FC",
-            "crest": "https://crests.football-data.org/62.png"
-          },
-          "market": "1",
-          "label": "Victoire Brighton Hove",
-          "odd": 1.68,
-          "oddOpen": 1.68,
-          "oddSource": "Winamax",
-          "oddApprox": false,
-          "prob": 0.567,
-          "pModel": 0.694,
-          "value": -0.047,
-          "confidence": 1,
-          "analysis": [
-            "Brighton Hove (5e) : 1 victoire sur ses 5 derniers matchs.",
-            "Everton (13e) : 1 victoire sur ses 5 derniers matchs ; Brighton Hove a gagné 1 des 5 derniers face-à-face."
-          ],
-          "status": "won",
-          "adjusted": 0.916,
-          "score": "2-1"
-        },
-        {
-          "id": "565885-1X",
-          "type": "leg",
-          "matchId": 565885,
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T18:30:00Z",
-          "competition": "BL1",
-          "competitionName": "Bundesliga",
-          "home": {
-            "name": "Bremen",
-            "fullName": "SV Werder Bremen",
-            "crest": "https://crests.football-data.org/12.png"
-          },
-          "away": {
-            "name": "Leverkusen",
-            "fullName": "Bayer 04 Leverkusen",
-            "crest": "https://crests.football-data.org/3.png"
-          },
-          "market": "1X",
-          "label": "Bremen ou nul",
-          "odd": 1.82,
-          "oddOpen": 1.77,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.535,
-          "pModel": 0.578,
-          "value": -0.053,
-          "confidence": 1,
-          "analysis": [
-            "Bremen (7e) : 2 victoires sur ses 5 derniers matchs.",
-            "Leverkusen (3e) : 4 victoires sur ses 5 derniers matchs ; Bremen a gagné 1 des 5 derniers face-à-face."
-          ],
-          "status": "lost",
-          "oddUpdatedAt": "2026-12-13T16:09:01.749Z",
-          "score": "0-3"
-        }
-      ],
-      "odd": 7.29,
-      "oddOpen": 7.04,
-      "prob": 0.108,
-      "status": "lost"
-    },
-    {
-      "id": "combo-2026-12-13-nuit-moyen",
+      "id": "combo-2026-12-14-nuit-moyen",
       "type": "combo",
       "level": "moyen",
       "universe": "nuit",
       "name": "Combiné moyen",
       "icon": "⚖️",
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T18:10:00Z",
+      "date": "2026-12-14",
+      "kickoff": "2026-12-14T19:10:00Z",
       "legs": [
         {
-          "id": "nhl_40386ec9a74f06ef333feb616ce2e470-OV",
+          "id": "nhl_ab2c2eacc35e29d9a522b0a69d0a8f3b-OV",
           "type": "leg",
-          "matchId": "nhl_40386ec9a74f06ef333feb616ce2e470",
+          "matchId": "nhl_ab2c2eacc35e29d9a522b0a69d0a8f3b",
           "sport": "nhl",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-14T00:10:00Z",
+          "date": "2026-12-14",
+          "kickoff": "2026-12-14T19:10:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Toronto Maple Leafs",
-            "fullName": "Toronto Maple Leafs",
+            "name": "Ottawa Senators",
+            "fullName": "Ottawa Senators",
             "crest": null
           },
           "away": {
-            "name": "Anaheim Ducks",
-            "fullName": "Anaheim Ducks",
+            "name": "Buffalo Sabres",
+            "fullName": "Buffalo Sabres",
             "crest": null
           },
           "market": "OV",
-          "line": 6.5,
-          "label": "Plus de 6,5 buts",
-          "odd": 1.43,
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.48,
           "oddOpen": 1.48,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.545,
-          "pModel": null,
-          "value": null,
+          "prob": 0.589,
+          "pModel": 0.623,
+          "value": -0.128,
           "confidence": 1,
           "analysis": [
-            "Selon les bookmakers : Toronto Maple Leafs 53 % · Anaheim Ducks 47 %.",
-            "Stats d'équipe indisponibles ce jour : analyse basée sur les cotes."
+            "Buts attendus : 3,4 pour Ottawa Senators, 3,1 pour Buffalo Sabres.",
+            "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-13T16:09:01.497Z"
+          "status": "pending"
         },
         {
-          "id": "nhl_276ad6717232798cfd35865859193bef-UN",
+          "id": "nhl_bd20d3f4bacbceffcebb8afae3e454b3-H",
           "type": "leg",
-          "matchId": "nhl_276ad6717232798cfd35865859193bef",
+          "matchId": "nhl_bd20d3f4bacbceffcebb8afae3e454b3",
           "sport": "nhl",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-14T01:10:00Z",
+          "date": "2026-12-14",
+          "kickoff": "2026-12-15T02:10:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "St Louis Blues",
-            "fullName": "St Louis Blues",
+            "name": "Colorado Avalanche",
+            "fullName": "Colorado Avalanche",
             "crest": null
           },
           "away": {
-            "name": "Tampa Bay Lightning",
-            "fullName": "Tampa Bay Lightning",
+            "name": "Utah Mammoth",
+            "fullName": "Utah Mammoth",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Colorado Avalanche",
+          "odd": 1.63,
+          "oddOpen": 1.63,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.56,
+          "pModel": 0.723,
+          "value": -0.087,
+          "confidence": 1,
+          "analysis": [
+            "Colorado Avalanche (20-9-3, 10-2-2 à domicile) : 4,4 buts marqués, 2,2 encaissés ; 10 derniers : 8-2-0.",
+            "Utah Mammoth (18-13-3, 9-10-1 à l'extérieur) : 3,4 buts marqués, 3,9 encaissés ; 10 derniers : 6-4-0."
+          ],
+          "status": "pending",
+          "adjusted": 0.872
+        },
+        {
+          "id": "nhl_c7ed911153c1c0493da9e34be3a3e19e-UN",
+          "type": "leg",
+          "matchId": "nhl_c7ed911153c1c0493da9e34be3a3e19e",
+          "sport": "nhl",
+          "date": "2026-12-14",
+          "kickoff": "2026-12-15T00:40:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Montréal Canadiens",
+            "fullName": "Montréal Canadiens",
+            "crest": null
+          },
+          "away": {
+            "name": "Edmonton Oilers",
+            "fullName": "Edmonton Oilers",
             "crest": null
           },
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.55,
-          "oddOpen": 1.53,
+          "odd": 1.51,
+          "oddOpen": 1.51,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
-          "prob": 0.522,
-          "pModel": null,
-          "value": null,
+          "prob": 0.536,
+          "pModel": 0.524,
+          "value": -0.191,
           "confidence": 1,
           "analysis": [
-            "Selon les bookmakers : St Louis Blues 46 % · Tampa Bay Lightning 54 %.",
-            "Stats d'équipe indisponibles ce jour : analyse basée sur les cotes."
+            "Buts attendus : 2,4 pour Montréal Canadiens, 3,9 pour Edmonton Oilers.",
+            "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-13T16:09:01.497Z"
-        },
-        {
-          "id": "nhl_6074c2820bced8cf7d8d9bc4e218cbdc-UN",
-          "type": "leg",
-          "matchId": "nhl_6074c2820bced8cf7d8d9bc4e218cbdc",
-          "sport": "nhl",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T18:10:00Z",
-          "competition": "NHL",
-          "competitionName": "NHL",
-          "home": {
-            "name": "Carolina Hurricanes",
-            "fullName": "Carolina Hurricanes",
-            "crest": null
-          },
-          "away": {
-            "name": "Boston Bruins",
-            "fullName": "Boston Bruins",
-            "crest": null
-          },
-          "market": "UN",
-          "line": 6.5,
-          "label": "Moins de 6,5 buts",
-          "odd": 1.6,
-          "oddOpen": 1.58,
-          "oddSource": "Moyenne FR",
-          "oddApprox": false,
-          "prob": 0.507,
-          "pModel": null,
-          "value": null,
-          "confidence": 1,
-          "analysis": [
-            "Selon les bookmakers : Carolina Hurricanes 75 % · Boston Bruins 25 %.",
-            "Stats d'équipe indisponibles ce jour : analyse basée sur les cotes."
-          ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-13T16:09:01.497Z",
-          "score": "4-1"
+          "status": "pending"
         }
       ],
-      "odd": 3.55,
-      "oddOpen": 3.58,
-      "prob": 0.144,
+      "odd": 3.64,
+      "oddOpen": 3.64,
+      "prob": 0.177,
       "status": "pending"
     }
   ],
   "others": [
     {
-      "id": "565891-X2",
+      "id": "558496-O25",
       "type": "option",
-      "matchId": 565891,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T16:30:00Z",
-      "competition": "BL1",
-      "competitionName": "Bundesliga",
-      "home": {
-        "name": "Hoffenheim",
-        "fullName": "TSG 1899 Hoffenheim",
-        "crest": "https://crests.football-data.org/2.png"
-      },
-      "away": {
-        "name": "Bayern",
-        "fullName": "FC Bayern München",
-        "crest": "https://crests.football-data.org/5.png"
-      },
-      "market": "X2",
-      "label": "Nul ou Bayern",
-      "odd": 1.29,
-      "oddOpen": 1.2,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.807,
-      "pModel": 0.885,
-      "value": -0.031,
-      "confidence": 5,
-      "analysis": [
-        "Bayern (2e) : 1 victoire sur ses 5 derniers matchs.",
-        "Hoffenheim (15e) : 1 victoire sur ses 5 derniers matchs ; Bayern a gagné 4 des 5 derniers face-à-face."
-      ],
-      "status": "lost",
-      "oddUpdatedAt": "2026-12-13T16:09:01.749Z",
-      "score": "3-1"
-    },
-    {
-      "id": "564781-X2",
-      "type": "option",
-      "matchId": 564781,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T15:15:00Z",
-      "competition": "PD",
-      "competitionName": "Liga",
-      "home": {
-        "name": "Deportivo",
-        "fullName": "RC Deportivo La Coruña",
-        "crest": "https://crests.football-data.org/560.png"
-      },
-      "away": {
-        "name": "Athletic",
-        "fullName": "Athletic Club",
-        "crest": "https://crests.football-data.org/77.png"
-      },
-      "market": "X2",
-      "label": "Nul ou Athletic",
-      "odd": 1.23,
-      "oddOpen": 1.23,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.72,
-      "pModel": 0.723,
-      "value": -0.114,
-      "confidence": 3,
-      "analysis": [
-        "Athletic (7e) : 2 victoires sur ses 5 derniers matchs.",
-        "Deportivo (12e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
-      ],
-      "status": "pending"
-    },
-    {
-      "id": "559594-1X",
-      "type": "option",
-      "matchId": 559594,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T19:45:00Z",
-      "competition": "FL1",
-      "competitionName": "Ligue 1",
-      "home": {
-        "name": "Olympique Lyon",
-        "fullName": "Olympique Lyonnais",
-        "crest": "https://crests.football-data.org/523.png"
-      },
-      "away": {
-        "name": "Marseille",
-        "fullName": "Olympique de Marseille",
-        "crest": "https://crests.football-data.org/516.png"
-      },
-      "market": "1X",
-      "label": "Olympique Lyon ou nul",
-      "odd": 1.28,
-      "oddOpen": 1.23,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.677,
-      "pModel": 0.645,
-      "value": -0.168,
-      "confidence": 2,
-      "analysis": [
-        "Olympique Lyon (4e) : 3 victoires sur ses 5 derniers matchs.",
-        "Marseille (2e) : 4 victoires sur ses 5 derniers matchs ; Olympique Lyon a gagné 2 des 5 derniers face-à-face."
-      ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-13T16:09:01.831Z"
-    },
-    {
-      "id": "558498-X2",
-      "type": "option",
-      "matchId": 558498,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T11:30:00Z",
+      "matchId": 558496,
+      "date": "2026-12-14",
+      "kickoff": "2026-12-14T19:45:00Z",
       "competition": "SA",
       "competitionName": "Serie A",
       "home": {
-        "name": "Lazio",
-        "fullName": "SS Lazio",
-        "crest": "https://crests.football-data.org/110.png"
+        "name": "Juventus",
+        "fullName": "Juventus FC",
+        "crest": "https://crests.football-data.org/109.png"
       },
       "away": {
-        "name": "Roma",
-        "fullName": "AS Roma",
-        "crest": "https://crests.football-data.org/100.png"
-      },
-      "market": "X2",
-      "label": "Nul ou Roma",
-      "odd": 1.23,
-      "oddOpen": 1.23,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.669,
-      "pModel": 0.617,
-      "value": -0.177,
-      "confidence": 2,
-      "analysis": [
-        "Roma (2e) : 2 victoires sur ses 5 derniers matchs.",
-        "Lazio (1er) : 3 victoires sur ses 5 derniers matchs ; Roma a gagné 4 des 5 derniers face-à-face."
-      ],
-      "status": "lost",
-      "score": "2-1"
-    },
-    {
-      "id": "560687-O25",
-      "type": "option",
-      "matchId": 560687,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T16:30:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Coventry City",
-        "fullName": "Coventry City FC",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "away": {
-        "name": "Aston Villa",
-        "fullName": "Aston Villa FC",
-        "crest": "https://crests.football-data.org/58.png"
+        "name": "Monza",
+        "fullName": "AC Monza",
+        "crest": "https://crests.football-data.org/5911.png"
       },
       "market": "O25",
       "label": "Plus de 2,5 buts",
-      "odd": 1.5,
-      "oddOpen": 1.49,
+      "odd": 1.57,
+      "oddOpen": 1.57,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
-      "prob": 0.609,
-      "pModel": 0.629,
-      "value": -0.093,
+      "prob": 0.62,
+      "pModel": 0.679,
+      "value": -0.027,
       "confidence": 1,
       "analysis": [
-        "Coventry City marque 1,4 et Aston Villa 1,6 but(s) par match sur leurs 5 derniers.",
-        "Total attendu ≈ 3,2 buts."
-      ],
-      "status": "won",
-      "oddUpdatedAt": "2026-12-13T16:09:01.671Z",
-      "score": "0-6"
-    },
-    {
-      "id": "560682-1X",
-      "type": "option",
-      "matchId": 560682,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Sunderland",
-        "fullName": "Sunderland AFC",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "away": {
-        "name": "Nottingham",
-        "fullName": "Nottingham Forest FC",
-        "crest": "https://crests.football-data.org/351.png"
-      },
-      "market": "1X",
-      "label": "Sunderland ou nul",
-      "odd": 1.56,
-      "oddOpen": 1.56,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.598,
-      "pModel": 0.636,
-      "value": -0.067,
-      "confidence": 1,
-      "analysis": [
-        "Sunderland (17e) : 2 victoires sur ses 5 derniers matchs.",
-        "Nottingham (15e) : 2 victoires sur ses 5 derniers matchs ; Sunderland a gagné 1 des 2 derniers face-à-face."
+        "Juventus marque 2,4 et Monza 1,2 but(s) par match sur leurs 5 derniers.",
+        "Total attendu ≈ 3,5 buts ; 2/5 face-à-face à 3 buts ou plus."
       ],
       "status": "pending"
     },
     {
-      "id": "564786-1",
+      "id": "560684-1X",
       "type": "option",
-      "matchId": 564786,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T17:30:00Z",
-      "competition": "PD",
-      "competitionName": "Liga",
-      "home": {
-        "name": "Real Sociedad",
-        "fullName": "Real Sociedad de Fútbol",
-        "crest": "https://crests.football-data.org/92.png"
-      },
-      "away": {
-        "name": "Getafe",
-        "fullName": "Getafe CF",
-        "crest": "https://crests.football-data.org/82.png"
-      },
-      "market": "1",
-      "label": "Victoire Real Sociedad",
-      "odd": 1.46,
-      "oddOpen": 1.46,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.571,
-      "pModel": 0.63,
-      "value": -0.166,
-      "confidence": 1,
-      "analysis": [
-        "Real Sociedad (8e) : 1 victoire sur ses 5 derniers matchs.",
-        "Getafe (18e) : 1 victoire sur ses 5 derniers matchs ; Real Sociedad a gagné 1 des 5 derniers face-à-face."
-      ],
-      "status": "pending",
-      "adjusted": 0.916,
-      "oddUpdatedAt": "2026-12-13T16:09:01.975Z"
-    },
-    {
-      "id": "560685-1",
-      "type": "option",
-      "matchId": 560685,
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T14:00:00Z",
+      "matchId": 560684,
+      "date": "2026-12-14",
+      "kickoff": "2026-12-14T20:00:00Z",
       "competition": "PL",
       "competitionName": "Premier League",
       "home": {
-        "name": "Brighton Hove",
-        "fullName": "Brighton & Hove Albion FC",
-        "crest": "https://crests.football-data.org/397.png"
+        "name": "Hull City",
+        "fullName": "Hull City AFC",
+        "crest": "https://crests.football-data.org/322.png"
       },
       "away": {
-        "name": "Everton",
-        "fullName": "Everton FC",
-        "crest": "https://crests.football-data.org/62.png"
+        "name": "Tottenham",
+        "fullName": "Tottenham Hotspur FC",
+        "crest": "https://crests.football-data.org/73.png"
       },
-      "market": "1",
-      "label": "Victoire Brighton Hove",
-      "odd": 1.68,
-      "oddOpen": 1.68,
+      "market": "1X",
+      "label": "Hull City ou nul",
+      "odd": 1.76,
+      "oddOpen": 1.76,
       "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.567,
-      "pModel": 0.694,
-      "value": -0.047,
+      "oddApprox": true,
+      "prob": 0.616,
+      "pModel": 0.745,
+      "value": 0.085,
       "confidence": 1,
       "analysis": [
-        "Brighton Hove (5e) : 1 victoire sur ses 5 derniers matchs.",
-        "Everton (13e) : 1 victoire sur ses 5 derniers matchs ; Brighton Hove a gagné 1 des 5 derniers face-à-face."
+        "Hull City (11e) : 3 victoires sur ses 5 derniers matchs.",
+        "Tottenham (12e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "won",
-      "adjusted": 0.916,
-      "score": "2-1"
+      "status": "pending",
+      "adjusted": 0.991
     },
     {
-      "id": "nhl_6074c2820bced8cf7d8d9bc4e218cbdc-H",
+      "id": "558497-O25",
       "type": "option",
-      "matchId": "nhl_6074c2820bced8cf7d8d9bc4e218cbdc",
+      "matchId": 558497,
+      "date": "2026-12-14",
+      "kickoff": "2026-12-14T17:30:00Z",
+      "competition": "SA",
+      "competitionName": "Serie A",
+      "home": {
+        "name": "Atalanta",
+        "fullName": "Atalanta BC",
+        "crest": "https://crests.football-data.org/102.png"
+      },
+      "away": {
+        "name": "Genoa",
+        "fullName": "Genoa CFC",
+        "crest": "https://crests.football-data.org/107.png"
+      },
+      "market": "O25",
+      "label": "Plus de 2,5 buts",
+      "odd": 1.58,
+      "oddOpen": 1.58,
+      "oddSource": "Moyenne FR",
+      "oddApprox": false,
+      "prob": 0.595,
+      "pModel": 0.633,
+      "value": -0.059,
+      "confidence": 1,
+      "analysis": [
+        "Atalanta marque 1,8 et Genoa 1,4 but(s) par match sur leurs 5 derniers.",
+        "Total attendu ≈ 3,3 buts ; 3/5 face-à-face à 3 buts ou plus."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_ab2c2eacc35e29d9a522b0a69d0a8f3b-OV",
+      "type": "option",
+      "matchId": "nhl_ab2c2eacc35e29d9a522b0a69d0a8f3b",
       "sport": "nhl",
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T18:10:00Z",
+      "date": "2026-12-14",
+      "kickoff": "2026-12-14T19:10:00Z",
       "competition": "NHL",
       "competitionName": "NHL",
       "home": {
-        "name": "Carolina Hurricanes",
-        "fullName": "Carolina Hurricanes",
+        "name": "Ottawa Senators",
+        "fullName": "Ottawa Senators",
         "crest": null
       },
       "away": {
-        "name": "Boston Bruins",
-        "fullName": "Boston Bruins",
+        "name": "Buffalo Sabres",
+        "fullName": "Buffalo Sabres",
+        "crest": null
+      },
+      "market": "OV",
+      "line": 5.5,
+      "label": "Plus de 5,5 buts",
+      "odd": 1.48,
+      "oddOpen": 1.48,
+      "oddSource": "Moyenne FR",
+      "oddApprox": false,
+      "prob": 0.589,
+      "pModel": 0.623,
+      "value": -0.128,
+      "confidence": 1,
+      "analysis": [
+        "Buts attendus : 3,4 pour Ottawa Senators, 3,1 pour Buffalo Sabres.",
+        "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_bd20d3f4bacbceffcebb8afae3e454b3-H",
+      "type": "option",
+      "matchId": "nhl_bd20d3f4bacbceffcebb8afae3e454b3",
+      "sport": "nhl",
+      "date": "2026-12-14",
+      "kickoff": "2026-12-15T02:10:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Colorado Avalanche",
+        "fullName": "Colorado Avalanche",
+        "crest": null
+      },
+      "away": {
+        "name": "Utah Mammoth",
+        "fullName": "Utah Mammoth",
         "crest": null
       },
       "market": "H",
-      "label": "Victoire Carolina Hurricanes",
-      "odd": 1.22,
-      "oddOpen": 1.23,
+      "label": "Victoire Colorado Avalanche",
+      "odd": 1.63,
+      "oddOpen": 1.63,
       "oddSource": "Winamax",
       "oddApprox": true,
-      "prob": 0.662,
-      "pModel": null,
-      "value": null,
-      "confidence": 2,
+      "prob": 0.56,
+      "pModel": 0.723,
+      "value": -0.087,
+      "confidence": 1,
       "analysis": [
-        "Selon les bookmakers : Carolina Hurricanes 75 % · Boston Bruins 25 %.",
-        "Stats d'équipe indisponibles ce jour : analyse basée sur les cotes."
+        "Colorado Avalanche (20-9-3, 10-2-2 à domicile) : 4,4 buts marqués, 2,2 encaissés ; 10 derniers : 8-2-0.",
+        "Utah Mammoth (18-13-3, 9-10-1 à l'extérieur) : 3,4 buts marqués, 3,9 encaissés ; 10 derniers : 6-4-0."
       ],
-      "status": "won",
-      "adjusted": 0.916,
-      "oddUpdatedAt": "2026-12-13T16:09:01.496Z",
-      "score": "4-1"
+      "status": "pending",
+      "adjusted": 0.872
+    },
+    {
+      "id": "nhl_7ba233f382e63016355e276684b26426-H",
+      "type": "option",
+      "matchId": "nhl_7ba233f382e63016355e276684b26426",
+      "sport": "nhl",
+      "date": "2026-12-14",
+      "kickoff": "2026-12-15T03:10:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "San Jose Sharks",
+        "fullName": "San Jose Sharks",
+        "crest": null
+      },
+      "away": {
+        "name": "Vancouver Canucks",
+        "fullName": "Vancouver Canucks",
+        "crest": null
+      },
+      "market": "H",
+      "label": "Victoire San Jose Sharks",
+      "odd": 1.44,
+      "oddOpen": 1.44,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.56,
+      "pModel": 0.647,
+      "value": -0.194,
+      "confidence": 1,
+      "analysis": [
+        "San Jose Sharks (15-18-3, 9-7-1 à domicile) : 2,9 buts marqués, 3,2 encaissés ; 10 derniers : 4-5-1.",
+        "Vancouver Canucks (7-26-2, 5-12-2 à l'extérieur) : 2,5 buts marqués, 4,2 encaissés ; 10 derniers : 1-8-1."
+      ],
+      "status": "pending",
+      "adjusted": 0.872
     }
   ],
   "counts": {
-    "europe": 19,
-    "nuit": 4
+    "europe": 4,
+    "nuit": 5
   },
-  "updatedAt": "2026-12-14T00:54:20.862Z",
-  "oddsUpdatedAt": "2026-12-13T16:09:01.975Z"
+  "updatedAt": "2026-12-14T07:18:03.299Z"
 }
