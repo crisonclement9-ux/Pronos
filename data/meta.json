@@ -8,18 +8,18 @@
     {
       "kind": "market",
       "name": "Double chance",
-      "n": 15,
-      "rate": 0.733,
-      "expected": 0.71,
-      "factor": 1.011
+      "n": 19,
+      "rate": 0.684,
+      "expected": 0.701,
+      "factor": 0.991
     },
     {
       "kind": "market",
       "name": "Victoire",
-      "n": 22,
-      "rate": 0.364,
-      "expected": 0.506,
-      "factor": 0.881
+      "n": 25,
+      "rate": 0.36,
+      "expected": 0.502,
+      "factor": 0.872
     }
   ]
 }
