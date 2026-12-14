@@ -35,9 +35,10 @@
         "Espanyol (14e) : 2 victoires sur ses 5 derniers matchs.",
         "Celta (16e) : 0 victoire sur ses 5 derniers matchs ; Espanyol a gagné 3 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 0.991,
-      "oddUpdatedAt": "2026-12-14T16:42:19.808Z"
+      "oddUpdatedAt": "2026-12-14T16:42:19.808Z",
+      "score": "1-1"
     }
   ],
   "grosse": [],
@@ -84,9 +85,10 @@
             "Espanyol (14e) : 2 victoires sur ses 5 derniers matchs.",
             "Celta (16e) : 0 victoire sur ses 5 derniers matchs ; Espanyol a gagné 3 des 5 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.991,
-          "oddUpdatedAt": "2026-12-14T16:42:19.808Z"
+          "oddUpdatedAt": "2026-12-14T16:42:19.808Z",
+          "score": "1-1"
         },
         {
           "id": "560684-1X",
@@ -120,15 +122,16 @@
             "Hull City (11e) : 3 victoires sur ses 5 derniers matchs.",
             "Tottenham (12e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.991,
-          "oddUpdatedAt": "2026-12-14T16:42:19.952Z"
+          "oddUpdatedAt": "2026-12-14T16:42:19.952Z",
+          "score": "2-0"
         }
       ],
       "odd": 2.52,
       "oddOpen": 2.36,
       "prob": 0.451,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-14-nuit-moyen",
@@ -174,8 +177,9 @@
             "Buts attendus : 3,4 pour Ottawa Senators, 3,1 pour Buffalo Sabres.",
             "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-14T16:42:19.737Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-14T16:42:19.737Z",
+          "score": "3-4"
         },
         {
           "id": "nhl_bd20d3f4bacbceffcebb8afae3e454b3-H",
@@ -326,9 +330,10 @@
         "Hull City (11e) : 3 victoires sur ses 5 derniers matchs.",
         "Tottenham (12e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 0.991,
-      "oddUpdatedAt": "2026-12-14T16:42:19.952Z"
+      "oddUpdatedAt": "2026-12-14T16:42:19.952Z",
+      "score": "2-0"
     },
     {
       "id": "558497-O25",
@@ -399,8 +404,9 @@
         "Buts attendus : 3,4 pour Ottawa Senators, 3,1 pour Buffalo Sabres.",
         "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-14T16:42:19.736Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-14T16:42:19.736Z",
+      "score": "3-4"
     },
     {
       "id": "nhl_bd20d3f4bacbceffcebb8afae3e454b3-H",
@@ -481,6 +487,6 @@
     "europe": 4,
     "nuit": 5
   },
-  "updatedAt": "2026-12-14T16:42:19.952Z",
+  "updatedAt": "2026-12-14T23:53:52.132Z",
   "oddsUpdatedAt": "2026-12-14T16:42:19.952Z"
 }

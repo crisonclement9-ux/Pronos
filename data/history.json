@@ -1856,19 +1856,20 @@
         "Espanyol (14e) : 2 victoires sur ses 5 derniers matchs.",
         "Celta (16e) : 0 victoire sur ses 5 derniers matchs ; Espanyol a gagné 3 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 0.991,
-      "oddUpdatedAt": "2026-12-14T16:42:19.808Z"
+      "oddUpdatedAt": "2026-12-14T16:42:19.808Z",
+      "score": "1-1"
     }
   ],
   "stats": {
     "safe": {
-      "total": 35,
-      "won": 23,
+      "total": 36,
+      "won": 24,
       "lost": 12,
-      "rate": 0.657,
-      "profit": -2.86,
-      "roi": -0.082
+      "rate": 0.667,
+      "profit": -2.49,
+      "roi": -0.069
     },
     "grosse": {
       "total": 16,
@@ -1879,18 +1880,18 @@
       "roi": -0.5
     },
     "combo": {
-      "total": 29,
-      "won": 10,
+      "total": 30,
+      "won": 11,
       "lost": 19,
-      "rate": 0.345,
-      "profit": 3.99,
-      "roi": 0.138
+      "rate": 0.367,
+      "profit": 5.51,
+      "roi": 0.184
     },
     "all": {
-      "profit": -6.87
+      "profit": -4.98
     }
   },
-  "updatedAt": "2026-12-14T16:42:19.953Z",
+  "updatedAt": "2026-12-14T23:53:52.133Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -5924,9 +5925,10 @@
             "Espanyol (14e) : 2 victoires sur ses 5 derniers matchs.",
             "Celta (16e) : 0 victoire sur ses 5 derniers matchs ; Espanyol a gagné 3 des 5 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.991,
-          "oddUpdatedAt": "2026-12-14T16:42:19.808Z"
+          "oddUpdatedAt": "2026-12-14T16:42:19.808Z",
+          "score": "1-1"
         },
         {
           "id": "560684-1X",
@@ -5960,15 +5962,16 @@
             "Hull City (11e) : 3 victoires sur ses 5 derniers matchs.",
             "Tottenham (12e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.991,
-          "oddUpdatedAt": "2026-12-14T16:42:19.952Z"
+          "oddUpdatedAt": "2026-12-14T16:42:19.952Z",
+          "score": "2-0"
         }
       ],
       "odd": 2.52,
       "oddOpen": 2.36,
       "prob": 0.451,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-14-nuit-moyen",
@@ -6014,8 +6017,9 @@
             "Buts attendus : 3,4 pour Ottawa Senators, 3,1 pour Buffalo Sabres.",
             "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-14T16:42:19.737Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-14T16:42:19.737Z",
+          "score": "3-4"
         },
         {
           "id": "nhl_bd20d3f4bacbceffcebb8afae3e454b3-H",
