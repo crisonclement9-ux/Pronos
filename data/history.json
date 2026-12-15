@@ -1882,7 +1882,7 @@
       },
       "market": "H",
       "label": "Victoire New Jersey Devils",
-      "odd": 1.43,
+      "odd": 1.4,
       "oddOpen": 1.43,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1895,7 +1895,8 @@
         "New York Rangers (17-14-2, 5-9-1 à l'extérieur) : 2,1 buts marqués, 3,4 encaissés ; 10 derniers : 4-5-1."
       ],
       "status": "pending",
-      "adjusted": 0.872
+      "adjusted": 0.872,
+      "oddUpdatedAt": "2026-12-15T16:40:49.334Z"
     }
   ],
   "stats": {
@@ -1927,7 +1928,7 @@
       "profit": -5.98
     }
   },
-  "updatedAt": "2026-12-15T08:24:08.745Z",
+  "updatedAt": "2026-12-15T16:40:49.346Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -6170,7 +6171,7 @@
           },
           "market": "H",
           "label": "Victoire New Jersey Devils",
-          "odd": 1.43,
+          "odd": 1.4,
           "oddOpen": 1.43,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -6183,7 +6184,8 @@
             "New York Rangers (17-14-2, 5-9-1 à l'extérieur) : 2,1 buts marqués, 3,4 encaissés ; 10 derniers : 4-5-1."
           ],
           "status": "pending",
-          "adjusted": 0.872
+          "adjusted": 0.872,
+          "oddUpdatedAt": "2026-12-15T16:40:49.336Z"
         },
         {
           "id": "nhl_604c77befce2ad3d059baeb4e53a3f6a-A",
@@ -6206,7 +6208,7 @@
           },
           "market": "A",
           "label": "Victoire Carolina Hurricanes",
-          "odd": 1.4,
+          "odd": 1.38,
           "oddOpen": 1.4,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -6219,10 +6221,11 @@
             "Columbus Blue Jackets (14-16-1, 7-8-1 à domicile) : 2,7 buts marqués, 3,2 encaissés ; 10 derniers : 5-4-1."
           ],
           "status": "pending",
-          "adjusted": 0.872
+          "adjusted": 0.872,
+          "oddUpdatedAt": "2026-12-15T16:40:49.336Z"
         }
       ],
-      "odd": 2,
+      "odd": 1.93,
       "oddOpen": 2,
       "prob": 0.373,
       "status": "pending"
@@ -6271,7 +6274,8 @@
             "Buts attendus : 3,0 pour Buffalo Sabres, 2,6 pour Calgary Flames.",
             "Total attendu ≈ 5,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.336Z"
         },
         {
           "id": "nhl_6a4e48c120817203a59cedb74fbf37ff-OV",
@@ -6295,7 +6299,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.53,
+          "odd": 1.51,
           "oddOpen": 1.53,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -6307,7 +6311,8 @@
             "Buts attendus : 2,7 pour Detroit Red Wings, 3,3 pour Los Angeles Kings.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.337Z"
         },
         {
           "id": "nhl_e3dbd05d08eea9108e6d86a0fc7a3846-UN",
@@ -6343,10 +6348,11 @@
             "Buts attendus : 3,2 pour Utah Mammoth, 2,8 pour New York Islanders.",
             "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.337Z"
         }
       ],
-      "odd": 3.7,
+      "odd": 3.65,
       "oddOpen": 3.7,
       "prob": 0.172,
       "status": "pending"
@@ -6382,7 +6388,7 @@
           },
           "market": "H",
           "label": "Victoire Nashville Predators",
-          "odd": 1.48,
+          "odd": 1.44,
           "oddOpen": 1.48,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -6395,7 +6401,8 @@
             "Seattle Kraken (14-13-4, 5-6-2 à l'extérieur) : 3,5 buts marqués, 4,1 encaissés ; 10 derniers : 3-4-3."
           ],
           "status": "pending",
-          "adjusted": 0.872
+          "adjusted": 0.872,
+          "oddUpdatedAt": "2026-12-15T16:40:49.338Z"
         },
         {
           "id": "nhl_30aea35d6ace20c82f0fea822bb8f3c6-UN",
@@ -6419,7 +6426,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.6,
+          "odd": 1.55,
           "oddOpen": 1.6,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -6431,7 +6438,8 @@
             "Buts attendus : 3,0 pour Boston Bruins, 3,2 pour Florida Panthers.",
             "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.341Z"
         },
         {
           "id": "nhl_1d03c5fc611756bac357ee659a2bf1ed-OV",
@@ -6467,7 +6475,8 @@
             "Buts attendus : 3,5 pour St. Louis Blues, 3,1 pour Winnipeg Jets.",
             "Total attendu ≈ 6,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
         },
         {
           "id": "nhl_9374d22f89ae34b8218d8c85399c96bf-OV",
@@ -6506,7 +6515,7 @@
           "status": "pending"
         }
       ],
-      "odd": 7.13,
+      "odd": 6.72,
       "oddOpen": 7.13,
       "prob": 0.074,
       "status": "pending"
@@ -6543,7 +6552,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.6,
+          "odd": 1.55,
           "oddOpen": 1.6,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -6555,7 +6564,8 @@
             "Buts attendus : 3,0 pour Boston Bruins, 3,2 pour Florida Panthers.",
             "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
         },
         {
           "id": "nhl_18590d9ee1c5a859dfbbdd91312f400b-UN",
@@ -6591,7 +6601,8 @@
             "Buts attendus : 3,0 pour Buffalo Sabres, 2,6 pour Calgary Flames.",
             "Total attendu ≈ 5,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
         },
         {
           "id": "nhl_604c77befce2ad3d059baeb4e53a3f6a-UN",
@@ -6627,7 +6638,8 @@
             "Buts attendus : 2,3 pour Columbus Blue Jackets, 3,8 pour Carolina Hurricanes.",
             "Total attendu ≈ 6,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
         },
         {
           "id": "nhl_163f3d9c74e7bf5c3fdb08bbd93ce315-H",
@@ -6650,7 +6662,7 @@
           },
           "market": "H",
           "label": "Victoire New Jersey Devils",
-          "odd": 1.43,
+          "odd": 1.4,
           "oddOpen": 1.43,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -6663,7 +6675,8 @@
             "New York Rangers (17-14-2, 5-9-1 à l'extérieur) : 2,1 buts marqués, 3,4 encaissés ; 10 derniers : 4-5-1."
           ],
           "status": "pending",
-          "adjusted": 0.872
+          "adjusted": 0.872,
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
         },
         {
           "id": "nhl_9374d22f89ae34b8218d8c85399c96bf-OV",
@@ -6723,7 +6736,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.53,
+          "odd": 1.51,
           "oddOpen": 1.53,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -6735,7 +6748,8 @@
             "Buts attendus : 2,7 pour Detroit Red Wings, 3,3 pour Los Angeles Kings.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.343Z"
         },
         {
           "id": "nhl_7420ee046067516712007d7236f11e93-OV",
@@ -6759,7 +6773,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.72,
+          "odd": 1.7,
           "oddOpen": 1.72,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -6771,7 +6785,8 @@
             "Buts attendus : 3,8 pour Nashville Predators, 3,0 pour Seattle Kraken.",
             "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.343Z"
         },
         {
           "id": "nhl_1d03c5fc611756bac357ee659a2bf1ed-OV",
@@ -6807,7 +6822,8 @@
             "Buts attendus : 3,5 pour St. Louis Blues, 3,1 pour Winnipeg Jets.",
             "Total attendu ≈ 6,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.343Z"
         },
         {
           "id": "nhl_e3dbd05d08eea9108e6d86a0fc7a3846-UN",
@@ -6843,7 +6859,8 @@
             "Buts attendus : 3,2 pour Utah Mammoth, 2,8 pour New York Islanders.",
             "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.344Z"
         },
         {
           "id": "nhl_87892bead4d633eba4f3d36524f1e420-UN",
@@ -6879,10 +6896,11 @@
             "Buts attendus : 3,1 pour Dallas Stars, 3,2 pour Washington Capitals.",
             "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-15T16:40:49.344Z"
         }
       ],
-      "odd": 103.87,
+      "odd": 96.09,
       "oddOpen": 103.87,
       "prob": 0.0022,
       "status": "pending"
