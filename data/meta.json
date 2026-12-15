@@ -8,10 +8,10 @@
     {
       "kind": "market",
       "name": "Double chance",
-      "n": 19,
-      "rate": 0.684,
-      "expected": 0.701,
-      "factor": 0.991
+      "n": 20,
+      "rate": 0.7,
+      "expected": 0.702,
+      "factor": 0.999
     },
     {
       "kind": "market",
