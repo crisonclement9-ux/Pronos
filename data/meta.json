@@ -16,10 +16,10 @@
     {
       "kind": "market",
       "name": "Victoire",
-      "n": 25,
-      "rate": 0.36,
-      "expected": 0.502,
-      "factor": 0.872
+      "n": 26,
+      "rate": 0.346,
+      "expected": 0.506,
+      "factor": 0.853
     }
   ]
 }
