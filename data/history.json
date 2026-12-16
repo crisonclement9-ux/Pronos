@@ -1929,7 +1929,7 @@
       "profit": -10.98
     }
   },
-  "updatedAt": "2026-12-16T07:25:32.612Z",
+  "updatedAt": "2026-12-16T15:43:48.525Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -6968,7 +6968,8 @@
             "Vancouver Canucks (7-27-2, 5-13-2 à l'extérieur) : 2,5 buts marqués, 4,2 encaissés ; 10 derniers : 1-8-1."
           ],
           "status": "pending",
-          "adjusted": 0.872
+          "adjusted": 0.872,
+          "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
         },
         {
           "id": "nhl_8c681e403be2a64a5d683474c05c3487-H",
@@ -6991,7 +6992,7 @@
           },
           "market": "H",
           "label": "Victoire Vegas Golden Knights",
-          "odd": 1.43,
+          "odd": 1.4,
           "oddOpen": 1.43,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -7004,7 +7005,8 @@
             "San Jose Sharks (16-18-3, 6-11-2 à l'extérieur) : 2,7 buts marqués, 4,5 encaissés ; 10 derniers : 5-4-1."
           ],
           "status": "pending",
-          "adjusted": 0.872
+          "adjusted": 0.872,
+          "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
         },
         {
           "id": "nhl_7271b9962406c9e10dd72674d962e942-H",
@@ -7027,7 +7029,7 @@
           },
           "market": "H",
           "label": "Victoire Colorado Avalanche",
-          "odd": 1.38,
+          "odd": 1.37,
           "oddOpen": 1.38,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -7040,10 +7042,11 @@
             "New York Islanders (15-11-7, 9-3-4 à l'extérieur) : 3,0 buts marqués, 2,7 encaissés ; 10 derniers : 4-4-2."
           ],
           "status": "pending",
-          "adjusted": 0.872
+          "adjusted": 0.872,
+          "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
         }
       ],
-      "odd": 2.68,
+      "odd": 2.61,
       "oddOpen": 2.68,
       "prob": 0.207,
       "status": "pending"
