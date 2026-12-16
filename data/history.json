@@ -1894,19 +1894,20 @@
         "New Jersey Devils (25-8-0, 14-3-0 à domicile) : 3,9 buts marqués, 2,3 encaissés ; 10 derniers : 10-0-0.",
         "New York Rangers (17-14-2, 5-9-1 à l'extérieur) : 2,1 buts marqués, 3,4 encaissés ; 10 derniers : 4-5-1."
       ],
-      "status": "pending",
+      "status": "lost",
       "adjusted": 0.872,
-      "oddUpdatedAt": "2026-12-15T16:40:49.334Z"
+      "oddUpdatedAt": "2026-12-15T16:40:49.334Z",
+      "score": "2-3"
     }
   ],
   "stats": {
     "safe": {
-      "total": 36,
+      "total": 37,
       "won": 24,
-      "lost": 12,
-      "rate": 0.667,
-      "profit": -2.49,
-      "roi": -0.069
+      "lost": 13,
+      "rate": 0.649,
+      "profit": -3.49,
+      "roi": -0.094
     },
     "grosse": {
       "total": 16,
@@ -1917,18 +1918,18 @@
       "roi": -0.5
     },
     "combo": {
-      "total": 31,
+      "total": 35,
       "won": 11,
-      "lost": 20,
-      "rate": 0.355,
-      "profit": 4.51,
-      "roi": 0.145
+      "lost": 24,
+      "rate": 0.314,
+      "profit": 0.51,
+      "roi": 0.015
     },
     "all": {
-      "profit": -5.98
+      "profit": -10.98
     }
   },
-  "updatedAt": "2026-12-16T00:46:13.734Z",
+  "updatedAt": "2026-12-16T05:52:49.626Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -6183,9 +6184,10 @@
             "New Jersey Devils (25-8-0, 14-3-0 à domicile) : 3,9 buts marqués, 2,3 encaissés ; 10 derniers : 10-0-0.",
             "New York Rangers (17-14-2, 5-9-1 à l'extérieur) : 2,1 buts marqués, 3,4 encaissés ; 10 derniers : 4-5-1."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 0.872,
-          "oddUpdatedAt": "2026-12-15T16:40:49.336Z"
+          "oddUpdatedAt": "2026-12-15T16:40:49.336Z",
+          "score": "2-3"
         },
         {
           "id": "nhl_604c77befce2ad3d059baeb4e53a3f6a-A",
@@ -6220,15 +6222,16 @@
             "Carolina Hurricanes (25-4-3, 12-2-1 à l'extérieur) : 4,1 buts marqués, 2,3 encaissés ; 10 derniers : 9-1-0.",
             "Columbus Blue Jackets (14-16-1, 7-8-1 à domicile) : 2,7 buts marqués, 3,2 encaissés ; 10 derniers : 5-4-1."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.872,
-          "oddUpdatedAt": "2026-12-15T16:40:49.336Z"
+          "oddUpdatedAt": "2026-12-15T16:40:49.336Z",
+          "score": "2-8"
         }
       ],
       "odd": 1.93,
       "oddOpen": 2,
       "prob": 0.373,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-15-nuit-moyen",
@@ -6274,8 +6277,9 @@
             "Buts attendus : 3,0 pour Buffalo Sabres, 2,6 pour Calgary Flames.",
             "Total attendu ≈ 5,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.336Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-15T16:40:49.336Z",
+          "score": "4-3"
         },
         {
           "id": "nhl_6a4e48c120817203a59cedb74fbf37ff-OV",
@@ -6311,8 +6315,9 @@
             "Buts attendus : 2,7 pour Detroit Red Wings, 3,3 pour Los Angeles Kings.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.337Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-15T16:40:49.337Z",
+          "score": "3-0"
         },
         {
           "id": "nhl_e3dbd05d08eea9108e6d86a0fc7a3846-UN",
@@ -6348,14 +6353,15 @@
             "Buts attendus : 3,2 pour Utah Mammoth, 2,8 pour New York Islanders.",
             "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.337Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-15T16:40:49.337Z",
+          "score": "2-3"
         }
       ],
       "odd": 3.65,
       "oddOpen": 3.7,
       "prob": 0.172,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-15-nuit-risque",
@@ -6400,9 +6406,10 @@
             "Nashville Predators (17-9-7, 8-5-3 à domicile) : 3,4 buts marqués, 2,8 encaissés ; 10 derniers : 5-3-2.",
             "Seattle Kraken (14-13-4, 5-6-2 à l'extérieur) : 3,5 buts marqués, 4,1 encaissés ; 10 derniers : 3-4-3."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 0.872,
-          "oddUpdatedAt": "2026-12-15T16:40:49.338Z"
+          "oddUpdatedAt": "2026-12-15T16:40:49.338Z",
+          "score": "2-8"
         },
         {
           "id": "nhl_30aea35d6ace20c82f0fea822bb8f3c6-UN",
@@ -6438,8 +6445,9 @@
             "Buts attendus : 3,0 pour Boston Bruins, 3,2 pour Florida Panthers.",
             "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.341Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-15T16:40:49.341Z",
+          "score": "4-3"
         },
         {
           "id": "nhl_1d03c5fc611756bac357ee659a2bf1ed-OV",
@@ -6475,8 +6483,9 @@
             "Buts attendus : 3,5 pour St. Louis Blues, 3,1 pour Winnipeg Jets.",
             "Total attendu ≈ 6,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z",
+          "score": "1-2"
         },
         {
           "id": "nhl_9374d22f89ae34b8218d8c85399c96bf-OV",
@@ -6512,13 +6521,14 @@
             "Buts attendus : 3,2 pour Pittsburgh Penguins, 3,5 pour Tampa Bay Lightning.",
             "Total attendu ≈ 6,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "6-2"
         }
       ],
       "odd": 6.72,
       "oddOpen": 7.13,
       "prob": 0.074,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-15-nuit-ultra",
@@ -6564,8 +6574,9 @@
             "Buts attendus : 3,0 pour Boston Bruins, 3,2 pour Florida Panthers.",
             "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z",
+          "score": "4-3"
         },
         {
           "id": "nhl_18590d9ee1c5a859dfbbdd91312f400b-UN",
@@ -6601,8 +6612,9 @@
             "Buts attendus : 3,0 pour Buffalo Sabres, 2,6 pour Calgary Flames.",
             "Total attendu ≈ 5,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z",
+          "score": "4-3"
         },
         {
           "id": "nhl_604c77befce2ad3d059baeb4e53a3f6a-UN",
@@ -6638,8 +6650,9 @@
             "Buts attendus : 2,3 pour Columbus Blue Jackets, 3,8 pour Carolina Hurricanes.",
             "Total attendu ≈ 6,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z",
+          "score": "2-8"
         },
         {
           "id": "nhl_163f3d9c74e7bf5c3fdb08bbd93ce315-H",
@@ -6674,9 +6687,10 @@
             "New Jersey Devils (25-8-0, 14-3-0 à domicile) : 3,9 buts marqués, 2,3 encaissés ; 10 derniers : 10-0-0.",
             "New York Rangers (17-14-2, 5-9-1 à l'extérieur) : 2,1 buts marqués, 3,4 encaissés ; 10 derniers : 4-5-1."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 0.872,
-          "oddUpdatedAt": "2026-12-15T16:40:49.342Z"
+          "oddUpdatedAt": "2026-12-15T16:40:49.342Z",
+          "score": "2-3"
         },
         {
           "id": "nhl_9374d22f89ae34b8218d8c85399c96bf-OV",
@@ -6712,7 +6726,8 @@
             "Buts attendus : 3,2 pour Pittsburgh Penguins, 3,5 pour Tampa Bay Lightning.",
             "Total attendu ≈ 6,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "6-2"
         },
         {
           "id": "nhl_6a4e48c120817203a59cedb74fbf37ff-OV",
@@ -6748,8 +6763,9 @@
             "Buts attendus : 2,7 pour Detroit Red Wings, 3,3 pour Los Angeles Kings.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.343Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-15T16:40:49.343Z",
+          "score": "3-0"
         },
         {
           "id": "nhl_7420ee046067516712007d7236f11e93-OV",
@@ -6785,8 +6801,9 @@
             "Buts attendus : 3,8 pour Nashville Predators, 3,0 pour Seattle Kraken.",
             "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.343Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-15T16:40:49.343Z",
+          "score": "2-8"
         },
         {
           "id": "nhl_1d03c5fc611756bac357ee659a2bf1ed-OV",
@@ -6822,8 +6839,9 @@
             "Buts attendus : 3,5 pour St. Louis Blues, 3,1 pour Winnipeg Jets.",
             "Total attendu ≈ 6,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.343Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-15T16:40:49.343Z",
+          "score": "1-2"
         },
         {
           "id": "nhl_e3dbd05d08eea9108e6d86a0fc7a3846-UN",
@@ -6859,8 +6877,9 @@
             "Buts attendus : 3,2 pour Utah Mammoth, 2,8 pour New York Islanders.",
             "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-15T16:40:49.344Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-15T16:40:49.344Z",
+          "score": "2-3"
         },
         {
           "id": "nhl_87892bead4d633eba4f3d36524f1e420-UN",
@@ -6903,6 +6922,130 @@
       "odd": 96.09,
       "oddOpen": 103.87,
       "prob": 0.0022,
+      "status": "lost"
+    },
+    {
+      "id": "combo-2026-12-16-nuit-safe",
+      "type": "combo",
+      "level": "safe",
+      "universe": "nuit",
+      "name": "Combiné safe",
+      "icon": "🛡️",
+      "date": "2026-12-16",
+      "kickoff": "2026-12-17T02:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_a49a0cb4d2d6fcae0b51bc1552a1bd5b-H",
+          "type": "leg",
+          "matchId": "nhl_a49a0cb4d2d6fcae0b51bc1552a1bd5b",
+          "sport": "nhl",
+          "date": "2026-12-16",
+          "kickoff": "2026-12-17T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Anaheim Ducks",
+            "fullName": "Anaheim Ducks",
+            "crest": null
+          },
+          "away": {
+            "name": "Vancouver Canucks",
+            "fullName": "Vancouver Canucks",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Anaheim Ducks",
+          "odd": 1.36,
+          "oddOpen": 1.36,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.604,
+          "pModel": 0.707,
+          "value": -0.178,
+          "confidence": 1,
+          "analysis": [
+            "Anaheim Ducks (16-16-3, 7-7-2 à domicile) : 4,1 buts marqués, 3,8 encaissés ; 10 derniers : 5-3-2.",
+            "Vancouver Canucks (7-27-2, 5-13-2 à l'extérieur) : 2,5 buts marqués, 4,2 encaissés ; 10 derniers : 1-8-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.872
+        },
+        {
+          "id": "nhl_8c681e403be2a64a5d683474c05c3487-H",
+          "type": "leg",
+          "matchId": "nhl_8c681e403be2a64a5d683474c05c3487",
+          "sport": "nhl",
+          "date": "2026-12-16",
+          "kickoff": "2026-12-17T03:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Vegas Golden Knights",
+            "fullName": "Vegas Golden Knights",
+            "crest": null
+          },
+          "away": {
+            "name": "San Jose Sharks",
+            "fullName": "San Jose Sharks",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Vegas Golden Knights",
+          "odd": 1.43,
+          "oddOpen": 1.43,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.59,
+          "pModel": 0.709,
+          "value": -0.157,
+          "confidence": 1,
+          "analysis": [
+            "Vegas Golden Knights (19-8-7, 10-4-3 à domicile) : 3,8 buts marqués, 3,0 encaissés ; 10 derniers : 6-2-2.",
+            "San Jose Sharks (16-18-3, 6-11-2 à l'extérieur) : 2,7 buts marqués, 4,5 encaissés ; 10 derniers : 5-4-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.872
+        },
+        {
+          "id": "nhl_7271b9962406c9e10dd72674d962e942-H",
+          "type": "leg",
+          "matchId": "nhl_7271b9962406c9e10dd72674d962e942",
+          "sport": "nhl",
+          "date": "2026-12-16",
+          "kickoff": "2026-12-17T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Colorado Avalanche",
+            "fullName": "Colorado Avalanche",
+            "crest": null
+          },
+          "away": {
+            "name": "New York Islanders",
+            "fullName": "New York Islanders",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Colorado Avalanche",
+          "odd": 1.38,
+          "oddOpen": 1.38,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.581,
+          "pModel": 0.667,
+          "value": -0.198,
+          "confidence": 1,
+          "analysis": [
+            "Colorado Avalanche (20-9-4, 10-2-3 à domicile) : 4,3 buts marqués, 2,3 encaissés ; 10 derniers : 7-2-1.",
+            "New York Islanders (15-11-7, 9-3-4 à l'extérieur) : 3,0 buts marqués, 2,7 encaissés ; 10 derniers : 4-4-2."
+          ],
+          "status": "pending",
+          "adjusted": 0.872
+        }
+      ],
+      "odd": 2.68,
+      "oddOpen": 2.68,
+      "prob": 0.207,
       "status": "pending"
     }
   ]
