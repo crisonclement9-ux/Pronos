@@ -1929,7 +1929,7 @@
       "profit": -10.98
     }
   },
-  "updatedAt": "2026-12-17T00:20:02.784Z",
+  "updatedAt": "2026-12-17T05:54:21.101Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -6967,9 +6967,10 @@
             "Anaheim Ducks (16-16-3, 7-7-2 à domicile) : 4,1 buts marqués, 3,8 encaissés ; 10 derniers : 5-3-2.",
             "Vancouver Canucks (7-27-2, 5-13-2 à l'extérieur) : 2,5 buts marqués, 4,2 encaissés ; 10 derniers : 1-8-1."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.872,
-          "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
+          "oddUpdatedAt": "2026-12-16T15:43:48.524Z",
+          "score": "4-2"
         },
         {
           "id": "nhl_8c681e403be2a64a5d683474c05c3487-H",
@@ -7041,14 +7042,423 @@
             "Colorado Avalanche (20-9-4, 10-2-3 à domicile) : 4,3 buts marqués, 2,3 encaissés ; 10 derniers : 7-2-1.",
             "New York Islanders (15-11-7, 9-3-4 à l'extérieur) : 3,0 buts marqués, 2,7 encaissés ; 10 derniers : 4-4-2."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.872,
-          "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
+          "oddUpdatedAt": "2026-12-16T15:43:48.524Z",
+          "score": "5-3"
         }
       ],
       "odd": 2.61,
       "oddOpen": 2.68,
       "prob": 0.207,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-17-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "europe",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "legs": [
+        {
+          "id": "oa_3c1656f648edd2a10ed8707c55655af2-X2",
+          "type": "leg",
+          "matchId": "oa_3c1656f648edd2a10ed8707c55655af2",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-17T20:00:00Z",
+          "competition": "UECL",
+          "competitionName": "Conference League",
+          "home": {
+            "name": "FC Lugano",
+            "fullName": "FC Lugano",
+            "crest": null
+          },
+          "away": {
+            "name": "Sint Truiden",
+            "fullName": "Sint Truiden",
+            "crest": null
+          },
+          "market": "X2",
+          "label": "Nul ou Sint Truiden",
+          "odd": 1.61,
+          "oddOpen": 1.61,
+          "oddSource": "Moyenne FR",
+          "oddApprox": true,
+          "prob": 0.54,
+          "pModel": null,
+          "value": null,
+          "confidence": 1,
+          "analysis": [
+            "Selon les bookmakers : FC Lugano 44 % · nul 25 % · Sint Truiden 31 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+          ],
+          "status": "pending",
+          "light": true,
+          "adjusted": 0.999
+        },
+        {
+          "id": "oa_250ed6ff49707e9c39e57916d695d6e7-X2",
+          "type": "leg",
+          "matchId": "oa_250ed6ff49707e9c39e57916d695d6e7",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-17T20:00:00Z",
+          "competition": "UECL",
+          "competitionName": "Conference League",
+          "home": {
+            "name": "Universitatea Craiova",
+            "fullName": "Universitatea Craiova",
+            "crest": null
+          },
+          "away": {
+            "name": "FC Copenhagen",
+            "fullName": "FC Copenhagen",
+            "crest": null
+          },
+          "market": "X2",
+          "label": "Nul ou FC Copenhagen",
+          "odd": 1.49,
+          "oddOpen": 1.49,
+          "oddSource": "Moyenne FR",
+          "oddApprox": true,
+          "prob": 0.583,
+          "pModel": null,
+          "value": null,
+          "confidence": 1,
+          "analysis": [
+            "Selon les bookmakers : Universitatea Craiova 40 % · nul 27 % · FC Copenhagen 33 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+          ],
+          "status": "pending",
+          "light": true,
+          "adjusted": 0.999
+        },
+        {
+          "id": "oa_41479351149319309a91b42fafd352b6-X2",
+          "type": "leg",
+          "matchId": "oa_41479351149319309a91b42fafd352b6",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-17T20:00:00Z",
+          "competition": "UECL",
+          "competitionName": "Conference League",
+          "home": {
+            "name": "Pafos FC",
+            "fullName": "Pafos FC",
+            "crest": null
+          },
+          "away": {
+            "name": "Hearts",
+            "fullName": "Hearts",
+            "crest": null
+          },
+          "market": "X2",
+          "label": "Nul ou Hearts",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Moyenne FR",
+          "oddApprox": true,
+          "prob": 0.577,
+          "pModel": null,
+          "value": null,
+          "confidence": 1,
+          "analysis": [
+            "Selon les bookmakers : Pafos FC 40 % · nul 25 % · Hearts 35 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+          ],
+          "status": "pending",
+          "light": true,
+          "adjusted": 0.999
+        }
+      ],
+      "odd": 3.62,
+      "oddOpen": 3.62,
+      "prob": 0.182,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-17-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-18T00:00:00Z",
+      "legs": [
+        {
+          "id": "nhl_3b3e455113b3bc8dc82fb33d50601d10-UN",
+          "type": "leg",
+          "matchId": "nhl_3b3e455113b3bc8dc82fb33d50601d10",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:00:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Tampa Bay Lightning",
+            "fullName": "Tampa Bay Lightning",
+            "crest": null
+          },
+          "away": {
+            "name": "Calgary Flames",
+            "fullName": "Calgary Flames",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.593,
+          "pModel": 0.639,
+          "value": -0.104,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,0 pour Tampa Bay Lightning, 2,5 pour Calgary Flames.",
+            "Total attendu ≈ 5,7 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_3c423eb32849c807946625f1a425c92f-OV",
+          "type": "leg",
+          "matchId": "nhl_3c423eb32849c807946625f1a425c92f",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T01:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Edmonton Oilers",
+            "fullName": "Edmonton Oilers",
+            "crest": null
+          },
+          "away": {
+            "name": "Dallas Stars",
+            "fullName": "Dallas Stars",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.63,
+          "oddOpen": 1.63,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.55,
+          "pModel": 0.594,
+          "value": -0.103,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,0 pour Edmonton Oilers, 3,3 pour Dallas Stars.",
+            "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_c6153628c4406ad7018a23bf1708dc15-H",
+          "type": "leg",
+          "matchId": "nhl_c6153628c4406ad7018a23bf1708dc15",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:40:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
+            "crest": null
+          },
+          "away": {
+            "name": "Toronto Maple Leafs",
+            "fullName": "Toronto Maple Leafs",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire New Jersey Devils",
+          "odd": 1.44,
+          "oddOpen": 1.44,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.549,
+          "pModel": 0.65,
+          "value": -0.21,
+          "confidence": 1,
+          "analysis": [
+            "New Jersey Devils (25-9-0, 14-4-0 à domicile) : 3,8 buts marqués, 2,3 encaissés ; 10 derniers : 9-1-0.",
+            "Toronto Maple Leafs (12-17-6, 6-5-4 à l'extérieur) : 3,5 buts marqués, 3,3 encaissés ; 10 derniers : 4-3-3."
+          ],
+          "status": "pending",
+          "adjusted": 0.853
+        }
+      ],
+      "odd": 3.54,
+      "oddOpen": 3.54,
+      "prob": 0.179,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-17-nuit-risque",
+      "type": "combo",
+      "level": "risque",
+      "universe": "nuit",
+      "name": "Combiné risqué",
+      "icon": "🔥",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-18T00:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_3bf64a67ae15fbffa53486b06dcd0ffc-A",
+          "type": "leg",
+          "matchId": "nhl_3bf64a67ae15fbffa53486b06dcd0ffc",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Utah Mammoth",
+            "fullName": "Utah Mammoth",
+            "crest": null
+          },
+          "away": {
+            "name": "Carolina Hurricanes",
+            "fullName": "Carolina Hurricanes",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Carolina Hurricanes",
+          "odd": 1.5,
+          "oddOpen": 1.5,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.54,
+          "pModel": 0.654,
+          "value": -0.191,
+          "confidence": 1,
+          "analysis": [
+            "Carolina Hurricanes (26-4-3, 13-2-1 à l'extérieur) : 4,3 buts marqués, 2,3 encaissés ; 10 derniers : 9-1-0.",
+            "Utah Mammoth (19-13-4, 9-3-3 à domicile) : 3,3 buts marqués, 2,9 encaissés ; 10 derniers : 6-3-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.853
+        },
+        {
+          "id": "nhl_1ff4f5e390985f6c07a0829fa5ff616e-OV",
+          "type": "leg",
+          "matchId": "nhl_1ff4f5e390985f6c07a0829fa5ff616e",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Washington Capitals",
+            "fullName": "Washington Capitals",
+            "crest": null
+          },
+          "away": {
+            "name": "Detroit Red Wings",
+            "fullName": "Detroit Red Wings",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.73,
+          "oddOpen": 1.73,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.505,
+          "pModel": 0.533,
+          "value": -0.126,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,7 pour Washington Capitals, 2,9 pour Detroit Red Wings.",
+            "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_f36d84cfb242735cb3fb2b8cdf3befea-OV",
+          "type": "leg",
+          "matchId": "nhl_f36d84cfb242735cb3fb2b8cdf3befea",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Columbus Blue Jackets",
+            "fullName": "Columbus Blue Jackets",
+            "crest": null
+          },
+          "away": {
+            "name": "Seattle Kraken",
+            "fullName": "Seattle Kraken",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.75,
+          "oddOpen": 1.75,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.527,
+          "pModel": 0.584,
+          "value": -0.078,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,3 pour Columbus Blue Jackets, 3,6 pour Seattle Kraken.",
+            "Total attendu ≈ 7,1 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_9f389d3b654443ab556f79e892f6ae37-UN",
+          "type": "leg",
+          "matchId": "nhl_9f389d3b654443ab556f79e892f6ae37",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Pittsburgh Penguins",
+            "fullName": "Pittsburgh Penguins",
+            "crest": null
+          },
+          "away": {
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.55,
+          "oddOpen": 1.55,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.518,
+          "pModel": 0.505,
+          "value": -0.197,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,2 pour Pittsburgh Penguins, 3,2 pour Los Angeles Kings.",
+            "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 7.04,
+      "oddOpen": 7.04,
+      "prob": 0.074,
       "status": "pending"
     }
   ]

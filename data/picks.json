@@ -1,255 +1,852 @@
 {
   "version": 5,
-  "date": "2026-12-16",
-  "analysedMatches": 4,
+  "date": "2026-12-17",
+  "analysedMatches": 26,
   "safe": [],
   "grosse": [],
   "combos": [
     {
-      "id": "combo-2026-12-16-nuit-safe",
+      "id": "combo-2026-12-17-moyen",
       "type": "combo",
-      "level": "safe",
-      "universe": "nuit",
-      "name": "Combiné safe",
-      "icon": "🛡️",
-      "date": "2026-12-16",
-      "kickoff": "2026-12-17T02:10:00Z",
+      "level": "moyen",
+      "universe": "europe",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
       "legs": [
         {
-          "id": "nhl_a49a0cb4d2d6fcae0b51bc1552a1bd5b-H",
+          "id": "oa_3c1656f648edd2a10ed8707c55655af2-X2",
           "type": "leg",
-          "matchId": "nhl_a49a0cb4d2d6fcae0b51bc1552a1bd5b",
-          "sport": "nhl",
-          "date": "2026-12-16",
-          "kickoff": "2026-12-17T02:10:00Z",
-          "competition": "NHL",
-          "competitionName": "NHL",
+          "matchId": "oa_3c1656f648edd2a10ed8707c55655af2",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-17T20:00:00Z",
+          "competition": "UECL",
+          "competitionName": "Conference League",
           "home": {
-            "name": "Anaheim Ducks",
-            "fullName": "Anaheim Ducks",
+            "name": "FC Lugano",
+            "fullName": "FC Lugano",
             "crest": null
           },
           "away": {
-            "name": "Vancouver Canucks",
-            "fullName": "Vancouver Canucks",
+            "name": "Sint Truiden",
+            "fullName": "Sint Truiden",
             "crest": null
           },
-          "market": "H",
-          "label": "Victoire Anaheim Ducks",
-          "odd": 1.36,
-          "oddOpen": 1.36,
-          "oddSource": "Winamax",
+          "market": "X2",
+          "label": "Nul ou Sint Truiden",
+          "odd": 1.61,
+          "oddOpen": 1.61,
+          "oddSource": "Moyenne FR",
           "oddApprox": true,
-          "prob": 0.604,
-          "pModel": 0.707,
-          "value": -0.178,
+          "prob": 0.54,
+          "pModel": null,
+          "value": null,
           "confidence": 1,
           "analysis": [
-            "Anaheim Ducks (16-16-3, 7-7-2 à domicile) : 4,1 buts marqués, 3,8 encaissés ; 10 derniers : 5-3-2.",
-            "Vancouver Canucks (7-27-2, 5-13-2 à l'extérieur) : 2,5 buts marqués, 4,2 encaissés ; 10 derniers : 1-8-1."
+            "Selon les bookmakers : FC Lugano 44 % · nul 25 % · Sint Truiden 31 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
           "status": "pending",
-          "adjusted": 0.872,
-          "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
+          "light": true,
+          "adjusted": 0.999
         },
         {
-          "id": "nhl_8c681e403be2a64a5d683474c05c3487-H",
+          "id": "oa_250ed6ff49707e9c39e57916d695d6e7-X2",
           "type": "leg",
-          "matchId": "nhl_8c681e403be2a64a5d683474c05c3487",
-          "sport": "nhl",
-          "date": "2026-12-16",
-          "kickoff": "2026-12-17T03:10:00Z",
-          "competition": "NHL",
-          "competitionName": "NHL",
+          "matchId": "oa_250ed6ff49707e9c39e57916d695d6e7",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-17T20:00:00Z",
+          "competition": "UECL",
+          "competitionName": "Conference League",
           "home": {
-            "name": "Vegas Golden Knights",
-            "fullName": "Vegas Golden Knights",
+            "name": "Universitatea Craiova",
+            "fullName": "Universitatea Craiova",
             "crest": null
           },
           "away": {
-            "name": "San Jose Sharks",
-            "fullName": "San Jose Sharks",
+            "name": "FC Copenhagen",
+            "fullName": "FC Copenhagen",
             "crest": null
           },
-          "market": "H",
-          "label": "Victoire Vegas Golden Knights",
-          "odd": 1.4,
-          "oddOpen": 1.43,
-          "oddSource": "Winamax",
+          "market": "X2",
+          "label": "Nul ou FC Copenhagen",
+          "odd": 1.49,
+          "oddOpen": 1.49,
+          "oddSource": "Moyenne FR",
           "oddApprox": true,
-          "prob": 0.59,
-          "pModel": 0.709,
-          "value": -0.157,
+          "prob": 0.583,
+          "pModel": null,
+          "value": null,
           "confidence": 1,
           "analysis": [
-            "Vegas Golden Knights (19-8-7, 10-4-3 à domicile) : 3,8 buts marqués, 3,0 encaissés ; 10 derniers : 6-2-2.",
-            "San Jose Sharks (16-18-3, 6-11-2 à l'extérieur) : 2,7 buts marqués, 4,5 encaissés ; 10 derniers : 5-4-1."
+            "Selon les bookmakers : Universitatea Craiova 40 % · nul 27 % · FC Copenhagen 33 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
           "status": "pending",
-          "adjusted": 0.872,
-          "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
+          "light": true,
+          "adjusted": 0.999
         },
         {
-          "id": "nhl_7271b9962406c9e10dd72674d962e942-H",
+          "id": "oa_41479351149319309a91b42fafd352b6-X2",
           "type": "leg",
-          "matchId": "nhl_7271b9962406c9e10dd72674d962e942",
-          "sport": "nhl",
-          "date": "2026-12-16",
-          "kickoff": "2026-12-17T02:10:00Z",
-          "competition": "NHL",
-          "competitionName": "NHL",
+          "matchId": "oa_41479351149319309a91b42fafd352b6",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-17T20:00:00Z",
+          "competition": "UECL",
+          "competitionName": "Conference League",
           "home": {
-            "name": "Colorado Avalanche",
-            "fullName": "Colorado Avalanche",
+            "name": "Pafos FC",
+            "fullName": "Pafos FC",
             "crest": null
           },
           "away": {
-            "name": "New York Islanders",
-            "fullName": "New York Islanders",
+            "name": "Hearts",
+            "fullName": "Hearts",
             "crest": null
           },
-          "market": "H",
-          "label": "Victoire Colorado Avalanche",
-          "odd": 1.37,
-          "oddOpen": 1.38,
-          "oddSource": "Winamax",
+          "market": "X2",
+          "label": "Nul ou Hearts",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Moyenne FR",
           "oddApprox": true,
-          "prob": 0.581,
-          "pModel": 0.667,
-          "value": -0.198,
+          "prob": 0.577,
+          "pModel": null,
+          "value": null,
           "confidence": 1,
           "analysis": [
-            "Colorado Avalanche (20-9-4, 10-2-3 à domicile) : 4,3 buts marqués, 2,3 encaissés ; 10 derniers : 7-2-1.",
-            "New York Islanders (15-11-7, 9-3-4 à l'extérieur) : 3,0 buts marqués, 2,7 encaissés ; 10 derniers : 4-4-2."
+            "Selon les bookmakers : Pafos FC 40 % · nul 25 % · Hearts 35 %.",
+            "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
           "status": "pending",
-          "adjusted": 0.872,
-          "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
+          "light": true,
+          "adjusted": 0.999
         }
       ],
-      "odd": 2.61,
-      "oddOpen": 2.68,
-      "prob": 0.207,
+      "odd": 3.62,
+      "oddOpen": 3.62,
+      "prob": 0.182,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-17-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-18T00:00:00Z",
+      "legs": [
+        {
+          "id": "nhl_3b3e455113b3bc8dc82fb33d50601d10-UN",
+          "type": "leg",
+          "matchId": "nhl_3b3e455113b3bc8dc82fb33d50601d10",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:00:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Tampa Bay Lightning",
+            "fullName": "Tampa Bay Lightning",
+            "crest": null
+          },
+          "away": {
+            "name": "Calgary Flames",
+            "fullName": "Calgary Flames",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.593,
+          "pModel": 0.639,
+          "value": -0.104,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,0 pour Tampa Bay Lightning, 2,5 pour Calgary Flames.",
+            "Total attendu ≈ 5,7 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_3c423eb32849c807946625f1a425c92f-OV",
+          "type": "leg",
+          "matchId": "nhl_3c423eb32849c807946625f1a425c92f",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T01:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Edmonton Oilers",
+            "fullName": "Edmonton Oilers",
+            "crest": null
+          },
+          "away": {
+            "name": "Dallas Stars",
+            "fullName": "Dallas Stars",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.63,
+          "oddOpen": 1.63,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.55,
+          "pModel": 0.594,
+          "value": -0.103,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,0 pour Edmonton Oilers, 3,3 pour Dallas Stars.",
+            "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_c6153628c4406ad7018a23bf1708dc15-H",
+          "type": "leg",
+          "matchId": "nhl_c6153628c4406ad7018a23bf1708dc15",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:40:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
+            "crest": null
+          },
+          "away": {
+            "name": "Toronto Maple Leafs",
+            "fullName": "Toronto Maple Leafs",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire New Jersey Devils",
+          "odd": 1.44,
+          "oddOpen": 1.44,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.549,
+          "pModel": 0.65,
+          "value": -0.21,
+          "confidence": 1,
+          "analysis": [
+            "New Jersey Devils (25-9-0, 14-4-0 à domicile) : 3,8 buts marqués, 2,3 encaissés ; 10 derniers : 9-1-0.",
+            "Toronto Maple Leafs (12-17-6, 6-5-4 à l'extérieur) : 3,5 buts marqués, 3,3 encaissés ; 10 derniers : 4-3-3."
+          ],
+          "status": "pending",
+          "adjusted": 0.853
+        }
+      ],
+      "odd": 3.54,
+      "oddOpen": 3.54,
+      "prob": 0.179,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-17-nuit-risque",
+      "type": "combo",
+      "level": "risque",
+      "universe": "nuit",
+      "name": "Combiné risqué",
+      "icon": "🔥",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-18T00:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_3bf64a67ae15fbffa53486b06dcd0ffc-A",
+          "type": "leg",
+          "matchId": "nhl_3bf64a67ae15fbffa53486b06dcd0ffc",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Utah Mammoth",
+            "fullName": "Utah Mammoth",
+            "crest": null
+          },
+          "away": {
+            "name": "Carolina Hurricanes",
+            "fullName": "Carolina Hurricanes",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Carolina Hurricanes",
+          "odd": 1.5,
+          "oddOpen": 1.5,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.54,
+          "pModel": 0.654,
+          "value": -0.191,
+          "confidence": 1,
+          "analysis": [
+            "Carolina Hurricanes (26-4-3, 13-2-1 à l'extérieur) : 4,3 buts marqués, 2,3 encaissés ; 10 derniers : 9-1-0.",
+            "Utah Mammoth (19-13-4, 9-3-3 à domicile) : 3,3 buts marqués, 2,9 encaissés ; 10 derniers : 6-3-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.853
+        },
+        {
+          "id": "nhl_1ff4f5e390985f6c07a0829fa5ff616e-OV",
+          "type": "leg",
+          "matchId": "nhl_1ff4f5e390985f6c07a0829fa5ff616e",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Washington Capitals",
+            "fullName": "Washington Capitals",
+            "crest": null
+          },
+          "away": {
+            "name": "Detroit Red Wings",
+            "fullName": "Detroit Red Wings",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.73,
+          "oddOpen": 1.73,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.505,
+          "pModel": 0.533,
+          "value": -0.126,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,7 pour Washington Capitals, 2,9 pour Detroit Red Wings.",
+            "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_f36d84cfb242735cb3fb2b8cdf3befea-OV",
+          "type": "leg",
+          "matchId": "nhl_f36d84cfb242735cb3fb2b8cdf3befea",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Columbus Blue Jackets",
+            "fullName": "Columbus Blue Jackets",
+            "crest": null
+          },
+          "away": {
+            "name": "Seattle Kraken",
+            "fullName": "Seattle Kraken",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.75,
+          "oddOpen": 1.75,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.527,
+          "pModel": 0.584,
+          "value": -0.078,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,3 pour Columbus Blue Jackets, 3,6 pour Seattle Kraken.",
+            "Total attendu ≈ 7,1 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_9f389d3b654443ab556f79e892f6ae37-UN",
+          "type": "leg",
+          "matchId": "nhl_9f389d3b654443ab556f79e892f6ae37",
+          "sport": "nhl",
+          "date": "2026-12-17",
+          "kickoff": "2026-12-18T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Pittsburgh Penguins",
+            "fullName": "Pittsburgh Penguins",
+            "crest": null
+          },
+          "away": {
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.55,
+          "oddOpen": 1.55,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.518,
+          "pModel": 0.505,
+          "value": -0.197,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,2 pour Pittsburgh Penguins, 3,2 pour Los Angeles Kings.",
+            "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 7.04,
+      "oddOpen": 7.04,
+      "prob": 0.074,
       "status": "pending"
     }
   ],
   "others": [
     {
-      "id": "nhl_a49a0cb4d2d6fcae0b51bc1552a1bd5b-OV",
+      "id": "oa_51e2451bc77c91fa96dad326642e22a9-X2",
       "type": "option",
-      "matchId": "nhl_a49a0cb4d2d6fcae0b51bc1552a1bd5b",
-      "sport": "nhl",
-      "date": "2026-12-16",
-      "kickoff": "2026-12-17T02:10:00Z",
-      "competition": "NHL",
-      "competitionName": "NHL",
+      "matchId": "oa_51e2451bc77c91fa96dad326642e22a9",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
       "home": {
-        "name": "Anaheim Ducks",
-        "fullName": "Anaheim Ducks",
+        "name": "Panathinaikos FC",
+        "fullName": "Panathinaikos FC",
         "crest": null
       },
       "away": {
-        "name": "Vancouver Canucks",
-        "fullName": "Vancouver Canucks",
+        "name": "Brighton and Hove Albion",
+        "fullName": "Brighton and Hove Albion",
+        "crest": null
+      },
+      "market": "X2",
+      "label": "Nul ou Brighton and Hove Albion",
+      "odd": 1.2,
+      "oddOpen": 1.2,
+      "oddSource": "Moyenne FR",
+      "oddApprox": true,
+      "prob": 0.745,
+      "pModel": null,
+      "value": null,
+      "confidence": 4,
+      "analysis": [
+        "Selon les bookmakers : Panathinaikos FC 23 % · nul 25 % · Brighton and Hove Albion 52 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true,
+      "adjusted": 0.999
+    },
+    {
+      "id": "oa_c4529f036d46ff186e78e6caad4e0852-1X",
+      "type": "option",
+      "matchId": "oa_c4529f036d46ff186e78e6caad4e0852",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
+      "home": {
+        "name": "FK Borac Banja Luka",
+        "fullName": "FK Borac Banja Luka",
+        "crest": null
+      },
+      "away": {
+        "name": "Riga FC",
+        "fullName": "Riga FC",
+        "crest": null
+      },
+      "market": "1X",
+      "label": "FK Borac Banja Luka ou nul",
+      "odd": 1.22,
+      "oddOpen": 1.22,
+      "oddSource": "Moyenne FR",
+      "oddApprox": true,
+      "prob": 0.719,
+      "pModel": null,
+      "value": null,
+      "confidence": 3,
+      "analysis": [
+        "Selon les bookmakers : FK Borac Banja Luka 49 % · nul 25 % · Riga FC 26 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true,
+      "adjusted": 0.999
+    },
+    {
+      "id": "oa_3c1656f648edd2a10ed8707c55655af2-1X",
+      "type": "option",
+      "matchId": "oa_3c1656f648edd2a10ed8707c55655af2",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
+      "home": {
+        "name": "FC Lugano",
+        "fullName": "FC Lugano",
+        "crest": null
+      },
+      "away": {
+        "name": "Sint Truiden",
+        "fullName": "Sint Truiden",
+        "crest": null
+      },
+      "market": "1X",
+      "label": "FC Lugano ou nul",
+      "odd": 1.3,
+      "oddOpen": 1.3,
+      "oddSource": "Moyenne FR",
+      "oddApprox": true,
+      "prob": 0.671,
+      "pModel": null,
+      "value": null,
+      "confidence": 2,
+      "analysis": [
+        "Selon les bookmakers : FC Lugano 44 % · nul 25 % · Sint Truiden 31 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true,
+      "adjusted": 0.999
+    },
+    {
+      "id": "oa_5d6ee5c808bd63367280e97a4d7c4c5a-1X",
+      "type": "option",
+      "matchId": "oa_5d6ee5c808bd63367280e97a4d7c4c5a",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
+      "home": {
+        "name": "Red Star Belgrade",
+        "fullName": "Red Star Belgrade",
+        "crest": null
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "fullName": "Trabzonspor",
+        "crest": null
+      },
+      "market": "1X",
+      "label": "Red Star Belgrade ou nul",
+      "odd": 1.32,
+      "oddOpen": 1.32,
+      "oddSource": "Moyenne FR",
+      "oddApprox": true,
+      "prob": 0.663,
+      "pModel": null,
+      "value": null,
+      "confidence": 2,
+      "analysis": [
+        "Selon les bookmakers : Red Star Belgrade 42 % · nul 26 % · Trabzonspor 32 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true,
+      "adjusted": 0.999
+    },
+    {
+      "id": "oa_250ed6ff49707e9c39e57916d695d6e7-1X",
+      "type": "option",
+      "matchId": "oa_250ed6ff49707e9c39e57916d695d6e7",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
+      "home": {
+        "name": "Universitatea Craiova",
+        "fullName": "Universitatea Craiova",
+        "crest": null
+      },
+      "away": {
+        "name": "FC Copenhagen",
+        "fullName": "FC Copenhagen",
+        "crest": null
+      },
+      "market": "1X",
+      "label": "Universitatea Craiova ou nul",
+      "odd": 1.34,
+      "oddOpen": 1.34,
+      "oddSource": "Moyenne FR",
+      "oddApprox": true,
+      "prob": 0.65,
+      "pModel": null,
+      "value": null,
+      "confidence": 2,
+      "analysis": [
+        "Selon les bookmakers : Universitatea Craiova 40 % · nul 27 % · FC Copenhagen 33 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true,
+      "adjusted": 0.999
+    },
+    {
+      "id": "oa_41479351149319309a91b42fafd352b6-1X",
+      "type": "option",
+      "matchId": "oa_41479351149319309a91b42fafd352b6",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
+      "home": {
+        "name": "Pafos FC",
+        "fullName": "Pafos FC",
+        "crest": null
+      },
+      "away": {
+        "name": "Hearts",
+        "fullName": "Hearts",
+        "crest": null
+      },
+      "market": "1X",
+      "label": "Pafos FC ou nul",
+      "odd": 1.37,
+      "oddOpen": 1.37,
+      "oddSource": "Moyenne FR",
+      "oddApprox": true,
+      "prob": 0.634,
+      "pModel": null,
+      "value": null,
+      "confidence": 1,
+      "analysis": [
+        "Selon les bookmakers : Pafos FC 40 % · nul 25 % · Hearts 35 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true,
+      "adjusted": 0.999
+    },
+    {
+      "id": "oa_1bd7aa1e3f60563a1a32de29f80587e9-O25",
+      "type": "option",
+      "matchId": "oa_1bd7aa1e3f60563a1a32de29f80587e9",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
+      "home": {
+        "name": "Inter Club d'Escaldes",
+        "fullName": "Inter Club d'Escaldes",
+        "crest": null
+      },
+      "away": {
+        "name": "AGF Aarhus",
+        "fullName": "AGF Aarhus",
+        "crest": null
+      },
+      "market": "O25",
+      "label": "Plus de 2,5 buts",
+      "odd": 1.37,
+      "oddOpen": 1.37,
+      "oddSource": "Moyenne FR",
+      "oddApprox": false,
+      "prob": 0.584,
+      "pModel": null,
+      "value": null,
+      "confidence": 1,
+      "analysis": [
+        "Selon les bookmakers : Inter Club d'Escaldes 17 % · nul 21 % · AGF Aarhus 62 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true
+    },
+    {
+      "id": "oa_e5a9bc88e18d49fd74c1336bb8f9ba01-U35",
+      "type": "option",
+      "matchId": "oa_e5a9bc88e18d49fd74c1336bb8f9ba01",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
+      "home": {
+        "name": "PFC CSKA Sofia",
+        "fullName": "PFC CSKA Sofia",
+        "crest": null
+      },
+      "away": {
+        "name": "FC Thun",
+        "fullName": "FC Thun",
+        "crest": null
+      },
+      "market": "U35",
+      "label": "Moins de 3,5 buts",
+      "odd": 1.39,
+      "oddOpen": 1.39,
+      "oddSource": "Moyenne FR",
+      "oddApprox": false,
+      "prob": 0.578,
+      "pModel": null,
+      "value": null,
+      "confidence": 1,
+      "analysis": [
+        "Selon les bookmakers : PFC CSKA Sofia 57 % · nul 23 % · FC Thun 20 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true
+    },
+    {
+      "id": "oa_85570e402012366d07aac06816743d91-U35",
+      "type": "option",
+      "matchId": "oa_85570e402012366d07aac06816743d91",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
+      "home": {
+        "name": "FK Kauno Žalgiris",
+        "fullName": "FK Kauno Žalgiris",
+        "crest": null
+      },
+      "away": {
+        "name": "SC Freiburg",
+        "fullName": "SC Freiburg",
+        "crest": null
+      },
+      "market": "U35",
+      "label": "Moins de 3,5 buts",
+      "odd": 1.39,
+      "oddOpen": 1.39,
+      "oddSource": "Moyenne FR",
+      "oddApprox": false,
+      "prob": 0.578,
+      "pModel": null,
+      "value": null,
+      "confidence": 1,
+      "analysis": [
+        "Selon les bookmakers : FK Kauno Žalgiris 8 % · nul 15 % · SC Freiburg 78 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true
+    },
+    {
+      "id": "oa_227b2860f45200bd1ffd98bf92f1b785-U35",
+      "type": "option",
+      "matchId": "oa_227b2860f45200bd1ffd98bf92f1b785",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "competition": "UECL",
+      "competitionName": "Conference League",
+      "home": {
+        "name": "Ajax",
+        "fullName": "Ajax",
+        "crest": null
+      },
+      "away": {
+        "name": "Getafe",
+        "fullName": "Getafe",
+        "crest": null
+      },
+      "market": "U35",
+      "label": "Moins de 3,5 buts",
+      "odd": 1.41,
+      "oddOpen": 1.41,
+      "oddSource": "Moyenne FR",
+      "oddApprox": false,
+      "prob": 0.571,
+      "pModel": null,
+      "value": null,
+      "confidence": 1,
+      "analysis": [
+        "Selon les bookmakers : Ajax 66 % · nul 20 % · Getafe 14 %.",
+        "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
+      ],
+      "status": "pending",
+      "light": true
+    },
+    {
+      "id": "nhl_3b3e455113b3bc8dc82fb33d50601d10-UN",
+      "type": "option",
+      "matchId": "nhl_3b3e455113b3bc8dc82fb33d50601d10",
+      "sport": "nhl",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-18T00:00:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Tampa Bay Lightning",
+        "fullName": "Tampa Bay Lightning",
+        "crest": null
+      },
+      "away": {
+        "name": "Calgary Flames",
+        "fullName": "Calgary Flames",
+        "crest": null
+      },
+      "market": "UN",
+      "line": 6.5,
+      "label": "Moins de 6,5 buts",
+      "odd": 1.51,
+      "oddOpen": 1.51,
+      "oddSource": "Moyenne FR",
+      "oddApprox": false,
+      "prob": 0.593,
+      "pModel": 0.639,
+      "value": -0.104,
+      "confidence": 1,
+      "analysis": [
+        "Buts attendus : 3,0 pour Tampa Bay Lightning, 2,5 pour Calgary Flames.",
+        "Total attendu ≈ 5,7 buts pour une ligne à 6,5."
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nhl_3c423eb32849c807946625f1a425c92f-OV",
+      "type": "option",
+      "matchId": "nhl_3c423eb32849c807946625f1a425c92f",
+      "sport": "nhl",
+      "date": "2026-12-17",
+      "kickoff": "2026-12-18T01:10:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Edmonton Oilers",
+        "fullName": "Edmonton Oilers",
+        "crest": null
+      },
+      "away": {
+        "name": "Dallas Stars",
+        "fullName": "Dallas Stars",
         "crest": null
       },
       "market": "OV",
-      "line": 6.5,
-      "label": "Plus de 6,5 buts",
-      "odd": 1.43,
-      "oddOpen": 1.43,
+      "line": 5.5,
+      "label": "Plus de 5,5 buts",
+      "odd": 1.63,
+      "oddOpen": 1.63,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
-      "prob": 0.61,
-      "pModel": 0.646,
-      "value": -0.128,
+      "prob": 0.55,
+      "pModel": 0.594,
+      "value": -0.103,
       "confidence": 1,
       "analysis": [
-        "Buts attendus : 4,4 pour Anaheim Ducks, 3,0 pour Vancouver Canucks.",
-        "Total attendu ≈ 7,5 buts pour une ligne à 6,5."
+        "Buts attendus : 3,0 pour Edmonton Oilers, 3,3 pour Dallas Stars.",
+        "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
-    },
-    {
-      "id": "nhl_8c681e403be2a64a5d683474c05c3487-H",
-      "type": "option",
-      "matchId": "nhl_8c681e403be2a64a5d683474c05c3487",
-      "sport": "nhl",
-      "date": "2026-12-16",
-      "kickoff": "2026-12-17T03:10:00Z",
-      "competition": "NHL",
-      "competitionName": "NHL",
-      "home": {
-        "name": "Vegas Golden Knights",
-        "fullName": "Vegas Golden Knights",
-        "crest": null
-      },
-      "away": {
-        "name": "San Jose Sharks",
-        "fullName": "San Jose Sharks",
-        "crest": null
-      },
-      "market": "H",
-      "label": "Victoire Vegas Golden Knights",
-      "odd": 1.4,
-      "oddOpen": 1.43,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.59,
-      "pModel": 0.709,
-      "value": -0.157,
-      "confidence": 1,
-      "analysis": [
-        "Vegas Golden Knights (19-8-7, 10-4-3 à domicile) : 3,8 buts marqués, 3,0 encaissés ; 10 derniers : 6-2-2.",
-        "San Jose Sharks (16-18-3, 6-11-2 à l'extérieur) : 2,7 buts marqués, 4,5 encaissés ; 10 derniers : 5-4-1."
-      ],
-      "status": "pending",
-      "adjusted": 0.872,
-      "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
-    },
-    {
-      "id": "nhl_7271b9962406c9e10dd72674d962e942-H",
-      "type": "option",
-      "matchId": "nhl_7271b9962406c9e10dd72674d962e942",
-      "sport": "nhl",
-      "date": "2026-12-16",
-      "kickoff": "2026-12-17T02:10:00Z",
-      "competition": "NHL",
-      "competitionName": "NHL",
-      "home": {
-        "name": "Colorado Avalanche",
-        "fullName": "Colorado Avalanche",
-        "crest": null
-      },
-      "away": {
-        "name": "New York Islanders",
-        "fullName": "New York Islanders",
-        "crest": null
-      },
-      "market": "H",
-      "label": "Victoire Colorado Avalanche",
-      "odd": 1.37,
-      "oddOpen": 1.38,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.581,
-      "pModel": 0.667,
-      "value": -0.198,
-      "confidence": 1,
-      "analysis": [
-        "Colorado Avalanche (20-9-4, 10-2-3 à domicile) : 4,3 buts marqués, 2,3 encaissés ; 10 derniers : 7-2-1.",
-        "New York Islanders (15-11-7, 9-3-4 à l'extérieur) : 3,0 buts marqués, 2,7 encaissés ; 10 derniers : 4-4-2."
-      ],
-      "status": "pending",
-      "adjusted": 0.872,
-      "oddUpdatedAt": "2026-12-16T15:43:48.524Z"
+      "status": "pending"
     }
   ],
   "counts": {
-    "europe": 0,
-    "nuit": 4
+    "europe": 18,
+    "nuit": 8
   },
-  "updatedAt": "2026-12-17T00:20:02.783Z",
-  "oddsUpdatedAt": "2026-12-16T15:43:48.524Z"
+  "updatedAt": "2026-12-17T05:54:21.100Z"
 }
