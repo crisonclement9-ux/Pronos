@@ -35,7 +35,7 @@
           },
           "market": "X2",
           "label": "Nul ou Sint Truiden",
-          "odd": 1.61,
+          "odd": 1.56,
           "oddOpen": 1.61,
           "oddSource": "Moyenne FR",
           "oddApprox": true,
@@ -49,7 +49,8 @@
           ],
           "status": "pending",
           "light": true,
-          "adjusted": 0.999
+          "adjusted": 0.999,
+          "oddUpdatedAt": "2026-12-17T15:41:50.670Z"
         },
         {
           "id": "oa_250ed6ff49707e9c39e57916d695d6e7-X2",
@@ -71,7 +72,7 @@
           },
           "market": "X2",
           "label": "Nul ou FC Copenhagen",
-          "odd": 1.49,
+          "odd": 1.51,
           "oddOpen": 1.49,
           "oddSource": "Moyenne FR",
           "oddApprox": true,
@@ -85,7 +86,8 @@
           ],
           "status": "pending",
           "light": true,
-          "adjusted": 0.999
+          "adjusted": 0.999,
+          "oddUpdatedAt": "2026-12-17T15:41:50.670Z"
         },
         {
           "id": "oa_41479351149319309a91b42fafd352b6-X2",
@@ -107,7 +109,7 @@
           },
           "market": "X2",
           "label": "Nul ou Hearts",
-          "odd": 1.51,
+          "odd": 1.33,
           "oddOpen": 1.51,
           "oddSource": "Moyenne FR",
           "oddApprox": true,
@@ -121,10 +123,11 @@
           ],
           "status": "pending",
           "light": true,
-          "adjusted": 0.999
+          "adjusted": 0.999,
+          "oddUpdatedAt": "2026-12-17T15:41:50.670Z"
         }
       ],
-      "odd": 3.62,
+      "odd": 3.13,
       "oddOpen": 3.62,
       "prob": 0.182,
       "status": "pending"
@@ -173,7 +176,8 @@
             "Buts attendus : 3,0 pour Tampa Bay Lightning, 2,5 pour Calgary Flames.",
             "Total attendu ≈ 5,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-17T15:41:50.304Z"
         },
         {
           "id": "nhl_3c423eb32849c807946625f1a425c92f-OV",
@@ -209,7 +213,8 @@
             "Buts attendus : 3,0 pour Edmonton Oilers, 3,3 pour Dallas Stars.",
             "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-17T15:41:50.304Z"
         },
         {
           "id": "nhl_c6153628c4406ad7018a23bf1708dc15-H",
@@ -232,7 +237,7 @@
           },
           "market": "H",
           "label": "Victoire New Jersey Devils",
-          "odd": 1.44,
+          "odd": 1.43,
           "oddOpen": 1.44,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -245,10 +250,11 @@
             "Toronto Maple Leafs (12-17-6, 6-5-4 à l'extérieur) : 3,5 buts marqués, 3,3 encaissés ; 10 derniers : 4-3-3."
           ],
           "status": "pending",
-          "adjusted": 0.853
+          "adjusted": 0.853,
+          "oddUpdatedAt": "2026-12-17T15:41:50.304Z"
         }
       ],
-      "odd": 3.54,
+      "odd": 3.52,
       "oddOpen": 3.54,
       "prob": 0.179,
       "status": "pending"
@@ -284,7 +290,7 @@
           },
           "market": "A",
           "label": "Victoire Carolina Hurricanes",
-          "odd": 1.5,
+          "odd": 1.47,
           "oddOpen": 1.5,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -297,7 +303,8 @@
             "Utah Mammoth (19-13-4, 9-3-3 à domicile) : 3,3 buts marqués, 2,9 encaissés ; 10 derniers : 6-3-1."
           ],
           "status": "pending",
-          "adjusted": 0.853
+          "adjusted": 0.853,
+          "oddUpdatedAt": "2026-12-17T15:41:50.304Z"
         },
         {
           "id": "nhl_1ff4f5e390985f6c07a0829fa5ff616e-OV",
@@ -321,7 +328,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.73,
+          "odd": 1.72,
           "oddOpen": 1.73,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -333,7 +340,8 @@
             "Buts attendus : 3,7 pour Washington Capitals, 2,9 pour Detroit Red Wings.",
             "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-17T15:41:50.304Z"
         },
         {
           "id": "nhl_f36d84cfb242735cb3fb2b8cdf3befea-OV",
@@ -357,7 +365,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.75,
+          "odd": 1.72,
           "oddOpen": 1.75,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -369,7 +377,8 @@
             "Buts attendus : 3,3 pour Columbus Blue Jackets, 3,6 pour Seattle Kraken.",
             "Total attendu ≈ 7,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-17T15:41:50.305Z"
         },
         {
           "id": "nhl_9f389d3b654443ab556f79e892f6ae37-UN",
@@ -405,10 +414,11 @@
             "Buts attendus : 3,2 pour Pittsburgh Penguins, 3,2 pour Los Angeles Kings.",
             "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-17T15:41:50.305Z"
         }
       ],
-      "odd": 7.04,
+      "odd": 6.74,
       "oddOpen": 7.04,
       "prob": 0.074,
       "status": "pending"
@@ -435,7 +445,7 @@
       },
       "market": "X2",
       "label": "Nul ou Brighton and Hove Albion",
-      "odd": 1.2,
+      "odd": 1.21,
       "oddOpen": 1.2,
       "oddSource": "Moyenne FR",
       "oddApprox": true,
@@ -449,7 +459,8 @@
       ],
       "status": "pending",
       "light": true,
-      "adjusted": 0.999
+      "adjusted": 0.999,
+      "oddUpdatedAt": "2026-12-17T15:41:50.666Z"
     },
     {
       "id": "oa_c4529f036d46ff186e78e6caad4e0852-1X",
@@ -471,7 +482,7 @@
       },
       "market": "1X",
       "label": "FK Borac Banja Luka ou nul",
-      "odd": 1.22,
+      "odd": 1.21,
       "oddOpen": 1.22,
       "oddSource": "Moyenne FR",
       "oddApprox": true,
@@ -485,7 +496,8 @@
       ],
       "status": "pending",
       "light": true,
-      "adjusted": 0.999
+      "adjusted": 0.999,
+      "oddUpdatedAt": "2026-12-17T15:41:50.666Z"
     },
     {
       "id": "oa_3c1656f648edd2a10ed8707c55655af2-1X",
@@ -507,7 +519,7 @@
       },
       "market": "1X",
       "label": "FC Lugano ou nul",
-      "odd": 1.3,
+      "odd": 1.31,
       "oddOpen": 1.3,
       "oddSource": "Moyenne FR",
       "oddApprox": true,
@@ -521,7 +533,8 @@
       ],
       "status": "pending",
       "light": true,
-      "adjusted": 0.999
+      "adjusted": 0.999,
+      "oddUpdatedAt": "2026-12-17T15:41:50.666Z"
     },
     {
       "id": "oa_5d6ee5c808bd63367280e97a4d7c4c5a-1X",
@@ -543,7 +556,7 @@
       },
       "market": "1X",
       "label": "Red Star Belgrade ou nul",
-      "odd": 1.32,
+      "odd": 1.24,
       "oddOpen": 1.32,
       "oddSource": "Moyenne FR",
       "oddApprox": true,
@@ -557,7 +570,8 @@
       ],
       "status": "pending",
       "light": true,
-      "adjusted": 0.999
+      "adjusted": 0.999,
+      "oddUpdatedAt": "2026-12-17T15:41:50.667Z"
     },
     {
       "id": "oa_250ed6ff49707e9c39e57916d695d6e7-1X",
@@ -593,7 +607,8 @@
       ],
       "status": "pending",
       "light": true,
-      "adjusted": 0.999
+      "adjusted": 0.999,
+      "oddUpdatedAt": "2026-12-17T15:41:50.667Z"
     },
     {
       "id": "oa_41479351149319309a91b42fafd352b6-1X",
@@ -615,7 +630,7 @@
       },
       "market": "1X",
       "label": "Pafos FC ou nul",
-      "odd": 1.37,
+      "odd": 1.59,
       "oddOpen": 1.37,
       "oddSource": "Moyenne FR",
       "oddApprox": true,
@@ -629,7 +644,8 @@
       ],
       "status": "pending",
       "light": true,
-      "adjusted": 0.999
+      "adjusted": 0.999,
+      "oddUpdatedAt": "2026-12-17T15:41:50.667Z"
     },
     {
       "id": "oa_1bd7aa1e3f60563a1a32de29f80587e9-O25",
@@ -686,7 +702,7 @@
       },
       "market": "U35",
       "label": "Moins de 3,5 buts",
-      "odd": 1.39,
+      "odd": 1.53,
       "oddOpen": 1.39,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
@@ -699,7 +715,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-17T15:41:50.668Z"
     },
     {
       "id": "oa_85570e402012366d07aac06816743d91-U35",
@@ -756,7 +773,7 @@
       },
       "market": "U35",
       "label": "Moins de 3,5 buts",
-      "odd": 1.41,
+      "odd": 1.43,
       "oddOpen": 1.41,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
@@ -769,7 +786,8 @@
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
       "status": "pending",
-      "light": true
+      "light": true,
+      "oddUpdatedAt": "2026-12-17T15:41:50.669Z"
     },
     {
       "id": "nhl_3b3e455113b3bc8dc82fb33d50601d10-UN",
@@ -805,7 +823,8 @@
         "Buts attendus : 3,0 pour Tampa Bay Lightning, 2,5 pour Calgary Flames.",
         "Total attendu ≈ 5,7 buts pour une ligne à 6,5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-17T15:41:50.303Z"
     },
     {
       "id": "nhl_3c423eb32849c807946625f1a425c92f-OV",
@@ -841,12 +860,14 @@
         "Buts attendus : 3,0 pour Edmonton Oilers, 3,3 pour Dallas Stars.",
         "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-17T15:41:50.303Z"
     }
   ],
   "counts": {
     "europe": 18,
     "nuit": 8
   },
-  "updatedAt": "2026-12-17T07:25:21.461Z"
+  "updatedAt": "2026-12-17T15:41:50.670Z",
+  "oddsUpdatedAt": "2026-12-17T15:41:50.670Z"
 }
