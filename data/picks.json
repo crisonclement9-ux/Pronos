@@ -47,10 +47,11 @@
             "Selon les bookmakers : FC Lugano 44 % · nul 25 % · Sint Truiden 31 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
-          "status": "pending",
+          "status": "lost",
           "light": true,
           "adjusted": 0.999,
-          "oddUpdatedAt": "2026-12-17T15:41:50.670Z"
+          "oddUpdatedAt": "2026-12-17T15:41:50.670Z",
+          "score": "2-0"
         },
         {
           "id": "oa_250ed6ff49707e9c39e57916d695d6e7-X2",
@@ -84,10 +85,11 @@
             "Selon les bookmakers : Universitatea Craiova 40 % · nul 27 % · FC Copenhagen 33 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
-          "status": "pending",
+          "status": "won",
           "light": true,
           "adjusted": 0.999,
-          "oddUpdatedAt": "2026-12-17T15:41:50.670Z"
+          "oddUpdatedAt": "2026-12-17T15:41:50.670Z",
+          "score": "0-3"
         },
         {
           "id": "oa_41479351149319309a91b42fafd352b6-X2",
@@ -121,16 +123,17 @@
             "Selon les bookmakers : Pafos FC 40 % · nul 25 % · Hearts 35 %.",
             "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
           ],
-          "status": "pending",
+          "status": "won",
           "light": true,
           "adjusted": 0.999,
-          "oddUpdatedAt": "2026-12-17T15:41:50.670Z"
+          "oddUpdatedAt": "2026-12-17T15:41:50.670Z",
+          "score": "0-2"
         }
       ],
       "odd": 3.13,
       "oddOpen": 3.62,
       "prob": 0.182,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-17-nuit-moyen",
@@ -531,10 +534,11 @@
         "Selon les bookmakers : FC Lugano 44 % · nul 25 % · Sint Truiden 31 %.",
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
-      "status": "pending",
+      "status": "won",
       "light": true,
       "adjusted": 0.999,
-      "oddUpdatedAt": "2026-12-17T15:41:50.666Z"
+      "oddUpdatedAt": "2026-12-17T15:41:50.666Z",
+      "score": "2-0"
     },
     {
       "id": "oa_5d6ee5c808bd63367280e97a4d7c4c5a-1X",
@@ -605,10 +609,11 @@
         "Selon les bookmakers : Universitatea Craiova 40 % · nul 27 % · FC Copenhagen 33 %.",
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
-      "status": "pending",
+      "status": "lost",
       "light": true,
       "adjusted": 0.999,
-      "oddUpdatedAt": "2026-12-17T15:41:50.667Z"
+      "oddUpdatedAt": "2026-12-17T15:41:50.667Z",
+      "score": "0-3"
     },
     {
       "id": "oa_41479351149319309a91b42fafd352b6-1X",
@@ -642,10 +647,11 @@
         "Selon les bookmakers : Pafos FC 40 % · nul 25 % · Hearts 35 %.",
         "Analyse basée sur les cotes uniquement (pas de stats détaillées gratuites pour la Conference League)."
       ],
-      "status": "pending",
+      "status": "lost",
       "light": true,
       "adjusted": 0.999,
-      "oddUpdatedAt": "2026-12-17T15:41:50.667Z"
+      "oddUpdatedAt": "2026-12-17T15:41:50.667Z",
+      "score": "0-2"
     },
     {
       "id": "oa_1bd7aa1e3f60563a1a32de29f80587e9-O25",
@@ -868,6 +874,6 @@
     "europe": 18,
     "nuit": 8
   },
-  "updatedAt": "2026-12-17T15:41:50.670Z",
+  "updatedAt": "2026-12-17T23:13:19.387Z",
   "oddsUpdatedAt": "2026-12-17T15:41:50.670Z"
 }
