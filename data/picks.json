@@ -37,7 +37,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.6,
+          "odd": 1.58,
           "oddOpen": 1.6,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -49,7 +49,8 @@
             "Buts attendus : 4,0 pour Ottawa Senators, 2,4 pour Chicago Blackhawks.",
             "Total attendu ≈ 6,5 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-18T15:40:36.798Z"
         },
         {
           "id": "nhl_b289a84fdbc16580d286c13f654abbbe-UN",
@@ -73,7 +74,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.62,
+          "odd": 1.63,
           "oddOpen": 1.62,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -85,7 +86,8 @@
             "Buts attendus : 2,7 pour Buffalo Sabres, 3,0 pour Montréal Canadiens.",
             "Total attendu ≈ 5,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-18T15:40:36.798Z"
         },
         {
           "id": "nhl_1c55164f2393b8fafa0c786b7a6065c6-OV",
@@ -121,10 +123,11 @@
             "Buts attendus : 3,0 pour Philadelphia Flyers, 2,8 pour Detroit Red Wings.",
             "Total attendu ≈ 6,0 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-18T15:40:36.798Z"
         }
       ],
-      "odd": 3.97,
+      "odd": 3.94,
       "oddOpen": 3.97,
       "prob": 0.166,
       "status": "pending"
@@ -151,7 +154,7 @@
       },
       "market": "X2",
       "label": "Nul ou Lazio",
-      "odd": 1.24,
+      "odd": 1.31,
       "oddOpen": 1.24,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -164,7 +167,8 @@
         "Frosinone (6e) : 2 victoires sur ses 5 derniers matchs ; Lazio a gagné 2 des 2 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.999
+      "adjusted": 0.999,
+      "oddUpdatedAt": "2026-12-18T15:40:36.841Z"
     },
     {
       "id": "558486-2",
@@ -186,7 +190,7 @@
       },
       "market": "2",
       "label": "Victoire Inter",
-      "odd": 1.22,
+      "odd": 1.23,
       "oddOpen": 1.22,
       "oddSource": "Winamax",
       "oddApprox": false,
@@ -199,7 +203,8 @@
         "Lecce (15e) : 1 victoire sur ses 5 derniers matchs ; Inter a gagné 5 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.853
+      "adjusted": 0.853,
+      "oddUpdatedAt": "2026-12-18T15:40:36.841Z"
     },
     {
       "id": "565894-1",
@@ -234,7 +239,8 @@
         "Bremen (7e) : 1 victoire sur ses 5 derniers matchs ; Bayern a gagné 4 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.853
+      "adjusted": 0.853,
+      "oddUpdatedAt": "2026-12-18T15:40:36.877Z"
     },
     {
       "id": "nhl_13b9f369bd9bb3474c7e82785b930ab7-H",
@@ -257,7 +263,7 @@
       },
       "market": "H",
       "label": "Victoire Ottawa Senators",
-      "odd": 1.31,
+      "odd": 1.29,
       "oddOpen": 1.31,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -270,7 +276,8 @@
         "Chicago Blackhawks (12-20-2, 4-12-1 à l'extérieur) : 2,2 buts marqués, 4,4 encaissés ; 10 derniers : 4-6-0."
       ],
       "status": "pending",
-      "adjusted": 0.853
+      "adjusted": 0.853,
+      "oddUpdatedAt": "2026-12-18T15:40:36.797Z"
     },
     {
       "id": "nhl_b289a84fdbc16580d286c13f654abbbe-UN",
@@ -294,7 +301,7 @@
       "market": "UN",
       "line": 6.5,
       "label": "Moins de 6,5 buts",
-      "odd": 1.62,
+      "odd": 1.63,
       "oddOpen": 1.62,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
@@ -306,12 +313,14 @@
         "Buts attendus : 2,7 pour Buffalo Sabres, 3,0 pour Montréal Canadiens.",
         "Total attendu ≈ 5,9 buts pour une ligne à 6,5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-18T15:40:36.798Z"
     }
   ],
   "counts": {
     "europe": 3,
     "nuit": 8
   },
-  "updatedAt": "2026-12-18T07:29:24.995Z"
+  "updatedAt": "2026-12-18T15:40:36.877Z",
+  "oddsUpdatedAt": "2026-12-18T15:40:36.877Z"
 }

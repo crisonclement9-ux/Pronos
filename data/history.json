@@ -1929,7 +1929,7 @@
       "profit": -14.98
     }
   },
-  "updatedAt": "2026-12-18T07:29:24.995Z",
+  "updatedAt": "2026-12-18T15:40:36.878Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -7514,7 +7514,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.6,
+          "odd": 1.58,
           "oddOpen": 1.6,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -7526,7 +7526,8 @@
             "Buts attendus : 4,0 pour Ottawa Senators, 2,4 pour Chicago Blackhawks.",
             "Total attendu ≈ 6,5 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-18T15:40:36.798Z"
         },
         {
           "id": "nhl_b289a84fdbc16580d286c13f654abbbe-UN",
@@ -7550,7 +7551,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.62,
+          "odd": 1.63,
           "oddOpen": 1.62,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -7562,7 +7563,8 @@
             "Buts attendus : 2,7 pour Buffalo Sabres, 3,0 pour Montréal Canadiens.",
             "Total attendu ≈ 5,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-18T15:40:36.798Z"
         },
         {
           "id": "nhl_1c55164f2393b8fafa0c786b7a6065c6-OV",
@@ -7598,10 +7600,11 @@
             "Buts attendus : 3,0 pour Philadelphia Flyers, 2,8 pour Detroit Red Wings.",
             "Total attendu ≈ 6,0 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-18T15:40:36.798Z"
         }
       ],
-      "odd": 3.97,
+      "odd": 3.94,
       "oddOpen": 3.97,
       "prob": 0.166,
       "status": "pending"
