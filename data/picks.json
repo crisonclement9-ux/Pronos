@@ -23,7 +23,7 @@
       },
       "market": "X2",
       "label": "Nul ou Villarreal",
-      "odd": 1.26,
+      "odd": 1.28,
       "oddOpen": 1.26,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -36,7 +36,8 @@
         "Osasuna (12e) : 2 victoires sur ses 5 derniers matchs ; Villarreal a gagné 2 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.999
+      "adjusted": 0.999,
+      "oddUpdatedAt": "2026-12-19T15:35:56.982Z"
     },
     {
       "id": "558479-1X",
@@ -58,7 +59,7 @@
       },
       "market": "1X",
       "label": "Milan ou nul",
-      "odd": 1.37,
+      "odd": 1.42,
       "oddOpen": 1.37,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -71,7 +72,8 @@
         "Como 1907 (5e) : 3 victoires sur ses 5 derniers matchs ; Milan a gagné 3 des 4 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.999
+      "adjusted": 0.999,
+      "oddUpdatedAt": "2026-12-19T15:35:57.026Z"
     },
     {
       "id": "564791-X2",
@@ -141,7 +143,7 @@
           },
           "market": "1X",
           "label": "Milan ou nul",
-          "odd": 1.37,
+          "odd": 1.42,
           "oddOpen": 1.37,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -154,7 +156,8 @@
             "Como 1907 (5e) : 3 victoires sur ses 5 derniers matchs ; Milan a gagné 3 des 4 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 0.999
+          "adjusted": 0.999,
+          "oddUpdatedAt": "2026-12-19T15:35:57.026Z"
         },
         {
           "id": "564791-X2",
@@ -192,7 +195,7 @@
           "adjusted": 0.999
         }
       ],
-      "odd": 2.12,
+      "odd": 2.2,
       "oddOpen": 2.12,
       "prob": 0.435,
       "status": "pending"
@@ -308,7 +311,8 @@
             "Roma marque 1,4 et Juventus 2,2 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts ; 2/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-19T15:35:57.026Z"
         }
       ],
       "odd": 3.53,
@@ -415,7 +419,7 @@
           },
           "market": "U35",
           "label": "Moins de 3,5 buts",
-          "odd": 1.84,
+          "odd": 2.05,
           "oddOpen": 1.84,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -427,7 +431,8 @@
             "RB Leipzig encaisse 2,2 et Dortmund 1,2 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,3 buts ; 2/5 face-à-face à 2 buts ou moins."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-19T15:35:57.071Z"
         },
         {
           "id": "565895-1",
@@ -465,7 +470,7 @@
           "adjusted": 0.853
         }
       ],
-      "odd": 7.13,
+      "odd": 7.94,
       "oddOpen": 7.13,
       "prob": 0.093,
       "status": "pending"
@@ -514,7 +519,8 @@
             "Buts attendus : 3,4 pour Vancouver Canucks, 3,9 pour San Jose Sharks.",
             "Total attendu ≈ 7,5 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-19T15:35:56.934Z"
         },
         {
           "id": "nhl_a4a55417717b7089683e992491c27877-OV",
@@ -538,7 +544,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.51,
+          "odd": 1.48,
           "oddOpen": 1.51,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -550,7 +556,8 @@
             "Buts attendus : 3,8 pour Florida Panthers, 2,5 pour Calgary Flames.",
             "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-19T15:35:56.935Z"
         },
         {
           "id": "nhl_8cd25497e7db938f5eb7557c5a4bcb10-OV",
@@ -574,7 +581,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.63,
+          "odd": 1.65,
           "oddOpen": 1.63,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -586,10 +593,11 @@
             "Buts attendus : 3,7 pour Washington Capitals, 3,2 pour St. Louis Blues.",
             "Total attendu ≈ 7,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-19T15:35:56.935Z"
         }
       ],
-      "odd": 3.72,
+      "odd": 3.69,
       "oddOpen": 3.72,
       "prob": 0.185,
       "status": "pending"
@@ -626,7 +634,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.6,
+          "odd": 1.72,
           "oddOpen": 1.6,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -638,7 +646,8 @@
             "Buts attendus : 3,5 pour New Jersey Devils, 2,6 pour Boston Bruins.",
             "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-19T15:35:56.935Z"
         },
         {
           "id": "nhl_8b5e0f0f038018d3a7fa55c2e4ec1227-OV",
@@ -674,7 +683,8 @@
             "Buts attendus : 2,9 pour Columbus Blue Jackets, 3,2 pour Los Angeles Kings.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-19T15:35:56.935Z"
         },
         {
           "id": "nhl_2718c7abe48af87a32158f117d72fc5f-OV",
@@ -698,7 +708,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.63,
+          "odd": 1.6,
           "oddOpen": 1.63,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -710,7 +720,8 @@
             "Buts attendus : 2,9 pour Winnipeg Jets, 3,1 pour Dallas Stars.",
             "Total attendu ≈ 6,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-19T15:35:56.935Z"
         },
         {
           "id": "nhl_0610068b49061396b19528ef8d03a7f7-OV",
@@ -734,7 +745,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.75,
+          "odd": 1.73,
           "oddOpen": 1.75,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -746,10 +757,11 @@
             "Buts attendus : 3,7 pour Edmonton Oilers, 3,2 pour Utah Mammoth.",
             "Total attendu ≈ 7,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-19T15:35:56.935Z"
         }
       ],
-      "odd": 7.07,
+      "odd": 7.38,
       "oddOpen": 7.07,
       "prob": 0.08,
       "status": "pending"
@@ -962,7 +974,8 @@
         "Roma marque 1,4 et Juventus 2,2 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,1 buts ; 2/5 face-à-face à 3 buts ou plus."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-19T15:35:57.026Z"
     },
     {
       "id": "564797-1",
@@ -1033,7 +1046,8 @@
         "Buts attendus : 3,4 pour Vancouver Canucks, 3,9 pour San Jose Sharks.",
         "Total attendu ≈ 7,5 buts pour une ligne à 6,5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-19T15:35:56.934Z"
     },
     {
       "id": "nhl_a4a55417717b7089683e992491c27877-H",
@@ -1056,7 +1070,7 @@
       },
       "market": "H",
       "label": "Victoire Florida Panthers",
-      "odd": 1.41,
+      "odd": 1.4,
       "oddOpen": 1.41,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1069,12 +1083,14 @@
         "Calgary Flames (14-18-4, 7-10-3 à l'extérieur) : 2,2 buts marqués, 3,3 encaissés ; 10 derniers : 3-5-2."
       ],
       "status": "pending",
-      "adjusted": 0.853
+      "adjusted": 0.853,
+      "oddUpdatedAt": "2026-12-19T15:35:56.934Z"
     }
   ],
   "counts": {
     "europe": 17,
     "nuit": 9
   },
-  "updatedAt": "2026-12-19T07:14:15.830Z"
+  "updatedAt": "2026-12-19T15:35:57.072Z",
+  "oddsUpdatedAt": "2026-12-19T15:35:57.071Z"
 }
