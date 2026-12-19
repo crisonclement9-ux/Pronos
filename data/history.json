@@ -1931,9 +1931,10 @@
         "Villarreal (8e) : 5 victoires sur ses 5 derniers matchs.",
         "Osasuna (12e) : 2 victoires sur ses 5 derniers matchs ; Villarreal a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 0.999,
-      "oddUpdatedAt": "2026-12-19T15:35:56.982Z"
+      "oddUpdatedAt": "2026-12-19T15:35:56.982Z",
+      "score": "1-3"
     },
     {
       "type": "safe",
@@ -1967,9 +1968,10 @@
         "Milan (3e) : 4 victoires sur ses 5 derniers matchs.",
         "Como 1907 (5e) : 3 victoires sur ses 5 derniers matchs ; Milan a gagné 3 des 4 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 0.999,
-      "oddUpdatedAt": "2026-12-19T15:35:57.026Z"
+      "oddUpdatedAt": "2026-12-19T15:35:57.026Z",
+      "score": "1-1"
     },
     {
       "type": "safe",
@@ -2003,18 +2005,19 @@
         "Espanyol (13e) : 1 victoire sur ses 5 derniers matchs.",
         "Valencia (15e) : 2 victoires sur ses 5 derniers matchs ; Espanyol a gagné 0 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 0.999
+      "status": "won",
+      "adjusted": 0.999,
+      "score": "0-2"
     }
   ],
   "stats": {
     "safe": {
-      "total": 37,
-      "won": 24,
+      "total": 40,
+      "won": 27,
       "lost": 13,
-      "rate": 0.649,
-      "profit": -3.49,
-      "roi": -0.094
+      "rate": 0.675,
+      "profit": -2.24,
+      "roi": -0.056
     },
     "grosse": {
       "total": 16,
@@ -2025,18 +2028,18 @@
       "roi": -0.5
     },
     "combo": {
-      "total": 40,
-      "won": 11,
-      "lost": 29,
-      "rate": 0.275,
-      "profit": -4.49,
-      "roi": -0.112
+      "total": 44,
+      "won": 12,
+      "lost": 32,
+      "rate": 0.273,
+      "profit": -6.29,
+      "roi": -0.143
     },
     "all": {
-      "profit": -15.98
+      "profit": -16.53
     }
   },
-  "updatedAt": "2026-12-19T15:35:57.072Z",
+  "updatedAt": "2026-12-19T23:11:40.247Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -7761,9 +7764,10 @@
             "Milan (3e) : 4 victoires sur ses 5 derniers matchs.",
             "Como 1907 (5e) : 3 victoires sur ses 5 derniers matchs ; Milan a gagné 3 des 4 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.999,
-          "oddUpdatedAt": "2026-12-19T15:35:57.026Z"
+          "oddUpdatedAt": "2026-12-19T15:35:57.026Z",
+          "score": "1-1"
         },
         {
           "id": "564791-X2",
@@ -7797,14 +7801,15 @@
             "Espanyol (13e) : 1 victoire sur ses 5 derniers matchs.",
             "Valencia (15e) : 2 victoires sur ses 5 derniers matchs ; Espanyol a gagné 0 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 0.999
+          "status": "won",
+          "adjusted": 0.999,
+          "score": "0-2"
         }
       ],
       "odd": 2.2,
       "oddOpen": 2.12,
       "prob": 0.435,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-19-moyen",
@@ -7848,7 +7853,8 @@
             "Man City encaisse 1,6 et Hull City 0,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 2,7 buts."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "2-1"
         },
         {
           "id": "565896-1",
@@ -7882,8 +7888,9 @@
             "Leverkusen (3e) : 5 victoires sur ses 5 derniers matchs.",
             "Frankfurt (6e) : 2 victoires sur ses 5 derniers matchs ; Leverkusen a gagné 5 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 0.853
+          "status": "won",
+          "adjusted": 0.853,
+          "score": "4-1"
         },
         {
           "id": "558481-O25",
@@ -8037,8 +8044,9 @@
             "RB Leipzig encaisse 2,2 et Dortmund 1,2 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,3 buts ; 2/5 face-à-face à 2 buts ou moins."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-19T15:35:57.071Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-19T15:35:57.071Z",
+          "score": "2-0"
         },
         {
           "id": "565895-1",
@@ -8072,14 +8080,15 @@
             "Elversberg (8e) : 2 victoires sur ses 5 derniers matchs.",
             "HSV (14e) : 2 victoires sur ses 5 derniers matchs ; pas de face-à-face récent."
           ],
-          "status": "pending",
-          "adjusted": 0.853
+          "status": "lost",
+          "adjusted": 0.853,
+          "score": "1-1"
         }
       ],
       "odd": 7.94,
       "oddOpen": 7.13,
       "prob": 0.093,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-19-nuit-moyen",
@@ -8162,8 +8171,9 @@
             "Buts attendus : 3,8 pour Florida Panthers, 2,5 pour Calgary Flames.",
             "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-19T15:35:56.935Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-19T15:35:56.935Z",
+          "score": "4-1"
         },
         {
           "id": "nhl_8cd25497e7db938f5eb7557c5a4bcb10-OV",
@@ -8206,7 +8216,7 @@
       "odd": 3.69,
       "oddOpen": 3.72,
       "prob": 0.185,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-19-nuit-risque",
@@ -8252,8 +8262,9 @@
             "Buts attendus : 3,5 pour New Jersey Devils, 2,6 pour Boston Bruins.",
             "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-19T15:35:56.935Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-19T15:35:56.935Z",
+          "score": "5-2"
         },
         {
           "id": "nhl_8b5e0f0f038018d3a7fa55c2e4ec1227-OV",
@@ -8370,7 +8381,7 @@
       "odd": 7.38,
       "oddOpen": 7.07,
       "prob": 0.08,
-      "status": "pending"
+      "status": "lost"
     }
   ]
 }
