@@ -2064,7 +2064,7 @@
       },
       "market": "1X",
       "label": "Schalke ou nul",
-      "odd": 1.29,
+      "odd": 1.38,
       "oddOpen": 1.29,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -2077,7 +2077,8 @@
         "M'gladbach (18e) : 0 victoire sur ses 5 derniers matchs ; Schalke a gagné 1 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.024
+      "adjusted": 1.024,
+      "oddUpdatedAt": "2026-12-20T15:40:13.948Z"
     },
     {
       "type": "safe",
@@ -2099,7 +2100,7 @@
       },
       "market": "X2",
       "label": "Nul ou Levante",
-      "odd": 1.45,
+      "odd": 1.56,
       "oddOpen": 1.45,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -2112,7 +2113,8 @@
         "Getafe (18e) : 0 victoire sur ses 5 derniers matchs ; Levante a gagné 1 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.024
+      "adjusted": 1.024,
+      "oddUpdatedAt": "2026-12-20T15:40:14.209Z"
     },
     {
       "type": "safe",
@@ -2134,7 +2136,7 @@
       },
       "market": "1X",
       "label": "Atalanta ou nul",
-      "odd": 1.38,
+      "odd": 1.43,
       "oddOpen": 1.38,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -2147,7 +2149,8 @@
         "Napoli (10e) : 1 victoire sur ses 5 derniers matchs ; Atalanta a gagné 3 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.024
+      "adjusted": 1.024,
+      "oddUpdatedAt": "2026-12-20T15:40:14.461Z"
     },
     {
       "type": "safe",
@@ -2249,7 +2252,7 @@
       "profit": -14
     }
   },
-  "updatedAt": "2026-12-20T07:18:12.334Z",
+  "updatedAt": "2026-12-20T15:40:14.710Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -8710,7 +8713,7 @@
           },
           "market": "X2",
           "label": "Nul ou Levante",
-          "odd": 1.45,
+          "odd": 1.56,
           "oddOpen": 1.45,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -8723,7 +8726,8 @@
             "Getafe (18e) : 0 victoire sur ses 5 derniers matchs ; Levante a gagné 1 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 1.024
+          "adjusted": 1.024,
+          "oddUpdatedAt": "2026-12-20T15:40:14.209Z"
         },
         {
           "id": "558483-1X",
@@ -8745,7 +8749,7 @@
           },
           "market": "1X",
           "label": "Atalanta ou nul",
-          "odd": 1.38,
+          "odd": 1.43,
           "oddOpen": 1.38,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -8758,7 +8762,8 @@
             "Napoli (10e) : 1 victoire sur ses 5 derniers matchs ; Atalanta a gagné 3 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 1.024
+          "adjusted": 1.024,
+          "oddUpdatedAt": "2026-12-20T15:40:14.461Z"
         },
         {
           "id": "564796-U35",
@@ -8780,7 +8785,7 @@
           },
           "market": "U35",
           "label": "Moins de 3,5 buts",
-          "odd": 1.75,
+          "odd": 1.8,
           "oddOpen": 1.75,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -8792,10 +8797,11 @@
             "Deportivo encaisse 2,0 et Real Madrid 1,0 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-20T15:40:14.209Z"
         }
       ],
-      "odd": 3.5,
+      "odd": 4.02,
       "oddOpen": 3.5,
       "prob": 0.264,
       "status": "pending"
@@ -8935,7 +8941,7 @@
           },
           "market": "U35",
           "label": "Moins de 3,5 buts",
-          "odd": 1.63,
+          "odd": 1.67,
           "oddOpen": 1.63,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -8947,10 +8953,11 @@
             "Union Berlin encaisse 2,6 et Hoffenheim 1,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts ; 1/5 face-à-face à 2 buts ou moins."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-20T15:40:13.948Z"
         }
       ],
-      "odd": 7.08,
+      "odd": 7.25,
       "oddOpen": 7.08,
       "prob": 0.118,
       "status": "pending"
@@ -8987,7 +8994,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.55,
+          "odd": 1.53,
           "oddOpen": 1.55,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -8999,7 +9006,8 @@
             "Buts attendus : 4,2 pour Colorado Avalanche, 3,0 pour Seattle Kraken.",
             "Total attendu ≈ 7,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-20T15:40:13.831Z"
         },
         {
           "id": "nhl_6650f0bc8c57e120c289e4433797c569-OV",
@@ -9071,10 +9079,11 @@
             "Buts attendus : 3,0 pour Winnipeg Jets, 3,0 pour Dallas Stars.",
             "Total attendu ≈ 6,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-20T15:40:13.832Z"
         }
       ],
-      "odd": 3.8,
+      "odd": 3.75,
       "oddOpen": 3.8,
       "prob": 0.166,
       "status": "pending"
