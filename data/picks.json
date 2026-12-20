@@ -35,8 +35,9 @@
         "Sunderland (17e) : 1 victoire sur ses 5 derniers matchs.",
         "Crystal Palace (20e) : 1 victoire sur ses 5 derniers matchs ; Sunderland a gagné 1 des 2 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 1.024
+      "status": "won",
+      "adjusted": 1.024,
+      "score": "2-2"
     },
     {
       "id": "565893-1X",
@@ -70,9 +71,10 @@
         "Schalke (16e) : 1 victoire sur ses 5 derniers matchs.",
         "M'gladbach (18e) : 0 victoire sur ses 5 derniers matchs ; Schalke a gagné 1 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 1.024,
-      "oddUpdatedAt": "2026-12-20T15:40:13.948Z"
+      "oddUpdatedAt": "2026-12-20T15:40:13.948Z",
+      "score": "2-1"
     },
     {
       "id": "564789-X2",
@@ -106,9 +108,10 @@
         "Levante (17e) : 0 victoire sur ses 5 derniers matchs.",
         "Getafe (18e) : 0 victoire sur ses 5 derniers matchs ; Levante a gagné 1 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "lost",
       "adjusted": 1.024,
-      "oddUpdatedAt": "2026-12-20T15:40:14.209Z"
+      "oddUpdatedAt": "2026-12-20T15:40:14.209Z",
+      "score": "1-0"
     },
     {
       "id": "558483-1X",
@@ -178,8 +181,9 @@
         "Monza (14e) : 3 victoires sur ses 5 derniers matchs.",
         "Venezia FC (18e) : 2 victoires sur ses 5 derniers matchs ; Monza a gagné 0 des 2 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 1.024
+      "status": "won",
+      "adjusted": 1.024,
+      "score": "1-2"
     }
   ],
   "grosse": [
@@ -215,8 +219,9 @@
         "Bologna (8e) : 2 victoires sur ses 5 derniers matchs.",
         "Fiorentina (17e) : 1 victoire sur ses 5 derniers matchs ; Bologna a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 0.853
+      "status": "won",
+      "adjusted": 0.853,
+      "score": "1-3"
     }
   ],
   "combos": [
@@ -262,8 +267,9 @@
             "Sunderland (17e) : 1 victoire sur ses 5 derniers matchs.",
             "Crystal Palace (20e) : 1 victoire sur ses 5 derniers matchs ; Sunderland a gagné 1 des 2 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 1.024
+          "status": "won",
+          "adjusted": 1.024,
+          "score": "2-2"
         },
         {
           "id": "558484-X2",
@@ -297,14 +303,15 @@
             "Bologna (8e) : 2 victoires sur ses 5 derniers matchs.",
             "Fiorentina (17e) : 1 victoire sur ses 5 derniers matchs ; Bologna a gagné 2 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 1.024
+          "status": "won",
+          "adjusted": 1.024,
+          "score": "1-3"
         }
       ],
       "odd": 2.07,
       "oddOpen": 2.07,
       "prob": 0.475,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-20-moyen",
@@ -348,9 +355,10 @@
             "Levante (17e) : 0 victoire sur ses 5 derniers matchs.",
             "Getafe (18e) : 0 victoire sur ses 5 derniers matchs ; Levante a gagné 1 des 5 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 1.024,
-          "oddUpdatedAt": "2026-12-20T15:40:14.209Z"
+          "oddUpdatedAt": "2026-12-20T15:40:14.209Z",
+          "score": "1-0"
         },
         {
           "id": "558483-1X",
@@ -420,14 +428,15 @@
             "Deportivo encaisse 2,0 et Real Madrid 1,0 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-20T15:40:14.209Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-20T15:40:14.209Z",
+          "score": "0-3"
         }
       ],
       "odd": 4.02,
       "oddOpen": 3.5,
       "prob": 0.264,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-20-risque",
@@ -471,8 +480,9 @@
             "Monza (14e) : 3 victoires sur ses 5 derniers matchs.",
             "Venezia FC (18e) : 2 victoires sur ses 5 derniers matchs ; Monza a gagné 0 des 2 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 1.024
+          "status": "won",
+          "adjusted": 1.024,
+          "score": "1-2"
         },
         {
           "id": "565897-1",
@@ -506,8 +516,9 @@
             "Freiburg (4e) : 3 victoires sur ses 5 derniers matchs.",
             "Stuttgart (11e) : 1 victoire sur ses 5 derniers matchs ; Freiburg a gagné 2 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 0.853
+          "status": "won",
+          "adjusted": 0.853,
+          "score": "2-1"
         },
         {
           "id": "560694-X2",
@@ -541,8 +552,9 @@
             "Everton (13e) : 0 victoire sur ses 5 derniers matchs.",
             "Nottingham (15e) : 1 victoire sur ses 5 derniers matchs ; Everton a gagné 4 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 1.024
+          "status": "lost",
+          "adjusted": 1.024,
+          "score": "2-1"
         },
         {
           "id": "565900-U35",
@@ -576,14 +588,15 @@
             "Union Berlin encaisse 2,6 et Hoffenheim 1,6 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts ; 1/5 face-à-face à 2 buts ou moins."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-20T15:40:13.948Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-20T15:40:13.948Z",
+          "score": "1-5"
         }
       ],
       "odd": 7.25,
       "oddOpen": 7.08,
       "prob": 0.118,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-20-nuit-moyen",
@@ -666,7 +679,8 @@
             "Buts attendus : 2,6 pour Chicago Blackhawks, 3,4 pour Ottawa Senators.",
             "Total attendu ≈ 6,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "2-5"
         },
         {
           "id": "nhl_637f2797c6ca6469791faa1ab511cbee-OV",
@@ -745,8 +759,9 @@
         "Freiburg (4e) : 3 victoires sur ses 5 derniers matchs.",
         "Stuttgart (11e) : 1 victoire sur ses 5 derniers matchs ; Freiburg a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 1.024
+      "status": "won",
+      "adjusted": 1.024,
+      "score": "2-1"
     },
     {
       "id": "558485-1X",
@@ -816,8 +831,9 @@
         "Nottingham (15e) : 1 victoire sur ses 5 derniers matchs.",
         "Everton (13e) : 0 victoire sur ses 5 derniers matchs ; Nottingham a gagné 1 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 1.024
+      "status": "won",
+      "adjusted": 1.024,
+      "score": "2-1"
     },
     {
       "id": "560693-1",
@@ -956,8 +972,9 @@
         "Union Berlin encaisse 2,6 et Hoffenheim 1,6 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,1 buts ; 1/5 face-à-face à 2 buts ou moins."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-20T15:40:13.948Z"
+      "status": "lost",
+      "oddUpdatedAt": "2026-12-20T15:40:13.948Z",
+      "score": "1-5"
     },
     {
       "id": "564796-U35",
@@ -991,8 +1008,9 @@
         "Deportivo encaisse 2,0 et Real Madrid 1,0 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,1 buts."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-20T15:40:14.209Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-20T15:40:14.209Z",
+      "score": "0-3"
     },
     {
       "id": "nhl_7aa1b5aba0bb154f10d794755bfea518-H",
@@ -1064,14 +1082,15 @@
         "Ottawa Senators (22-10-5, 10-6-1 à l'extérieur) : 3,1 buts marqués, 2,6 encaissés ; 10 derniers : 5-3-2.",
         "Chicago Blackhawks (13-20-2, 8-8-1 à domicile) : 2,6 buts marqués, 3,4 encaissés ; 10 derniers : 4-6-0."
       ],
-      "status": "pending",
-      "adjusted": 0.853
+      "status": "won",
+      "adjusted": 0.853,
+      "score": "2-5"
     }
   ],
   "counts": {
     "europe": 17,
     "nuit": 9
   },
-  "updatedAt": "2026-12-20T15:40:14.710Z",
+  "updatedAt": "2026-12-20T23:22:08.745Z",
   "oddsUpdatedAt": "2026-12-20T15:40:14.710Z"
 }
