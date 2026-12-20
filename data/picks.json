@@ -318,14 +318,15 @@
             "Roma marque 1,4 et Juventus 2,2 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts ; 2/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-19T15:35:57.026Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-19T15:35:57.026Z",
+          "score": "0-3"
         }
       ],
       "odd": 3.53,
       "oddOpen": 3.53,
       "prob": 0.22,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-19-risque",
@@ -987,8 +988,9 @@
         "Roma marque 1,4 et Juventus 2,2 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,1 buts ; 2/5 face-à-face à 3 buts ou plus."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-19T15:35:57.026Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-19T15:35:57.026Z",
+      "score": "0-3"
     },
     {
       "id": "564797-1",
@@ -1105,6 +1107,6 @@
     "europe": 17,
     "nuit": 9
   },
-  "updatedAt": "2026-12-19T23:11:40.246Z",
+  "updatedAt": "2026-12-20T00:11:04.772Z",
   "oddsUpdatedAt": "2026-12-19T15:35:57.071Z"
 }
