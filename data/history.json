@@ -2151,9 +2151,10 @@
         "Atalanta (9e) : 3 victoires sur ses 5 derniers matchs.",
         "Napoli (10e) : 1 victoire sur ses 5 derniers matchs ; Atalanta a gagné 3 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 1.024,
-      "oddUpdatedAt": "2026-12-20T15:40:14.461Z"
+      "oddUpdatedAt": "2026-12-20T15:40:14.461Z",
+      "score": "2-2"
     },
     {
       "type": "safe",
@@ -2230,12 +2231,12 @@
   ],
   "stats": {
     "safe": {
-      "total": 44,
-      "won": 30,
+      "total": 45,
+      "won": 31,
       "lost": 14,
-      "rate": 0.682,
-      "profit": -2.08,
-      "roi": -0.047
+      "rate": 0.689,
+      "profit": -1.65,
+      "roi": -0.037
     },
     "grosse": {
       "total": 17,
@@ -2254,10 +2255,10 @@
       "roi": -0.098
     },
     "all": {
-      "profit": -12.57
+      "profit": -12.14
     }
   },
-  "updatedAt": "2026-12-20T23:22:08.746Z",
+  "updatedAt": "2026-12-21T00:33:49.407Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",

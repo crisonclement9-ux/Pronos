@@ -145,9 +145,10 @@
         "Atalanta (9e) : 3 victoires sur ses 5 derniers matchs.",
         "Napoli (10e) : 1 victoire sur ses 5 derniers matchs ; Atalanta a gagné 3 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 1.024,
-      "oddUpdatedAt": "2026-12-20T15:40:14.461Z"
+      "oddUpdatedAt": "2026-12-20T15:40:14.461Z",
+      "score": "2-2"
     },
     {
       "id": "558488-X2",
@@ -1091,6 +1092,6 @@
     "europe": 17,
     "nuit": 9
   },
-  "updatedAt": "2026-12-20T23:22:08.745Z",
+  "updatedAt": "2026-12-21T00:33:49.406Z",
   "oddsUpdatedAt": "2026-12-20T15:40:14.710Z"
 }
