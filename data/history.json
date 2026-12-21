@@ -2258,7 +2258,7 @@
       "profit": -9.39
     }
   },
-  "updatedAt": "2026-12-21T15:51:22.843Z",
+  "updatedAt": "2026-12-21T23:17:34.135Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -9185,9 +9185,10 @@
             "Washington Capitals (18-15-0, 9-6-0 à l'extérieur) : 3,7 buts marqués, 3,0 encaissés ; 10 derniers : 7-3-0.",
             "Toronto Maple Leafs (12-19-6, 6-13-2 à domicile) : 2,4 buts marqués, 3,4 encaissés ; 10 derniers : 2-5-3."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.877,
-          "oddUpdatedAt": "2026-12-21T15:51:22.764Z"
+          "oddUpdatedAt": "2026-12-21T15:51:22.764Z",
+          "score": "0-3"
         },
         {
           "id": "nhl_a4acec2883d676fc6147a7c30b805a95-A",
