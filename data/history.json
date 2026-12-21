@@ -2247,18 +2247,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 48,
-      "won": 14,
+      "total": 49,
+      "won": 15,
       "lost": 34,
-      "rate": 0.292,
-      "profit": -4.69,
-      "roi": -0.098
+      "rate": 0.306,
+      "profit": -1.94,
+      "roi": -0.04
     },
     "all": {
-      "profit": -12.14
+      "profit": -9.39
     }
   },
-  "updatedAt": "2026-12-21T00:33:49.407Z",
+  "updatedAt": "2026-12-21T06:11:04.000Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -9020,8 +9020,9 @@
             "Buts attendus : 4,2 pour Colorado Avalanche, 3,0 pour Seattle Kraken.",
             "Total attendu ≈ 7,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-20T15:40:13.831Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-20T15:40:13.831Z",
+          "score": "5-4"
         },
         {
           "id": "nhl_6650f0bc8c57e120c289e4433797c569-OV",
@@ -9094,13 +9095,138 @@
             "Buts attendus : 3,0 pour Winnipeg Jets, 3,0 pour Dallas Stars.",
             "Total attendu ≈ 6,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-20T15:40:13.832Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-20T15:40:13.832Z",
+          "score": "3-5"
         }
       ],
       "odd": 3.75,
       "oddOpen": 3.8,
       "prob": 0.166,
+      "status": "won"
+    },
+    {
+      "id": "combo-2026-12-21-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-21",
+      "kickoff": "2026-12-21T19:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_257f833b542bd4b78849f950d094b363-A",
+          "type": "leg",
+          "matchId": "nhl_257f833b542bd4b78849f950d094b363",
+          "sport": "nhl",
+          "date": "2026-12-21",
+          "kickoff": "2026-12-22T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Vancouver Canucks",
+            "fullName": "Vancouver Canucks",
+            "crest": null
+          },
+          "away": {
+            "name": "Utah Mammoth",
+            "fullName": "Utah Mammoth",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Utah Mammoth",
+          "odd": 1.34,
+          "oddOpen": 1.34,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.599,
+          "pModel": 0.681,
+          "value": -0.198,
+          "confidence": 1,
+          "analysis": [
+            "Utah Mammoth (20-13-5, 10-10-2 à l'extérieur) : 3,3 buts marqués, 3,7 encaissés ; 10 derniers : 6-2-2.",
+            "Vancouver Canucks (7-29-2, 2-15-0 à domicile) : 2,6 buts marqués, 4,5 encaissés ; 10 derniers : 1-8-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.877
+        },
+        {
+          "id": "nhl_1aead05b4c098ea15084c4a9e2fd2ba0-A",
+          "type": "leg",
+          "matchId": "nhl_1aead05b4c098ea15084c4a9e2fd2ba0",
+          "sport": "nhl",
+          "date": "2026-12-21",
+          "kickoff": "2026-12-21T19:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Toronto Maple Leafs",
+            "fullName": "Toronto Maple Leafs",
+            "crest": null
+          },
+          "away": {
+            "name": "Washington Capitals",
+            "fullName": "Washington Capitals",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Washington Capitals",
+          "odd": 1.65,
+          "oddOpen": 1.65,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.539,
+          "pModel": 0.674,
+          "value": -0.11,
+          "confidence": 1,
+          "analysis": [
+            "Washington Capitals (18-15-0, 9-6-0 à l'extérieur) : 3,7 buts marqués, 3,0 encaissés ; 10 derniers : 7-3-0.",
+            "Toronto Maple Leafs (12-19-6, 6-13-2 à domicile) : 2,4 buts marqués, 3,4 encaissés ; 10 derniers : 2-5-3."
+          ],
+          "status": "pending",
+          "adjusted": 0.877
+        },
+        {
+          "id": "nhl_a4acec2883d676fc6147a7c30b805a95-A",
+          "type": "leg",
+          "matchId": "nhl_a4acec2883d676fc6147a7c30b805a95",
+          "sport": "nhl",
+          "date": "2026-12-21",
+          "kickoff": "2026-12-22T03:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Vegas Golden Knights",
+            "fullName": "Vegas Golden Knights",
+            "crest": null
+          },
+          "away": {
+            "name": "Carolina Hurricanes",
+            "fullName": "Carolina Hurricanes",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Carolina Hurricanes",
+          "odd": 1.6,
+          "oddOpen": 1.6,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.523,
+          "pModel": 0.618,
+          "value": -0.163,
+          "confidence": 1,
+          "analysis": [
+            "Carolina Hurricanes (27-5-3, 14-3-1 à l'extérieur) : 4,1 buts marqués, 2,2 encaissés ; 10 derniers : 8-2-0.",
+            "Vegas Golden Knights (19-8-9, 10-4-5 à domicile) : 3,7 buts marqués, 3,1 encaissés ; 10 derniers : 4-2-4."
+          ],
+          "status": "pending",
+          "adjusted": 0.877
+        }
+      ],
+      "odd": 3.54,
+      "oddOpen": 3.54,
+      "prob": 0.169,
       "status": "pending"
     }
   ]
