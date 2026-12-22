@@ -2258,7 +2258,7 @@
       "profit": -10.39
     }
   },
-  "updatedAt": "2026-12-22T07:33:15.056Z",
+  "updatedAt": "2026-12-22T15:50:47.163Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -9278,7 +9278,8 @@
             "Calgary Flames (14-19-4, 7-11-3 à l'extérieur) : 2,1 buts marqués, 3,3 encaissés ; 10 derniers : 3-5-2."
           ],
           "status": "pending",
-          "adjusted": 0.877
+          "adjusted": 0.877,
+          "oddUpdatedAt": "2026-12-22T15:50:47.161Z"
         },
         {
           "id": "nhl_9fb25b074fb99a8d35adca47db348e82-OV",
@@ -9314,7 +9315,8 @@
             "Buts attendus : 3,4 pour Minnesota Wild, 2,7 pour Los Angeles Kings.",
             "Total attendu ≈ 6,3 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-22T15:50:47.162Z"
         },
         {
           "id": "nhl_1a16a5553f43a8db58b0709871d52d6b-OV",
@@ -9338,7 +9340,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.67,
+          "odd": 1.68,
           "oddOpen": 1.67,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -9350,10 +9352,11 @@
             "Buts attendus : 3,2 pour New York Rangers, 3,9 pour New Jersey Devils.",
             "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-22T15:50:47.162Z"
         }
       ],
-      "odd": 3.58,
+      "odd": 3.6,
       "oddOpen": 3.58,
       "prob": 0.177,
       "status": "pending"
