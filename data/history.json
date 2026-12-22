@@ -2247,18 +2247,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 49,
+      "total": 50,
       "won": 15,
-      "lost": 34,
-      "rate": 0.306,
-      "profit": -1.94,
-      "roi": -0.04
+      "lost": 35,
+      "rate": 0.3,
+      "profit": -2.94,
+      "roi": -0.059
     },
     "all": {
-      "profit": -9.39
+      "profit": -10.39
     }
   },
-  "updatedAt": "2026-12-22T00:22:45.592Z",
+  "updatedAt": "2026-12-22T05:58:47.899Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -9148,9 +9148,10 @@
             "Utah Mammoth (20-13-5, 10-10-2 à l'extérieur) : 3,3 buts marqués, 3,7 encaissés ; 10 derniers : 6-2-2.",
             "Vancouver Canucks (7-29-2, 2-15-0 à domicile) : 2,6 buts marqués, 4,5 encaissés ; 10 derniers : 1-8-1."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 0.877,
-          "oddUpdatedAt": "2026-12-21T15:51:22.763Z"
+          "oddUpdatedAt": "2026-12-21T15:51:22.763Z",
+          "score": "5-1"
         },
         {
           "id": "nhl_1aead05b4c098ea15084c4a9e2fd2ba0-A",
@@ -9231,6 +9232,130 @@
       "odd": 3.48,
       "oddOpen": 3.54,
       "prob": 0.169,
+      "status": "lost"
+    },
+    {
+      "id": "combo-2026-12-22-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-22",
+      "kickoff": "2026-12-23T00:07:00Z",
+      "legs": [
+        {
+          "id": "nhl_e9ce4a9543be82d7b4c60684864c9133-H",
+          "type": "leg",
+          "matchId": "nhl_e9ce4a9543be82d7b4c60684864c9133",
+          "sport": "nhl",
+          "date": "2026-12-22",
+          "kickoff": "2026-12-23T01:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Dallas Stars",
+            "fullName": "Dallas Stars",
+            "crest": null
+          },
+          "away": {
+            "name": "Calgary Flames",
+            "fullName": "Calgary Flames",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Dallas Stars",
+          "odd": 1.42,
+          "oddOpen": 1.42,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.569,
+          "pModel": 0.651,
+          "value": -0.192,
+          "confidence": 1,
+          "analysis": [
+            "Dallas Stars (21-12-2, 12-7-0 à domicile) : 3,0 buts marqués, 2,7 encaissés ; 10 derniers : 6-4-0.",
+            "Calgary Flames (14-19-4, 7-11-3 à l'extérieur) : 2,1 buts marqués, 3,3 encaissés ; 10 derniers : 3-5-2."
+          ],
+          "status": "pending",
+          "adjusted": 0.877
+        },
+        {
+          "id": "nhl_9fb25b074fb99a8d35adca47db348e82-OV",
+          "type": "leg",
+          "matchId": "nhl_9fb25b074fb99a8d35adca47db348e82",
+          "sport": "nhl",
+          "date": "2026-12-22",
+          "kickoff": "2026-12-23T01:08:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Minnesota Wild",
+            "fullName": "Minnesota Wild",
+            "crest": null
+          },
+          "away": {
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.561,
+          "pModel": 0.575,
+          "value": -0.153,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,4 pour Minnesota Wild, 2,7 pour Los Angeles Kings.",
+            "Total attendu ≈ 6,3 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_1a16a5553f43a8db58b0709871d52d6b-OV",
+          "type": "leg",
+          "matchId": "nhl_1a16a5553f43a8db58b0709871d52d6b",
+          "sport": "nhl",
+          "date": "2026-12-22",
+          "kickoff": "2026-12-23T00:07:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "New York Rangers",
+            "fullName": "New York Rangers",
+            "crest": null
+          },
+          "away": {
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.67,
+          "oddOpen": 1.67,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.555,
+          "pModel": 0.613,
+          "value": -0.073,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,2 pour New York Rangers, 3,9 pour New Jersey Devils.",
+            "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 3.58,
+      "oddOpen": 3.58,
+      "prob": 0.177,
       "status": "pending"
     }
   ]
