@@ -2247,18 +2247,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 50,
+      "total": 51,
       "won": 15,
-      "lost": 35,
-      "rate": 0.3,
-      "profit": -2.94,
-      "roi": -0.059
+      "lost": 36,
+      "rate": 0.294,
+      "profit": -3.94,
+      "roi": -0.077
     },
     "all": {
-      "profit": -10.39
+      "profit": -11.39
     }
   },
-  "updatedAt": "2026-12-23T00:20:12.875Z",
+  "updatedAt": "2026-12-23T05:58:27.450Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -9277,9 +9277,10 @@
             "Dallas Stars (21-12-2, 12-7-0 à domicile) : 3,0 buts marqués, 2,7 encaissés ; 10 derniers : 6-4-0.",
             "Calgary Flames (14-19-4, 7-11-3 à l'extérieur) : 2,1 buts marqués, 3,3 encaissés ; 10 derniers : 3-5-2."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.877,
-          "oddUpdatedAt": "2026-12-22T15:50:47.161Z"
+          "oddUpdatedAt": "2026-12-22T15:50:47.161Z",
+          "score": "5-2"
         },
         {
           "id": "nhl_9fb25b074fb99a8d35adca47db348e82-OV",
@@ -9315,8 +9316,9 @@
             "Buts attendus : 3,4 pour Minnesota Wild, 2,7 pour Los Angeles Kings.",
             "Total attendu ≈ 6,3 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-22T15:50:47.162Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-22T15:50:47.162Z",
+          "score": "3-9"
         },
         {
           "id": "nhl_1a16a5553f43a8db58b0709871d52d6b-OV",
@@ -9352,14 +9354,15 @@
             "Buts attendus : 3,2 pour New York Rangers, 3,9 pour New Jersey Devils.",
             "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-22T15:50:47.162Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-22T15:50:47.162Z",
+          "score": "3-2"
         }
       ],
       "odd": 3.6,
       "oddOpen": 3.58,
       "prob": 0.177,
-      "status": "pending"
+      "status": "lost"
     }
   ]
 }
