@@ -192,7 +192,7 @@
           },
           "market": "U35",
           "label": "Moins de 3,5 buts",
-          "odd": 1.59,
+          "odd": 1.6,
           "oddOpen": 1.59,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -204,7 +204,8 @@
             "Hull City encaisse 1,0 et Liverpool 1,4 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 2,1 buts."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.747Z"
         },
         {
           "id": "560711-O25",
@@ -260,7 +261,7 @@
           },
           "market": "1X",
           "label": "Newcastle ou nul",
-          "odd": 1.72,
+          "odd": 1.71,
           "oddOpen": 1.72,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -273,7 +274,8 @@
             "Man City (2e) : 2 victoires sur ses 5 derniers matchs ; Newcastle a gagné 1 des 3 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 1.03
+          "adjusted": 1.03,
+          "oddUpdatedAt": "2026-12-26T15:36:55.747Z"
         }
       ],
       "odd": 4.02,
@@ -325,7 +327,8 @@
             "Buts attendus : 3,8 pour Florida Panthers, 3,1 pour Tampa Bay Lightning.",
             "Total attendu ≈ 7,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.660Z"
         },
         {
           "id": "nhl_62a4b244f1e462dd282a30f5a2bf255d-OV",
@@ -361,7 +364,8 @@
             "Buts attendus : 3,3 pour Nashville Predators, 2,7 pour Detroit Red Wings.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.661Z"
         },
         {
           "id": "nhl_70b95f3850ff4ba8618fb4864097e523-OV",
@@ -397,7 +401,8 @@
             "Buts attendus : 3,2 pour Buffalo Sabres, 3,7 pour New Jersey Devils.",
             "Total attendu ≈ 7,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.661Z"
         }
       ],
       "odd": 3.77,
@@ -437,7 +442,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.65,
+          "odd": 1.67,
           "oddOpen": 1.65,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -449,7 +454,8 @@
             "Buts attendus : 3,7 pour Calgary Flames, 3,1 pour Vancouver Canucks.",
             "Total attendu ≈ 6,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.661Z"
         },
         {
           "id": "nhl_5f1cdbe314b89155d9de7d41a4d30e41-UN",
@@ -485,7 +491,8 @@
             "Buts attendus : 3,1 pour San Jose Sharks, 3,0 pour Vegas Golden Knights.",
             "Total attendu ≈ 6,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.661Z"
         },
         {
           "id": "nhl_93c0f4b947b1a354841affcf8e99b8ae-UN",
@@ -521,7 +528,8 @@
             "Buts attendus : 3,0 pour Boston Bruins, 3,3 pour New York Islanders.",
             "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.661Z"
         },
         {
           "id": "nhl_f691318dc906e602eb3d1a9e565f7923-UN",
@@ -557,10 +565,11 @@
             "Buts attendus : 3,7 pour Carolina Hurricanes, 2,5 pour Pittsburgh Penguins.",
             "Total attendu ≈ 6,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.662Z"
         }
       ],
-      "odd": 7.09,
+      "odd": 7.17,
       "oddOpen": 7.09,
       "prob": 0.075,
       "status": "pending"
@@ -609,7 +618,8 @@
             "Buts attendus : 3,8 pour Florida Panthers, 3,1 pour Tampa Bay Lightning.",
             "Total attendu ≈ 7,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.662Z"
         },
         {
           "id": "nhl_93c0f4b947b1a354841affcf8e99b8ae-UN",
@@ -645,7 +655,8 @@
             "Buts attendus : 3,0 pour Boston Bruins, 3,3 pour New York Islanders.",
             "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
         },
         {
           "id": "nhl_70b95f3850ff4ba8618fb4864097e523-OV",
@@ -681,7 +692,8 @@
             "Buts attendus : 3,2 pour Buffalo Sabres, 3,7 pour New Jersey Devils.",
             "Total attendu ≈ 7,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
         },
         {
           "id": "nhl_62a4b244f1e462dd282a30f5a2bf255d-OV",
@@ -717,7 +729,8 @@
             "Buts attendus : 3,3 pour Nashville Predators, 2,7 pour Detroit Red Wings.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
         },
         {
           "id": "nhl_7188f7b47ab2edcafc4395f30da31e56-UN",
@@ -753,7 +766,8 @@
             "Buts attendus : 3,3 pour Minnesota Wild, 3,0 pour Winnipeg Jets.",
             "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
         },
         {
           "id": "nhl_9128196a21d38371bc9caae9e2b5c446-UN",
@@ -789,7 +803,8 @@
             "Buts attendus : 3,3 pour Montréal Canadiens, 3,1 pour Toronto Maple Leafs.",
             "Total attendu ≈ 6,6 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
         },
         {
           "id": "nhl_4c52cf54dd18d7bfcf78e8a1dcab9f3f-UN",
@@ -825,7 +840,8 @@
             "Buts attendus : 3,2 pour Washington Capitals, 3,2 pour Columbus Blue Jackets.",
             "Total attendu ≈ 6,6 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.664Z"
         },
         {
           "id": "nhl_20565efdaf22f0c9642cd9ff2475a188-OV",
@@ -849,7 +865,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.65,
+          "odd": 1.67,
           "oddOpen": 1.65,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -861,7 +877,8 @@
             "Buts attendus : 3,7 pour Calgary Flames, 3,1 pour Vancouver Canucks.",
             "Total attendu ≈ 6,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.664Z"
         },
         {
           "id": "nhl_cc30631327306a79d55eefb6e8533254-OV",
@@ -897,7 +914,8 @@
             "Buts attendus : 3,3 pour Los Angeles Kings, 3,4 pour Utah Mammoth.",
             "Total attendu ≈ 6,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.664Z"
         },
         {
           "id": "nhl_5f1cdbe314b89155d9de7d41a4d30e41-UN",
@@ -933,10 +951,11 @@
             "Buts attendus : 3,1 pour San Jose Sharks, 3,0 pour Vegas Golden Knights.",
             "Total attendu ≈ 6,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-26T15:36:55.665Z"
         }
       ],
-      "odd": 100.82,
+      "odd": 102.04,
       "oddOpen": 100.82,
       "prob": 0.0019,
       "status": "pending"
@@ -963,7 +982,7 @@
       },
       "market": "X2",
       "label": "Nul ou Man City",
-      "odd": 1.21,
+      "odd": 1.26,
       "oddOpen": 1.21,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -976,7 +995,8 @@
         "Newcastle (8e) : 4 victoires sur ses 5 derniers matchs ; Man City a gagné 2 des 3 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.03
+      "adjusted": 1.03,
+      "oddUpdatedAt": "2026-12-26T15:36:55.746Z"
     },
     {
       "id": "560710-U35",
@@ -998,7 +1018,7 @@
       },
       "market": "U35",
       "label": "Moins de 3,5 buts",
-      "odd": 1.59,
+      "odd": 1.6,
       "oddOpen": 1.59,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
@@ -1010,7 +1030,8 @@
         "Hull City encaisse 1,0 et Liverpool 1,4 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 2,1 buts."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-26T15:36:55.747Z"
     },
     {
       "id": "560711-O25",
@@ -1067,7 +1088,7 @@
       },
       "market": "H",
       "label": "Victoire Carolina Hurricanes",
-      "odd": 1.29,
+      "odd": 1.28,
       "oddOpen": 1.29,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -1080,7 +1101,8 @@
         "Pittsburgh Penguins (15-19-3, 6-10-1 à l'extérieur) : 3,0 buts marqués, 3,3 encaissés ; 10 derniers : 6-3-1."
       ],
       "status": "pending",
-      "adjusted": 0.877
+      "adjusted": 0.877,
+      "oddUpdatedAt": "2026-12-26T15:36:55.659Z"
     },
     {
       "id": "nhl_a8e5bf71e712f21d9f3973c9c69023aa-OV",
@@ -1116,7 +1138,8 @@
         "Buts attendus : 3,8 pour Florida Panthers, 3,1 pour Tampa Bay Lightning.",
         "Total attendu ≈ 7,1 buts pour une ligne à 5,5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-26T15:36:55.660Z"
     },
     {
       "id": "nhl_62a4b244f1e462dd282a30f5a2bf255d-OV",
@@ -1152,12 +1175,14 @@
         "Buts attendus : 3,3 pour Nashville Predators, 2,7 pour Detroit Red Wings.",
         "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-26T15:36:55.660Z"
     }
   ],
   "counts": {
     "europe": 7,
     "nuit": 11
   },
-  "updatedAt": "2026-12-26T07:24:08.830Z"
+  "updatedAt": "2026-12-26T15:36:55.747Z",
+  "oddsUpdatedAt": "2026-12-26T15:36:55.747Z"
 }
