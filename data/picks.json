@@ -35,8 +35,9 @@
         "Tottenham (12e) : 1 victoire sur ses 5 derniers matchs.",
         "Bournemouth (11e) : 1 victoire sur ses 5 derniers matchs ; Tottenham a gagné 1 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 1.03
+      "status": "won",
+      "adjusted": 1.03,
+      "score": "1-0"
     },
     {
       "id": "560702-1X",
@@ -70,8 +71,9 @@
         "Aston Villa (7e) : 3 victoires sur ses 5 derniers matchs.",
         "Leeds United (5e) : 3 victoires sur ses 5 derniers matchs ; Aston Villa a gagné 3 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 1.03
+      "status": "won",
+      "adjusted": 1.03,
+      "score": "2-0"
     }
   ],
   "grosse": [],
@@ -118,8 +120,9 @@
             "Leeds United (5e) : 3 victoires sur ses 5 derniers matchs.",
             "Aston Villa (7e) : 3 victoires sur ses 5 derniers matchs ; Leeds United a gagné 0 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 1.03
+          "status": "lost",
+          "adjusted": 1.03,
+          "score": "2-0"
         },
         {
           "id": "560709-X2",
@@ -153,14 +156,15 @@
             "Bournemouth (11e) : 1 victoire sur ses 5 derniers matchs.",
             "Tottenham (12e) : 1 victoire sur ses 5 derniers matchs ; Bournemouth a gagné 3 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 1.03
+          "status": "lost",
+          "adjusted": 1.03,
+          "score": "1-0"
         }
       ],
       "odd": 2.45,
       "oddOpen": 2.45,
       "prob": 0.364,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-26-moyen",
@@ -239,7 +243,8 @@
             "Ipswich Town marque 0,6 et Brentford 1,8 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,4 buts ; 1/2 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "lost",
+          "score": "0-0"
         },
         {
           "id": "560707-1X",
@@ -273,15 +278,16 @@
             "Newcastle (8e) : 4 victoires sur ses 5 derniers matchs.",
             "Man City (2e) : 2 victoires sur ses 5 derniers matchs ; Newcastle a gagné 1 des 3 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 1.03,
-          "oddUpdatedAt": "2026-12-26T15:36:55.747Z"
+          "oddUpdatedAt": "2026-12-26T15:36:55.747Z",
+          "score": "1-2"
         }
       ],
       "odd": 4.02,
       "oddOpen": 4.02,
       "prob": 0.251,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-26-nuit-moyen",
@@ -994,9 +1000,10 @@
         "Man City (2e) : 2 victoires sur ses 5 derniers matchs.",
         "Newcastle (8e) : 4 victoires sur ses 5 derniers matchs ; Man City a gagné 2 des 3 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 1.03,
-      "oddUpdatedAt": "2026-12-26T15:36:55.746Z"
+      "oddUpdatedAt": "2026-12-26T15:36:55.746Z",
+      "score": "1-2"
     },
     {
       "id": "560710-U35",
@@ -1065,7 +1072,8 @@
         "Ipswich Town marque 0,6 et Brentford 1,8 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,4 buts ; 1/2 face-à-face à 3 buts ou plus."
       ],
-      "status": "pending"
+      "status": "lost",
+      "score": "0-0"
     },
     {
       "id": "nhl_f691318dc906e602eb3d1a9e565f7923-H",
@@ -1183,6 +1191,6 @@
     "europe": 7,
     "nuit": 11
   },
-  "updatedAt": "2026-12-26T15:36:55.747Z",
+  "updatedAt": "2026-12-26T23:14:02.404Z",
   "oddsUpdatedAt": "2026-12-26T15:36:55.747Z"
 }

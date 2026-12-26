@@ -2260,8 +2260,9 @@
         "Tottenham (12e) : 1 victoire sur ses 5 derniers matchs.",
         "Bournemouth (11e) : 1 victoire sur ses 5 derniers matchs ; Tottenham a gagné 1 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 1.03
+      "status": "won",
+      "adjusted": 1.03,
+      "score": "1-0"
     },
     {
       "type": "safe",
@@ -2295,18 +2296,19 @@
         "Aston Villa (7e) : 3 victoires sur ses 5 derniers matchs.",
         "Leeds United (5e) : 3 victoires sur ses 5 derniers matchs ; Aston Villa a gagné 3 des 5 derniers face-à-face."
       ],
-      "status": "pending",
-      "adjusted": 1.03
+      "status": "won",
+      "adjusted": 1.03,
+      "score": "2-0"
     }
   ],
   "stats": {
     "safe": {
-      "total": 45,
-      "won": 31,
+      "total": 47,
+      "won": 33,
       "lost": 14,
-      "rate": 0.689,
-      "profit": -1.65,
-      "roi": -0.037
+      "rate": 0.702,
+      "profit": -1.13,
+      "roi": -0.024
     },
     "grosse": {
       "total": 17,
@@ -2317,18 +2319,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 51,
+      "total": 53,
       "won": 15,
-      "lost": 36,
-      "rate": 0.294,
-      "profit": -3.94,
-      "roi": -0.077
+      "lost": 38,
+      "rate": 0.283,
+      "profit": -5.94,
+      "roi": -0.112
     },
     "all": {
-      "profit": -11.39
+      "profit": -12.87
     }
   },
-  "updatedAt": "2026-12-26T15:36:55.748Z",
+  "updatedAt": "2026-12-26T23:14:02.405Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -9476,8 +9478,9 @@
             "Leeds United (5e) : 3 victoires sur ses 5 derniers matchs.",
             "Aston Villa (7e) : 3 victoires sur ses 5 derniers matchs ; Leeds United a gagné 0 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 1.03
+          "status": "lost",
+          "adjusted": 1.03,
+          "score": "2-0"
         },
         {
           "id": "560709-X2",
@@ -9511,14 +9514,15 @@
             "Bournemouth (11e) : 1 victoire sur ses 5 derniers matchs.",
             "Tottenham (12e) : 1 victoire sur ses 5 derniers matchs ; Bournemouth a gagné 3 des 5 derniers face-à-face."
           ],
-          "status": "pending",
-          "adjusted": 1.03
+          "status": "lost",
+          "adjusted": 1.03,
+          "score": "1-0"
         }
       ],
       "odd": 2.45,
       "oddOpen": 2.45,
       "prob": 0.364,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-26-moyen",
@@ -9597,7 +9601,8 @@
             "Ipswich Town marque 0,6 et Brentford 1,8 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,4 buts ; 1/2 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "lost",
+          "score": "0-0"
         },
         {
           "id": "560707-1X",
@@ -9631,15 +9636,16 @@
             "Newcastle (8e) : 4 victoires sur ses 5 derniers matchs.",
             "Man City (2e) : 2 victoires sur ses 5 derniers matchs ; Newcastle a gagné 1 des 3 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 1.03,
-          "oddUpdatedAt": "2026-12-26T15:36:55.747Z"
+          "oddUpdatedAt": "2026-12-26T15:36:55.747Z",
+          "score": "1-2"
         }
       ],
       "odd": 4.02,
       "oddOpen": 4.02,
       "prob": 0.251,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-26-nuit-moyen",
