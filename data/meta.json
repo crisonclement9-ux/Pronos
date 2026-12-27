@@ -8,9 +8,9 @@
     {
       "kind": "market",
       "name": "Double chance",
-      "n": 28,
-      "rate": 0.75,
-      "expected": 0.699,
+      "n": 30,
+      "rate": 0.767,
+      "expected": 0.7,
       "factor": 1.03
     },
     {
