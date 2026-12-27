@@ -2299,6 +2299,76 @@
       "status": "won",
       "adjusted": 1.03,
       "score": "2-0"
+    },
+    {
+      "id": "560703-1X",
+      "type": "safe",
+      "matchId": 560703,
+      "date": "2026-12-27",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "competition": "PL",
+      "competitionName": "Premier League",
+      "home": {
+        "name": "Man United",
+        "fullName": "Manchester United FC",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "away": {
+        "name": "Nottingham",
+        "fullName": "Nottingham Forest FC",
+        "crest": "https://crests.football-data.org/351.png"
+      },
+      "market": "1X",
+      "label": "Man United ou nul",
+      "odd": 1.25,
+      "oddOpen": 1.25,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.653,
+      "pModel": 0.553,
+      "value": -0.184,
+      "confidence": 2,
+      "analysis": [
+        "Man United (20e) : 1 victoire sur ses 5 derniers matchs.",
+        "Nottingham (13e) : 2 victoires sur ses 5 derniers matchs ; Man United a gagné 1 des 5 derniers face-à-face."
+      ],
+      "status": "pending",
+      "adjusted": 1.03
+    },
+    {
+      "id": "560704-2",
+      "type": "safe",
+      "matchId": 560704,
+      "date": "2026-12-27",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "competition": "PL",
+      "competitionName": "Premier League",
+      "home": {
+        "name": "Crystal Palace",
+        "fullName": "Crystal Palace FC",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "away": {
+        "name": "Arsenal",
+        "fullName": "Arsenal FC",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "market": "2",
+      "label": "Victoire Arsenal",
+      "odd": 1.38,
+      "oddOpen": 1.38,
+      "oddSource": "Winamax",
+      "oddApprox": false,
+      "prob": 0.625,
+      "pModel": 0.748,
+      "value": -0.138,
+      "confidence": 1,
+      "analysis": [
+        "Arsenal (1er) : 2 victoires sur ses 5 derniers matchs.",
+        "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs ; Arsenal a gagné 3 des 4 derniers face-à-face."
+      ],
+      "status": "pending",
+      "adjusted": 0.877
     }
   ],
   "stats": {
@@ -2319,18 +2389,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 53,
+      "total": 56,
       "won": 15,
-      "lost": 38,
-      "rate": 0.283,
-      "profit": -5.94,
-      "roi": -0.112
+      "lost": 41,
+      "rate": 0.268,
+      "profit": -8.94,
+      "roi": -0.16
     },
     "all": {
-      "profit": -12.87
+      "profit": -15.87
     }
   },
-  "updatedAt": "2026-12-27T00:17:04.809Z",
+  "updatedAt": "2026-12-27T05:55:38.526Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -9691,8 +9761,9 @@
             "Buts attendus : 3,8 pour Florida Panthers, 3,1 pour Tampa Bay Lightning.",
             "Total attendu ≈ 7,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.660Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.660Z",
+          "score": "4-1"
         },
         {
           "id": "nhl_62a4b244f1e462dd282a30f5a2bf255d-OV",
@@ -9728,8 +9799,9 @@
             "Buts attendus : 3,3 pour Nashville Predators, 2,7 pour Detroit Red Wings.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.661Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.661Z",
+          "score": "3-1"
         },
         {
           "id": "nhl_70b95f3850ff4ba8618fb4864097e523-OV",
@@ -9765,14 +9837,15 @@
             "Buts attendus : 3,2 pour Buffalo Sabres, 3,7 pour New Jersey Devils.",
             "Total attendu ≈ 7,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.661Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.661Z",
+          "score": "5-1"
         }
       ],
       "odd": 3.77,
       "oddOpen": 3.77,
       "prob": 0.186,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-26-nuit-risque",
@@ -9892,8 +9965,9 @@
             "Buts attendus : 3,0 pour Boston Bruins, 3,3 pour New York Islanders.",
             "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.661Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.661Z",
+          "score": "5-2"
         },
         {
           "id": "nhl_f691318dc906e602eb3d1a9e565f7923-UN",
@@ -9929,14 +10003,15 @@
             "Buts attendus : 3,7 pour Carolina Hurricanes, 2,5 pour Pittsburgh Penguins.",
             "Total attendu ≈ 6,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.662Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.662Z",
+          "score": "8-2"
         }
       ],
       "odd": 7.17,
       "oddOpen": 7.09,
       "prob": 0.075,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-26-nuit-ultra",
@@ -9982,8 +10057,9 @@
             "Buts attendus : 3,8 pour Florida Panthers, 3,1 pour Tampa Bay Lightning.",
             "Total attendu ≈ 7,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.662Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.662Z",
+          "score": "4-1"
         },
         {
           "id": "nhl_93c0f4b947b1a354841affcf8e99b8ae-UN",
@@ -10019,8 +10095,9 @@
             "Buts attendus : 3,0 pour Boston Bruins, 3,3 pour New York Islanders.",
             "Total attendu ≈ 6,4 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z",
+          "score": "5-2"
         },
         {
           "id": "nhl_70b95f3850ff4ba8618fb4864097e523-OV",
@@ -10056,8 +10133,9 @@
             "Buts attendus : 3,2 pour Buffalo Sabres, 3,7 pour New Jersey Devils.",
             "Total attendu ≈ 7,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z",
+          "score": "5-1"
         },
         {
           "id": "nhl_62a4b244f1e462dd282a30f5a2bf255d-OV",
@@ -10093,8 +10171,9 @@
             "Buts attendus : 3,3 pour Nashville Predators, 2,7 pour Detroit Red Wings.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z",
+          "score": "3-1"
         },
         {
           "id": "nhl_7188f7b47ab2edcafc4395f30da31e56-UN",
@@ -10130,8 +10209,9 @@
             "Buts attendus : 3,3 pour Minnesota Wild, 3,0 pour Winnipeg Jets.",
             "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z",
+          "score": "2-3"
         },
         {
           "id": "nhl_9128196a21d38371bc9caae9e2b5c446-UN",
@@ -10167,8 +10247,9 @@
             "Buts attendus : 3,3 pour Montréal Canadiens, 3,1 pour Toronto Maple Leafs.",
             "Total attendu ≈ 6,6 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.663Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-26T15:36:55.663Z",
+          "score": "3-2"
         },
         {
           "id": "nhl_4c52cf54dd18d7bfcf78e8a1dcab9f3f-UN",
@@ -10204,8 +10285,9 @@
             "Buts attendus : 3,2 pour Washington Capitals, 3,2 pour Columbus Blue Jackets.",
             "Total attendu ≈ 6,6 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-26T15:36:55.664Z"
+          "status": "lost",
+          "oddUpdatedAt": "2026-12-26T15:36:55.664Z",
+          "score": "6-4"
         },
         {
           "id": "nhl_20565efdaf22f0c9642cd9ff2475a188-OV",
@@ -10322,6 +10404,216 @@
       "odd": 102.04,
       "oddOpen": 100.82,
       "prob": 0.0019,
+      "status": "lost"
+    },
+    {
+      "id": "combo-2026-12-27-safe",
+      "type": "combo",
+      "level": "safe",
+      "universe": "europe",
+      "name": "Combiné safe",
+      "icon": "🛡️",
+      "date": "2026-12-27",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "legs": [
+        {
+          "id": "560703-X2",
+          "type": "leg",
+          "matchId": 560703,
+          "date": "2026-12-27",
+          "kickoff": "2026-12-27T16:30:00Z",
+          "competition": "PL",
+          "competitionName": "Premier League",
+          "home": {
+            "name": "Man United",
+            "fullName": "Manchester United FC",
+            "crest": "https://crests.football-data.org/66.png"
+          },
+          "away": {
+            "name": "Nottingham",
+            "fullName": "Nottingham Forest FC",
+            "crest": "https://crests.football-data.org/351.png"
+          },
+          "market": "X2",
+          "label": "Nul ou Nottingham",
+          "odd": 1.61,
+          "oddOpen": 1.61,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.634,
+          "pModel": 0.693,
+          "value": 0.021,
+          "confidence": 1,
+          "analysis": [
+            "Nottingham (13e) : 2 victoires sur ses 5 derniers matchs.",
+            "Man United (20e) : 1 victoire sur ses 5 derniers matchs ; Nottingham a gagné 3 des 5 derniers face-à-face."
+          ],
+          "status": "pending",
+          "adjusted": 1.03
+        },
+        {
+          "id": "560704-2",
+          "type": "leg",
+          "matchId": 560704,
+          "date": "2026-12-27",
+          "kickoff": "2026-12-27T19:00:00Z",
+          "competition": "PL",
+          "competitionName": "Premier League",
+          "home": {
+            "name": "Crystal Palace",
+            "fullName": "Crystal Palace FC",
+            "crest": "https://crests.football-data.org/354.png"
+          },
+          "away": {
+            "name": "Arsenal",
+            "fullName": "Arsenal FC",
+            "crest": "https://crests.football-data.org/57.png"
+          },
+          "market": "2",
+          "label": "Victoire Arsenal",
+          "odd": 1.38,
+          "oddOpen": 1.38,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.625,
+          "pModel": 0.748,
+          "value": -0.138,
+          "confidence": 1,
+          "analysis": [
+            "Arsenal (1er) : 2 victoires sur ses 5 derniers matchs.",
+            "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs ; Arsenal a gagné 3 des 4 derniers face-à-face."
+          ],
+          "status": "pending",
+          "adjusted": 0.877
+        }
+      ],
+      "odd": 2.22,
+      "oddOpen": 2.22,
+      "prob": 0.396,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2026-12-27-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-27",
+      "kickoff": "2026-12-27T23:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_903eac20c92f817eacf35a864df3740e-OV",
+          "type": "leg",
+          "matchId": "nhl_903eac20c92f817eacf35a864df3740e",
+          "sport": "nhl",
+          "date": "2026-12-27",
+          "kickoff": "2026-12-28T01:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Anaheim Ducks",
+            "fullName": "Anaheim Ducks",
+            "crest": null
+          },
+          "away": {
+            "name": "Colorado Avalanche",
+            "fullName": "Colorado Avalanche",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.58,
+          "pModel": 0.612,
+          "value": -0.124,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,6 pour Anaheim Ducks, 3,5 pour Colorado Avalanche.",
+            "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_183d00f3b95fd677662f3e82848834a2-H",
+          "type": "leg",
+          "matchId": "nhl_183d00f3b95fd677662f3e82848834a2",
+          "sport": "nhl",
+          "date": "2026-12-27",
+          "kickoff": "2026-12-28T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
+            "crest": null
+          },
+          "away": {
+            "name": "Boston Bruins",
+            "fullName": "Boston Bruins",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire New Jersey Devils",
+          "odd": 1.48,
+          "oddOpen": 1.48,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.562,
+          "pModel": 0.66,
+          "value": -0.168,
+          "confidence": 1,
+          "analysis": [
+            "New Jersey Devils (27-12-0, 16-5-0 à domicile) : 3,7 buts marqués, 2,3 encaissés ; 10 derniers : 6-4-0.",
+            "Boston Bruins (20-17-1, 7-7-1 à l'extérieur) : 3,1 buts marqués, 3,1 encaissés ; 10 derniers : 3-7-0."
+          ],
+          "status": "pending",
+          "adjusted": 0.877
+        },
+        {
+          "id": "nhl_33001d208175dc426f1199592aa64173-A",
+          "type": "leg",
+          "matchId": "nhl_33001d208175dc426f1199592aa64173",
+          "sport": "nhl",
+          "date": "2026-12-27",
+          "kickoff": "2026-12-27T23:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Columbus Blue Jackets",
+            "fullName": "Columbus Blue Jackets",
+            "crest": null
+          },
+          "away": {
+            "name": "Edmonton Oilers",
+            "fullName": "Edmonton Oilers",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Edmonton Oilers",
+          "odd": 1.6,
+          "oddOpen": 1.6,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.553,
+          "pModel": 0.687,
+          "value": -0.114,
+          "confidence": 1,
+          "analysis": [
+            "Edmonton Oilers (27-8-4, 15-3-2 à l'extérieur) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 9-1-0.",
+            "Columbus Blue Jackets (18-18-1, 10-9-1 à domicile) : 3,0 buts marqués, 3,5 encaissés ; 10 derniers : 6-4-0."
+          ],
+          "status": "pending",
+          "adjusted": 0.877
+        }
+      ],
+      "odd": 3.58,
+      "oddOpen": 3.58,
+      "prob": 0.18,
       "status": "pending"
     }
   ]
