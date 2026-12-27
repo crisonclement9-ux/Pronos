@@ -35,9 +35,10 @@
         "Man United (20e) : 1 victoire sur ses 5 derniers matchs.",
         "Nottingham (13e) : 2 victoires sur ses 5 derniers matchs ; Man United a gagné 1 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 1.03,
-      "oddUpdatedAt": "2026-12-27T15:36:10.649Z"
+      "oddUpdatedAt": "2026-12-27T15:36:10.649Z",
+      "score": "2-0"
     },
     {
       "id": "560704-2",
@@ -120,9 +121,10 @@
             "Nottingham (13e) : 2 victoires sur ses 5 derniers matchs.",
             "Man United (20e) : 1 victoire sur ses 5 derniers matchs ; Nottingham a gagné 3 des 5 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 1.03,
-          "oddUpdatedAt": "2026-12-27T15:36:10.650Z"
+          "oddUpdatedAt": "2026-12-27T15:36:10.650Z",
+          "score": "2-0"
         },
         {
           "id": "560704-2",
@@ -164,7 +166,7 @@
       "odd": 2.35,
       "oddOpen": 2.22,
       "prob": 0.396,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-27-nuit-moyen",
@@ -445,6 +447,6 @@
     "europe": 3,
     "nuit": 7
   },
-  "updatedAt": "2026-12-27T15:36:10.650Z",
+  "updatedAt": "2026-12-27T23:15:08.327Z",
   "oddsUpdatedAt": "2026-12-27T15:36:10.650Z"
 }
