@@ -36,7 +36,8 @@
         "Nottingham (13e) : 2 victoires sur ses 5 derniers matchs ; Man United a gagné 1 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.03
+      "adjusted": 1.03,
+      "oddUpdatedAt": "2026-12-27T15:36:10.649Z"
     },
     {
       "id": "560704-2",
@@ -58,7 +59,7 @@
       },
       "market": "2",
       "label": "Victoire Arsenal",
-      "odd": 1.38,
+      "odd": 1.35,
       "oddOpen": 1.38,
       "oddSource": "Winamax",
       "oddApprox": false,
@@ -71,7 +72,8 @@
         "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs ; Arsenal a gagné 3 des 4 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.877
+      "adjusted": 0.877,
+      "oddUpdatedAt": "2026-12-27T15:36:10.649Z"
     }
   ],
   "grosse": [],
@@ -106,7 +108,7 @@
           },
           "market": "X2",
           "label": "Nul ou Nottingham",
-          "odd": 1.61,
+          "odd": 1.74,
           "oddOpen": 1.61,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -119,7 +121,8 @@
             "Man United (20e) : 1 victoire sur ses 5 derniers matchs ; Nottingham a gagné 3 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 1.03
+          "adjusted": 1.03,
+          "oddUpdatedAt": "2026-12-27T15:36:10.650Z"
         },
         {
           "id": "560704-2",
@@ -141,7 +144,7 @@
           },
           "market": "2",
           "label": "Victoire Arsenal",
-          "odd": 1.38,
+          "odd": 1.35,
           "oddOpen": 1.38,
           "oddSource": "Winamax",
           "oddApprox": false,
@@ -154,10 +157,11 @@
             "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs ; Arsenal a gagné 3 des 4 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 0.877
+          "adjusted": 0.877,
+          "oddUpdatedAt": "2026-12-27T15:36:10.650Z"
         }
       ],
-      "odd": 2.22,
+      "odd": 2.35,
       "oddOpen": 2.22,
       "prob": 0.396,
       "status": "pending"
@@ -206,7 +210,8 @@
             "Buts attendus : 3,6 pour Anaheim Ducks, 3,5 pour Colorado Avalanche.",
             "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-27T15:36:10.566Z"
         },
         {
           "id": "nhl_183d00f3b95fd677662f3e82848834a2-H",
@@ -229,7 +234,7 @@
           },
           "market": "H",
           "label": "Victoire New Jersey Devils",
-          "odd": 1.48,
+          "odd": 1.5,
           "oddOpen": 1.48,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -242,7 +247,8 @@
             "Boston Bruins (20-17-1, 7-7-1 à l'extérieur) : 3,1 buts marqués, 3,1 encaissés ; 10 derniers : 3-7-0."
           ],
           "status": "pending",
-          "adjusted": 0.877
+          "adjusted": 0.877,
+          "oddUpdatedAt": "2026-12-27T15:36:10.566Z"
         },
         {
           "id": "nhl_33001d208175dc426f1199592aa64173-A",
@@ -265,7 +271,7 @@
           },
           "market": "A",
           "label": "Victoire Edmonton Oilers",
-          "odd": 1.6,
+          "odd": 1.56,
           "oddOpen": 1.6,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -278,10 +284,11 @@
             "Columbus Blue Jackets (18-18-1, 10-9-1 à domicile) : 3,0 buts marqués, 3,5 encaissés ; 10 derniers : 6-4-0."
           ],
           "status": "pending",
-          "adjusted": 0.877
+          "adjusted": 0.877,
+          "oddUpdatedAt": "2026-12-27T15:36:10.566Z"
         }
       ],
-      "odd": 3.58,
+      "odd": 3.53,
       "oddOpen": 3.58,
       "prob": 0.18,
       "status": "pending"
@@ -356,7 +363,8 @@
         "Buts attendus : 3,6 pour Anaheim Ducks, 3,5 pour Colorado Avalanche.",
         "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-27T15:36:10.565Z"
     },
     {
       "id": "nhl_183d00f3b95fd677662f3e82848834a2-H",
@@ -379,7 +387,7 @@
       },
       "market": "H",
       "label": "Victoire New Jersey Devils",
-      "odd": 1.48,
+      "odd": 1.5,
       "oddOpen": 1.48,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -392,7 +400,8 @@
         "Boston Bruins (20-17-1, 7-7-1 à l'extérieur) : 3,1 buts marqués, 3,1 encaissés ; 10 derniers : 3-7-0."
       ],
       "status": "pending",
-      "adjusted": 0.877
+      "adjusted": 0.877,
+      "oddUpdatedAt": "2026-12-27T15:36:10.566Z"
     },
     {
       "id": "nhl_33001d208175dc426f1199592aa64173-A",
@@ -415,7 +424,7 @@
       },
       "market": "A",
       "label": "Victoire Edmonton Oilers",
-      "odd": 1.6,
+      "odd": 1.56,
       "oddOpen": 1.6,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -428,12 +437,14 @@
         "Columbus Blue Jackets (18-18-1, 10-9-1 à domicile) : 3,0 buts marqués, 3,5 encaissés ; 10 derniers : 6-4-0."
       ],
       "status": "pending",
-      "adjusted": 0.877
+      "adjusted": 0.877,
+      "oddUpdatedAt": "2026-12-27T15:36:10.566Z"
     }
   ],
   "counts": {
     "europe": 3,
     "nuit": 7
   },
-  "updatedAt": "2026-12-27T07:23:14.697Z"
+  "updatedAt": "2026-12-27T15:36:10.650Z",
+  "oddsUpdatedAt": "2026-12-27T15:36:10.650Z"
 }
