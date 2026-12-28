@@ -36,7 +36,7 @@
           },
           "market": "H",
           "label": "Victoire Carolina Hurricanes",
-          "odd": 1.46,
+          "odd": 1.43,
           "oddOpen": 1.46,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -49,7 +49,8 @@
             "Tampa Bay Lightning (20-13-5, 9-8-2 à l'extérieur) : 3,3 buts marqués, 3,4 encaissés ; 10 derniers : 3-4-3."
           ],
           "status": "pending",
-          "adjusted": 0.877
+          "adjusted": 0.877,
+          "oddUpdatedAt": "2026-12-28T15:52:23.953Z"
         },
         {
           "id": "nhl_2351c7f3eb58e0c620551c74f201849a-A",
@@ -85,7 +86,8 @@
             "Vancouver Canucks (8-30-2, 3-15-0 à domicile) : 2,8 buts marqués, 4,3 encaissés ; 10 derniers : 2-8-0."
           ],
           "status": "pending",
-          "adjusted": 0.877
+          "adjusted": 0.877,
+          "oddUpdatedAt": "2026-12-28T15:52:23.953Z"
         },
         {
           "id": "nhl_ddda2bd7af9441513bebe7d0814792ea-OV",
@@ -121,10 +123,11 @@
             "Buts attendus : 3,5 pour Florida Panthers, 3,1 pour Nashville Predators.",
             "Total attendu ≈ 6,8 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-28T15:52:23.953Z"
         }
       ],
-      "odd": 3.54,
+      "odd": 3.47,
       "oddOpen": 3.54,
       "prob": 0.174,
       "status": "pending"
@@ -152,7 +155,7 @@
       },
       "market": "H",
       "label": "Victoire Carolina Hurricanes",
-      "odd": 1.46,
+      "odd": 1.43,
       "oddOpen": 1.46,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -165,7 +168,8 @@
         "Tampa Bay Lightning (20-13-5, 9-8-2 à l'extérieur) : 3,3 buts marqués, 3,4 encaissés ; 10 derniers : 3-4-3."
       ],
       "status": "pending",
-      "adjusted": 0.877
+      "adjusted": 0.877,
+      "oddUpdatedAt": "2026-12-28T15:52:23.952Z"
     },
     {
       "id": "nhl_2351c7f3eb58e0c620551c74f201849a-A",
@@ -201,12 +205,14 @@
         "Vancouver Canucks (8-30-2, 3-15-0 à domicile) : 2,8 buts marqués, 4,3 encaissés ; 10 derniers : 2-8-0."
       ],
       "status": "pending",
-      "adjusted": 0.877
+      "adjusted": 0.877,
+      "oddUpdatedAt": "2026-12-28T15:52:23.952Z"
     }
   ],
   "counts": {
     "europe": 0,
     "nuit": 7
   },
-  "updatedAt": "2026-12-28T07:50:52.757Z"
+  "updatedAt": "2026-12-28T15:52:23.954Z",
+  "oddsUpdatedAt": "2026-12-28T15:52:23.954Z"
 }
