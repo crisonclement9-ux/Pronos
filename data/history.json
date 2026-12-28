@@ -2392,18 +2392,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 57,
+      "total": 58,
       "won": 15,
-      "lost": 42,
-      "rate": 0.263,
-      "profit": -9.94,
-      "roi": -0.174
+      "lost": 43,
+      "rate": 0.259,
+      "profit": -10.94,
+      "roi": -0.189
     },
     "all": {
-      "profit": -16.62
+      "profit": -17.62
     }
   },
-  "updatedAt": "2026-12-28T00:21:08.920Z",
+  "updatedAt": "2026-12-28T06:11:37.521Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -10542,8 +10542,9 @@
             "Buts attendus : 3,6 pour Anaheim Ducks, 3,5 pour Colorado Avalanche.",
             "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-27T15:36:10.566Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-27T15:36:10.566Z",
+          "score": "4-3"
         },
         {
           "id": "nhl_183d00f3b95fd677662f3e82848834a2-H",
@@ -10578,9 +10579,10 @@
             "New Jersey Devils (27-12-0, 16-5-0 à domicile) : 3,7 buts marqués, 2,3 encaissés ; 10 derniers : 6-4-0.",
             "Boston Bruins (20-17-1, 7-7-1 à l'extérieur) : 3,1 buts marqués, 3,1 encaissés ; 10 derniers : 3-7-0."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 0.877,
-          "oddUpdatedAt": "2026-12-27T15:36:10.566Z"
+          "oddUpdatedAt": "2026-12-27T15:36:10.566Z",
+          "score": "1-4"
         },
         {
           "id": "nhl_33001d208175dc426f1199592aa64173-A",
@@ -10615,14 +10617,139 @@
             "Edmonton Oilers (27-8-4, 15-3-2 à l'extérieur) : 3,8 buts marqués, 2,4 encaissés ; 10 derniers : 9-1-0.",
             "Columbus Blue Jackets (18-18-1, 10-9-1 à domicile) : 3,0 buts marqués, 3,5 encaissés ; 10 derniers : 6-4-0."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.877,
-          "oddUpdatedAt": "2026-12-27T15:36:10.566Z"
+          "oddUpdatedAt": "2026-12-27T15:36:10.566Z",
+          "score": "3-4"
         }
       ],
       "odd": 3.53,
       "oddOpen": 3.58,
       "prob": 0.18,
+      "status": "lost"
+    },
+    {
+      "id": "combo-2026-12-28-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-28",
+      "kickoff": "2026-12-29T00:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_9bd3d6ead60b2da1986273290a6a5975-H",
+          "type": "leg",
+          "matchId": "nhl_9bd3d6ead60b2da1986273290a6a5975",
+          "sport": "nhl",
+          "date": "2026-12-28",
+          "kickoff": "2026-12-29T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Carolina Hurricanes",
+            "fullName": "Carolina Hurricanes",
+            "crest": null
+          },
+          "away": {
+            "name": "Tampa Bay Lightning",
+            "fullName": "Tampa Bay Lightning",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Carolina Hurricanes",
+          "odd": 1.46,
+          "oddOpen": 1.46,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.591,
+          "pModel": 0.716,
+          "value": -0.137,
+          "confidence": 1,
+          "analysis": [
+            "Carolina Hurricanes (28-6-3, 14-2-2 à domicile) : 4,3 buts marqués, 1,9 encaissés ; 10 derniers : 7-3-0.",
+            "Tampa Bay Lightning (20-13-5, 9-8-2 à l'extérieur) : 3,3 buts marqués, 3,4 encaissés ; 10 derniers : 3-4-3."
+          ],
+          "status": "pending",
+          "adjusted": 0.877
+        },
+        {
+          "id": "nhl_2351c7f3eb58e0c620551c74f201849a-A",
+          "type": "leg",
+          "matchId": "nhl_2351c7f3eb58e0c620551c74f201849a",
+          "sport": "nhl",
+          "date": "2026-12-28",
+          "kickoff": "2026-12-29T02:40:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Vancouver Canucks",
+            "fullName": "Vancouver Canucks",
+            "crest": null
+          },
+          "away": {
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Los Angeles Kings",
+          "odd": 1.41,
+          "oddOpen": 1.41,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.576,
+          "pModel": 0.66,
+          "value": -0.187,
+          "confidence": 1,
+          "analysis": [
+            "Los Angeles Kings (16-17-3, 9-7-3 à l'extérieur) : 3,3 buts marqués, 3,3 encaissés ; 10 derniers : 5-4-1.",
+            "Vancouver Canucks (8-30-2, 3-15-0 à domicile) : 2,8 buts marqués, 4,3 encaissés ; 10 derniers : 2-8-0."
+          ],
+          "status": "pending",
+          "adjusted": 0.877
+        },
+        {
+          "id": "nhl_ddda2bd7af9441513bebe7d0814792ea-OV",
+          "type": "leg",
+          "matchId": "nhl_ddda2bd7af9441513bebe7d0814792ea",
+          "sport": "nhl",
+          "date": "2026-12-28",
+          "kickoff": "2026-12-29T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Florida Panthers",
+            "fullName": "Florida Panthers",
+            "crest": null
+          },
+          "away": {
+            "name": "Nashville Predators",
+            "fullName": "Nashville Predators",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.72,
+          "oddOpen": 1.72,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.51,
+          "pModel": 0.539,
+          "value": -0.122,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,5 pour Florida Panthers, 3,1 pour Nashville Predators.",
+            "Total attendu ≈ 6,8 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 3.54,
+      "oddOpen": 3.54,
+      "prob": 0.174,
       "status": "pending"
     }
   ]
