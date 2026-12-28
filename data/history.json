@@ -2369,19 +2369,20 @@
         "Arsenal (1er) : 2 victoires sur ses 5 derniers matchs.",
         "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs ; Arsenal a gagné 3 des 4 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "lost",
       "adjusted": 0.877,
-      "oddUpdatedAt": "2026-12-27T15:36:10.649Z"
+      "oddUpdatedAt": "2026-12-27T15:36:10.649Z",
+      "score": "1-1"
     }
   ],
   "stats": {
     "safe": {
-      "total": 48,
+      "total": 49,
       "won": 34,
-      "lost": 14,
-      "rate": 0.708,
-      "profit": -0.88,
-      "roi": -0.018
+      "lost": 15,
+      "rate": 0.694,
+      "profit": -1.88,
+      "roi": -0.038
     },
     "grosse": {
       "total": 17,
@@ -2400,10 +2401,10 @@
       "roi": -0.189
     },
     "all": {
-      "profit": -17.62
+      "profit": -18.62
     }
   },
-  "updatedAt": "2026-12-28T15:52:23.955Z",
+  "updatedAt": "2026-12-28T23:25:12.833Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
