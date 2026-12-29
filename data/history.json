@@ -2406,19 +2406,20 @@
         "Brighton Hove (3e) : 3 victoires sur ses 5 derniers matchs.",
         "Tottenham (11e) : 1 victoire sur ses 5 derniers matchs ; Brighton Hove a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 1.03,
-      "oddUpdatedAt": "2026-12-29T15:51:13.907Z"
+      "oddUpdatedAt": "2026-12-29T15:51:13.907Z",
+      "score": "1-1"
     }
   ],
   "stats": {
     "safe": {
-      "total": 49,
-      "won": 34,
+      "total": 50,
+      "won": 35,
       "lost": 15,
-      "rate": 0.694,
-      "profit": -1.88,
-      "roi": -0.038
+      "rate": 0.7,
+      "profit": -1.56,
+      "roi": -0.031
     },
     "grosse": {
       "total": 17,
@@ -2437,10 +2438,10 @@
       "roi": -0.202
     },
     "all": {
-      "profit": -19.62
+      "profit": -19.3
     }
   },
-  "updatedAt": "2026-12-29T15:51:13.909Z",
+  "updatedAt": "2026-12-29T23:16:10.964Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
