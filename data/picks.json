@@ -23,7 +23,7 @@
       },
       "market": "X2",
       "label": "Nul ou Brighton Hove",
-      "odd": 1.28,
+      "odd": 1.32,
       "oddOpen": 1.28,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -36,7 +36,8 @@
         "Tottenham (11e) : 1 victoire sur ses 5 derniers matchs ; Brighton Hove a gagné 2 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.03
+      "adjusted": 1.03,
+      "oddUpdatedAt": "2026-12-29T15:51:13.907Z"
     }
   ],
   "grosse": [],
@@ -85,7 +86,8 @@
             "Buts attendus : 3,9 pour Anaheim Ducks, 3,2 pour Toronto Maple Leafs.",
             "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.807Z"
         },
         {
           "id": "nhl_798ea98ccb0a87fbaea66490a44c118d-A",
@@ -108,7 +110,7 @@
           },
           "market": "A",
           "label": "Victoire Carolina Hurricanes",
-          "odd": 1.45,
+          "odd": 1.43,
           "oddOpen": 1.45,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -121,7 +123,8 @@
             "Pittsburgh Penguins (15-20-3, 9-9-2 à domicile) : 3,2 buts marqués, 3,5 encaissés ; 10 derniers : 5-4-1."
           ],
           "status": "pending",
-          "adjusted": 0.859
+          "adjusted": 0.859,
+          "oddUpdatedAt": "2026-12-29T15:51:13.808Z"
         },
         {
           "id": "nhl_1aeb9d5e195d1cea9881837f6ec2f450-OV",
@@ -157,10 +160,11 @@
             "Buts attendus : 3,2 pour New York Rangers, 2,8 pour Detroit Red Wings.",
             "Total attendu ≈ 6,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.808Z"
         }
       ],
-      "odd": 3.5,
+      "odd": 3.45,
       "oddOpen": 3.5,
       "prob": 0.176,
       "status": "pending"
@@ -209,7 +213,8 @@
             "Buts attendus : 3,9 pour Colorado Avalanche, 2,9 pour St. Louis Blues.",
             "Total attendu ≈ 6,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.808Z"
         },
         {
           "id": "nhl_cf3589e758deb68e44f918cd909db615-OV",
@@ -233,7 +238,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.65,
+          "odd": 1.63,
           "oddOpen": 1.65,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -245,7 +250,8 @@
             "Buts attendus : 3,2 pour Calgary Flames, 3,6 pour San Jose Sharks.",
             "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.809Z"
         },
         {
           "id": "nhl_9f1c73bed52bcba35c3f83212e78f3e5-UN",
@@ -281,7 +287,8 @@
             "Buts attendus : 2,8 pour Chicago Blackhawks, 3,3 pour Vegas Golden Knights.",
             "Total attendu ≈ 6,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.809Z"
         },
         {
           "id": "nhl_8c4290a778a296857e993e9afd56a4ce-OV",
@@ -305,7 +312,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.72,
+          "odd": 1.75,
           "oddOpen": 1.72,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -317,10 +324,11 @@
             "Buts attendus : 3,3 pour Utah Mammoth, 3,4 pour New Jersey Devils.",
             "Total attendu ≈ 6,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.810Z"
         }
       ],
-      "odd": 7.13,
+      "odd": 7.16,
       "oddOpen": 7.13,
       "prob": 0.08,
       "status": "pending"
@@ -356,7 +364,7 @@
           },
           "market": "A",
           "label": "Victoire Carolina Hurricanes",
-          "odd": 1.45,
+          "odd": 1.43,
           "oddOpen": 1.45,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -369,7 +377,8 @@
             "Pittsburgh Penguins (15-20-3, 9-9-2 à domicile) : 3,2 buts marqués, 3,5 encaissés ; 10 derniers : 5-4-1."
           ],
           "status": "pending",
-          "adjusted": 0.859
+          "adjusted": 0.859,
+          "oddUpdatedAt": "2026-12-29T15:51:13.811Z"
         },
         {
           "id": "nhl_8956e9f16efb08b6d85b85283cf29ca1-OV",
@@ -393,7 +402,7 @@
           "market": "OV",
           "line": 5.5,
           "label": "Plus de 5,5 buts",
-          "odd": 1.58,
+          "odd": 1.55,
           "oddOpen": 1.58,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -405,7 +414,8 @@
             "Buts attendus : 3,0 pour Montréal Canadiens, 2,9 pour Columbus Blue Jackets.",
             "Total attendu ≈ 6,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.811Z"
         },
         {
           "id": "nhl_13517b835ce722c42b965a7fad917f75-OV",
@@ -441,7 +451,8 @@
             "Buts attendus : 3,0 pour Ottawa Senators, 3,0 pour Dallas Stars.",
             "Total attendu ≈ 6,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.811Z"
         },
         {
           "id": "nhl_1aeb9d5e195d1cea9881837f6ec2f450-OV",
@@ -477,7 +488,8 @@
             "Buts attendus : 3,2 pour New York Rangers, 2,8 pour Detroit Red Wings.",
             "Total attendu ≈ 6,1 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.811Z"
         },
         {
           "id": "nhl_cf3589e758deb68e44f918cd909db615-OV",
@@ -501,7 +513,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.65,
+          "odd": 1.63,
           "oddOpen": 1.65,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -513,7 +525,8 @@
             "Buts attendus : 3,2 pour Calgary Flames, 3,6 pour San Jose Sharks.",
             "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.812Z"
         },
         {
           "id": "nhl_9f1c73bed52bcba35c3f83212e78f3e5-UN",
@@ -549,7 +562,8 @@
             "Buts attendus : 2,8 pour Chicago Blackhawks, 3,3 pour Vegas Golden Knights.",
             "Total attendu ≈ 6,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.812Z"
         },
         {
           "id": "nhl_3082078e6a56568eb27e7a87b641c9da-H",
@@ -585,7 +599,8 @@
             "St. Louis Blues (21-15-4, 9-8-2 à l'extérieur) : 3,3 buts marqués, 3,4 encaissés ; 10 derniers : 5-4-1."
           ],
           "status": "pending",
-          "adjusted": 0.859
+          "adjusted": 0.859,
+          "oddUpdatedAt": "2026-12-29T15:51:13.812Z"
         },
         {
           "id": "nhl_8c4290a778a296857e993e9afd56a4ce-OV",
@@ -609,7 +624,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.72,
+          "odd": 1.75,
           "oddOpen": 1.72,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -621,7 +636,8 @@
             "Buts attendus : 3,3 pour Utah Mammoth, 3,4 pour New Jersey Devils.",
             "Total attendu ≈ 6,9 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.812Z"
         },
         {
           "id": "nhl_53f76d19454a095c52d3b5e40e43f9e5-UN",
@@ -645,7 +661,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.63,
+          "odd": 1.62,
           "oddOpen": 1.63,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -657,7 +673,8 @@
             "Buts attendus : 3,1 pour Seattle Kraken, 3,0 pour Philadelphia Flyers.",
             "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.813Z"
         },
         {
           "id": "nhl_99963cbce951c324031e7dbb76847ad9-OV",
@@ -693,10 +710,11 @@
             "Buts attendus : 3,9 pour Anaheim Ducks, 3,2 pour Toronto Maple Leafs.",
             "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-29T15:51:13.813Z"
         }
       ],
-      "odd": 102.1,
+      "odd": 98.67,
       "oddOpen": 102.1,
       "prob": 0.002,
       "status": "pending"
@@ -723,7 +741,7 @@
       },
       "market": "1X",
       "label": "Hull City ou nul",
-      "odd": 1.83,
+      "odd": 1.91,
       "oddOpen": 1.83,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -736,7 +754,8 @@
         "Leeds United (6e) : 2 victoires sur ses 5 derniers matchs ; Hull City a gagné 0 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.03
+      "adjusted": 1.03,
+      "oddUpdatedAt": "2026-12-29T15:51:13.908Z"
     },
     {
       "id": "nhl_99963cbce951c324031e7dbb76847ad9-OV",
@@ -772,7 +791,8 @@
         "Buts attendus : 3,9 pour Anaheim Ducks, 3,2 pour Toronto Maple Leafs.",
         "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-29T15:51:13.807Z"
     },
     {
       "id": "nhl_798ea98ccb0a87fbaea66490a44c118d-A",
@@ -795,7 +815,7 @@
       },
       "market": "A",
       "label": "Victoire Carolina Hurricanes",
-      "odd": 1.45,
+      "odd": 1.43,
       "oddOpen": 1.45,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -808,12 +828,14 @@
         "Pittsburgh Penguins (15-20-3, 9-9-2 à domicile) : 3,2 buts marqués, 3,5 encaissés ; 10 derniers : 5-4-1."
       ],
       "status": "pending",
-      "adjusted": 0.859
+      "adjusted": 0.859,
+      "oddUpdatedAt": "2026-12-29T15:51:13.807Z"
     }
   ],
   "counts": {
     "europe": 2,
     "nuit": 11
   },
-  "updatedAt": "2026-12-29T07:42:05.106Z"
+  "updatedAt": "2026-12-29T15:51:13.908Z",
+  "oddsUpdatedAt": "2026-12-29T15:51:13.908Z"
 }
