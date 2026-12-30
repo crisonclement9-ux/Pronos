@@ -2412,8 +2412,8 @@
       "score": "1-1"
     },
     {
-      "id": "560714-1X",
       "type": "safe",
+      "id": "560714-1X",
       "matchId": 560714,
       "date": "2026-12-30",
       "kickoff": "2026-12-30T20:15:00Z",
@@ -2465,18 +2465,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 61,
-      "won": 15,
+      "total": 62,
+      "won": 16,
       "lost": 46,
-      "rate": 0.246,
-      "profit": -13.94,
-      "roi": -0.229
+      "rate": 0.258,
+      "profit": -11.49,
+      "roi": -0.185
     },
     "all": {
-      "profit": -21.3
+      "profit": -18.85
     }
   },
-  "updatedAt": "2026-12-30T06:04:14.253Z",
+  "updatedAt": "2026-12-30T07:33:18.059Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -10875,8 +10875,9 @@
             "Buts attendus : 3,9 pour Anaheim Ducks, 3,2 pour Toronto Maple Leafs.",
             "Total attendu ≈ 7,3 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-29T15:51:13.807Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-29T15:51:13.807Z",
+          "score": "2-5"
         },
         {
           "id": "nhl_798ea98ccb0a87fbaea66490a44c118d-A",
@@ -10958,7 +10959,7 @@
       "odd": 3.45,
       "oddOpen": 3.5,
       "prob": 0.176,
-      "status": "pending"
+      "status": "won"
     },
     {
       "id": "combo-2026-12-29-nuit-risque",
