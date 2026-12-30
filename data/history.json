@@ -2431,7 +2431,7 @@
       },
       "market": "1X",
       "label": "Aston Villa ou nul",
-      "odd": 1.38,
+      "odd": 1.45,
       "oddOpen": 1.38,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -2444,7 +2444,8 @@
         "Liverpool (5e) : 1 victoire sur ses 5 derniers matchs ; Aston Villa a gagné 1 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.03
+      "adjusted": 1.03,
+      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
     }
   ],
   "stats": {
@@ -2476,7 +2477,7 @@
       "profit": -18.85
     }
   },
-  "updatedAt": "2026-12-30T07:33:18.059Z",
+  "updatedAt": "2026-12-30T15:51:52.826Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -11553,7 +11554,7 @@
           },
           "market": "1X",
           "label": "Aston Villa ou nul",
-          "odd": 1.38,
+          "odd": 1.45,
           "oddOpen": 1.38,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -11566,7 +11567,8 @@
             "Liverpool (5e) : 1 victoire sur ses 5 derniers matchs ; Aston Villa a gagné 1 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 1.03
+          "adjusted": 1.03,
+          "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
         },
         {
           "id": "560718-O25",
@@ -11588,7 +11590,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.58,
+          "odd": 1.63,
           "oddOpen": 1.58,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -11600,7 +11602,8 @@
             "Ipswich Town marque 0,2 et Chelsea 2,2 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,9 buts ; 1/2 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
         },
         {
           "id": "560721-1X",
@@ -11635,10 +11638,11 @@
             "Bournemouth (12e) : 0 victoire sur ses 5 derniers matchs ; Crystal Palace a gagné 0 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 1.03
+          "adjusted": 1.03,
+          "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
         }
       ],
-      "odd": 3.75,
+      "odd": 4.07,
       "oddOpen": 3.75,
       "prob": 0.246,
       "status": "pending"

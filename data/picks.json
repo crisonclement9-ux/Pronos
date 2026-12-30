@@ -23,7 +23,7 @@
       },
       "market": "1X",
       "label": "Aston Villa ou nul",
-      "odd": 1.38,
+      "odd": 1.45,
       "oddOpen": 1.38,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -36,7 +36,8 @@
         "Liverpool (5e) : 1 victoire sur ses 5 derniers matchs ; Aston Villa a gagné 1 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.03
+      "adjusted": 1.03,
+      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
     }
   ],
   "grosse": [],
@@ -71,7 +72,7 @@
           },
           "market": "1X",
           "label": "Aston Villa ou nul",
-          "odd": 1.38,
+          "odd": 1.45,
           "oddOpen": 1.38,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -84,7 +85,8 @@
             "Liverpool (5e) : 1 victoire sur ses 5 derniers matchs ; Aston Villa a gagné 1 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 1.03
+          "adjusted": 1.03,
+          "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
         },
         {
           "id": "560718-O25",
@@ -106,7 +108,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.58,
+          "odd": 1.63,
           "oddOpen": 1.58,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -118,7 +120,8 @@
             "Ipswich Town marque 0,2 et Chelsea 2,2 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,9 buts ; 1/2 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
         },
         {
           "id": "560721-1X",
@@ -153,10 +156,11 @@
             "Bournemouth (12e) : 0 victoire sur ses 5 derniers matchs ; Crystal Palace a gagné 0 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 1.03
+          "adjusted": 1.03,
+          "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
         }
       ],
-      "odd": 3.75,
+      "odd": 4.07,
       "oddOpen": 3.75,
       "prob": 0.246,
       "status": "pending"
@@ -307,7 +311,7 @@
       },
       "market": "1X",
       "label": "Newcastle ou nul",
-      "odd": 1.22,
+      "odd": 1.25,
       "oddOpen": 1.22,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -320,7 +324,8 @@
         "Nottingham (14e) : 1 victoire sur ses 5 derniers matchs ; Newcastle a gagné 4 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.03
+      "adjusted": 1.03,
+      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
     },
     {
       "id": "560721-X2",
@@ -342,7 +347,7 @@
       },
       "market": "X2",
       "label": "Nul ou Bournemouth",
-      "odd": 1.2,
+      "odd": 1.25,
       "oddOpen": 1.2,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -355,7 +360,8 @@
         "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs ; Bournemouth a gagné 2 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.03
+      "adjusted": 1.03,
+      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
     },
     {
       "id": "560718-O25",
@@ -377,7 +383,7 @@
       },
       "market": "O25",
       "label": "Plus de 2,5 buts",
-      "odd": 1.58,
+      "odd": 1.63,
       "oddOpen": 1.58,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
@@ -389,7 +395,8 @@
         "Ipswich Town marque 0,2 et Chelsea 2,2 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,9 buts ; 1/2 face-à-face à 3 buts ou plus."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
     },
     {
       "id": "560713-O25",
@@ -411,7 +418,7 @@
       },
       "market": "O25",
       "label": "Plus de 2,5 buts",
-      "odd": 1.48,
+      "odd": 1.5,
       "oddOpen": 1.48,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
@@ -423,7 +430,8 @@
         "Coventry City marque 1,0 et Brentford 1,0 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,2 buts ; 0/2 face-à-face à 3 buts ou plus."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
     },
     {
       "id": "560717-O25",
@@ -445,7 +453,7 @@
       },
       "market": "O25",
       "label": "Plus de 2,5 buts",
-      "odd": 1.53,
+      "odd": 1.62,
       "oddOpen": 1.53,
       "oddSource": "Moyenne FR",
       "oddApprox": false,
@@ -457,7 +465,8 @@
         "Man United marque 1,8 et Sunderland 1,6 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 2,8 buts ; 0/2 face-à-face à 3 buts ou plus."
       ],
-      "status": "pending"
+      "status": "pending",
+      "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
     },
     {
       "id": "560712-2",
@@ -492,7 +501,8 @@
         "Fulham (18e) : 0 victoire sur ses 5 derniers matchs ; Arsenal a gagné 3 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 0.859
+      "adjusted": 0.859,
+      "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
     },
     {
       "id": "nhl_82accebb69088402498766087ab25628-OV",
@@ -535,5 +545,6 @@
     "europe": 7,
     "nuit": 5
   },
-  "updatedAt": "2026-12-30T07:33:18.058Z"
+  "updatedAt": "2026-12-30T15:51:52.826Z",
+  "oddsUpdatedAt": "2026-12-30T15:51:52.825Z"
 }
