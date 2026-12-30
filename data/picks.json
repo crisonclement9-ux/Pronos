@@ -35,9 +35,10 @@
         "Aston Villa (6e) : 3 victoires sur ses 5 derniers matchs.",
         "Liverpool (5e) : 1 victoire sur ses 5 derniers matchs ; Aston Villa a gagné 1 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "lost",
       "adjusted": 1.03,
-      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
+      "oddUpdatedAt": "2026-12-30T15:51:52.824Z",
+      "score": "2-5"
     }
   ],
   "grosse": [],
@@ -84,9 +85,10 @@
             "Aston Villa (6e) : 3 victoires sur ses 5 derniers matchs.",
             "Liverpool (5e) : 1 victoire sur ses 5 derniers matchs ; Aston Villa a gagné 1 des 5 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 1.03,
-          "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
+          "oddUpdatedAt": "2026-12-30T15:51:52.825Z",
+          "score": "2-5"
         },
         {
           "id": "560718-O25",
@@ -120,8 +122,9 @@
             "Ipswich Town marque 0,2 et Chelsea 2,2 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,9 buts ; 1/2 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
+          "status": "won",
+          "oddUpdatedAt": "2026-12-30T15:51:52.825Z",
+          "score": "0-4"
         },
         {
           "id": "560721-1X",
@@ -155,15 +158,16 @@
             "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs.",
             "Bournemouth (12e) : 0 victoire sur ses 5 derniers matchs ; Crystal Palace a gagné 0 des 5 derniers face-à-face."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 1.03,
-          "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
+          "oddUpdatedAt": "2026-12-30T15:51:52.825Z",
+          "score": "0-2"
         }
       ],
       "odd": 4.07,
       "oddOpen": 3.75,
       "prob": 0.246,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "id": "combo-2026-12-30-nuit-moyen",
@@ -359,9 +363,10 @@
         "Bournemouth (12e) : 0 victoire sur ses 5 derniers matchs.",
         "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs ; Bournemouth a gagné 2 des 5 derniers face-à-face."
       ],
-      "status": "pending",
+      "status": "won",
       "adjusted": 1.03,
-      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
+      "oddUpdatedAt": "2026-12-30T15:51:52.824Z",
+      "score": "0-2"
     },
     {
       "id": "560718-O25",
@@ -395,8 +400,9 @@
         "Ipswich Town marque 0,2 et Chelsea 2,2 but(s) par match sur leurs 5 derniers.",
         "Total attendu ≈ 3,9 buts ; 1/2 face-à-face à 3 buts ou plus."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
+      "status": "won",
+      "oddUpdatedAt": "2026-12-30T15:51:52.824Z",
+      "score": "0-4"
     },
     {
       "id": "560713-O25",
@@ -545,6 +551,6 @@
     "europe": 7,
     "nuit": 5
   },
-  "updatedAt": "2026-12-30T15:51:52.826Z",
+  "updatedAt": "2026-12-30T23:18:52.438Z",
   "oddsUpdatedAt": "2026-12-30T15:51:52.825Z"
 }
