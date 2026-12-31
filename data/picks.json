@@ -1,556 +1,176 @@
 {
   "version": 5,
-  "date": "2026-12-30",
-  "analysedMatches": 12,
-  "safe": [
-    {
-      "id": "560714-1X",
-      "type": "safe",
-      "matchId": 560714,
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T20:15:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Aston Villa",
-        "fullName": "Aston Villa FC",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "away": {
-        "name": "Liverpool",
-        "fullName": "Liverpool FC",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "market": "1X",
-      "label": "Aston Villa ou nul",
-      "odd": 1.45,
-      "oddOpen": 1.38,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.693,
-      "pModel": 0.712,
-      "value": -0.044,
-      "confidence": 3,
-      "analysis": [
-        "Aston Villa (6e) : 3 victoires sur ses 5 derniers matchs.",
-        "Liverpool (5e) : 1 victoire sur ses 5 derniers matchs ; Aston Villa a gagné 1 des 5 derniers face-à-face."
-      ],
-      "status": "lost",
-      "adjusted": 1.03,
-      "oddUpdatedAt": "2026-12-30T15:51:52.824Z",
-      "score": "2-5"
-    }
-  ],
+  "date": "2026-12-31",
+  "analysedMatches": 8,
+  "safe": [],
   "grosse": [],
   "combos": [
     {
-      "id": "combo-2026-12-30-moyen",
-      "type": "combo",
-      "level": "moyen",
-      "universe": "europe",
-      "name": "Combiné moyen",
-      "icon": "⚖️",
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "legs": [
-        {
-          "id": "560714-1X",
-          "type": "leg",
-          "matchId": 560714,
-          "date": "2026-12-30",
-          "kickoff": "2026-12-30T20:15:00Z",
-          "competition": "PL",
-          "competitionName": "Premier League",
-          "home": {
-            "name": "Aston Villa",
-            "fullName": "Aston Villa FC",
-            "crest": "https://crests.football-data.org/58.png"
-          },
-          "away": {
-            "name": "Liverpool",
-            "fullName": "Liverpool FC",
-            "crest": "https://crests.football-data.org/64.png"
-          },
-          "market": "1X",
-          "label": "Aston Villa ou nul",
-          "odd": 1.45,
-          "oddOpen": 1.38,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.693,
-          "pModel": 0.712,
-          "value": -0.044,
-          "confidence": 3,
-          "analysis": [
-            "Aston Villa (6e) : 3 victoires sur ses 5 derniers matchs.",
-            "Liverpool (5e) : 1 victoire sur ses 5 derniers matchs ; Aston Villa a gagné 1 des 5 derniers face-à-face."
-          ],
-          "status": "lost",
-          "adjusted": 1.03,
-          "oddUpdatedAt": "2026-12-30T15:51:52.825Z",
-          "score": "2-5"
-        },
-        {
-          "id": "560718-O25",
-          "type": "leg",
-          "matchId": 560718,
-          "date": "2026-12-30",
-          "kickoff": "2026-12-30T20:15:00Z",
-          "competition": "PL",
-          "competitionName": "Premier League",
-          "home": {
-            "name": "Ipswich Town",
-            "fullName": "Ipswich Town FC",
-            "crest": "https://crests.football-data.org/349.png"
-          },
-          "away": {
-            "name": "Chelsea",
-            "fullName": "Chelsea FC",
-            "crest": "https://crests.football-data.org/61.png"
-          },
-          "market": "O25",
-          "label": "Plus de 2,5 buts",
-          "odd": 1.63,
-          "oddOpen": 1.58,
-          "oddSource": "Moyenne FR",
-          "oddApprox": false,
-          "prob": 0.652,
-          "pModel": 0.746,
-          "value": 0.03,
-          "confidence": 2,
-          "analysis": [
-            "Ipswich Town marque 0,2 et Chelsea 2,2 but(s) par match sur leurs 5 derniers.",
-            "Total attendu ≈ 3,9 buts ; 1/2 face-à-face à 3 buts ou plus."
-          ],
-          "status": "won",
-          "oddUpdatedAt": "2026-12-30T15:51:52.825Z",
-          "score": "0-4"
-        },
-        {
-          "id": "560721-1X",
-          "type": "leg",
-          "matchId": 560721,
-          "date": "2026-12-30",
-          "kickoff": "2026-12-30T19:30:00Z",
-          "competition": "PL",
-          "competitionName": "Premier League",
-          "home": {
-            "name": "Crystal Palace",
-            "fullName": "Crystal Palace FC",
-            "crest": "https://crests.football-data.org/354.png"
-          },
-          "away": {
-            "name": "Bournemouth",
-            "fullName": "AFC Bournemouth",
-            "crest": "https://crests.football-data.org/bournemouth.png"
-          },
-          "market": "1X",
-          "label": "Crystal Palace ou nul",
-          "odd": 1.72,
-          "oddOpen": 1.72,
-          "oddSource": "Winamax",
-          "oddApprox": true,
-          "prob": 0.544,
-          "pModel": 0.538,
-          "value": -0.065,
-          "confidence": 1,
-          "analysis": [
-            "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs.",
-            "Bournemouth (12e) : 0 victoire sur ses 5 derniers matchs ; Crystal Palace a gagné 0 des 5 derniers face-à-face."
-          ],
-          "status": "lost",
-          "adjusted": 1.03,
-          "oddUpdatedAt": "2026-12-30T15:51:52.825Z",
-          "score": "0-2"
-        }
-      ],
-      "odd": 4.07,
-      "oddOpen": 3.75,
-      "prob": 0.246,
-      "status": "lost"
-    },
-    {
-      "id": "combo-2026-12-30-nuit-moyen",
+      "id": "combo-2026-12-31-nuit-moyen",
       "type": "combo",
       "level": "moyen",
       "universe": "nuit",
       "name": "Combiné moyen",
       "icon": "⚖️",
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T21:10:00Z",
+      "date": "2026-12-31",
+      "kickoff": "2026-12-31T19:10:00Z",
       "legs": [
         {
-          "id": "nhl_82accebb69088402498766087ab25628-OV",
+          "id": "nhl_9a7c53c18b811a8aff90aaea0aff9b3f-A",
           "type": "leg",
-          "matchId": "nhl_82accebb69088402498766087ab25628",
+          "matchId": "nhl_9a7c53c18b811a8aff90aaea0aff9b3f",
           "sport": "nhl",
-          "date": "2026-12-30",
-          "kickoff": "2026-12-30T21:10:00Z",
+          "date": "2026-12-31",
+          "kickoff": "2026-12-31T19:10:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "New York Islanders",
-            "fullName": "New York Islanders",
+            "name": "Detroit Red Wings",
+            "fullName": "Detroit Red Wings",
             "crest": null
           },
           "away": {
-            "name": "Washington Capitals",
-            "fullName": "Washington Capitals",
+            "name": "Carolina Hurricanes",
+            "fullName": "Carolina Hurricanes",
             "crest": null
           },
-          "market": "OV",
-          "line": 5.5,
-          "label": "Plus de 5,5 buts",
-          "odd": 1.51,
-          "oddOpen": 1.51,
-          "oddSource": "Moyenne FR",
-          "oddApprox": false,
-          "prob": 0.56,
-          "pModel": 0.571,
-          "value": -0.155,
+          "market": "A",
+          "label": "Victoire Carolina Hurricanes",
+          "odd": 1.38,
+          "oddOpen": 1.38,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.57,
+          "pModel": 0.659,
+          "value": -0.214,
           "confidence": 1,
           "analysis": [
-            "Buts attendus : 2,8 pour New York Islanders, 3,3 pour Washington Capitals.",
-            "Total attendu ≈ 6,3 buts pour une ligne à 5,5."
+            "Carolina Hurricanes (30-6-3, 15-4-1 à l'extérieur) : 4,0 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
+            "Detroit Red Wings (15-20-5, 8-10-3 à domicile) : 2,9 buts marqués, 3,0 encaissés ; 10 derniers : 5-3-2."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.859
         },
         {
-          "id": "nhl_07ccd6d514e65a8a31a3dd41323b6560-OV",
+          "id": "nhl_66a76c7f11627c9a53b23b6e705da200-H",
           "type": "leg",
-          "matchId": "nhl_07ccd6d514e65a8a31a3dd41323b6560",
+          "matchId": "nhl_66a76c7f11627c9a53b23b6e705da200",
           "sport": "nhl",
-          "date": "2026-12-30",
-          "kickoff": "2026-12-31T00:10:00Z",
+          "date": "2026-12-31",
+          "kickoff": "2026-12-31T19:10:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Florida Panthers",
-            "fullName": "Florida Panthers",
+            "name": "Ottawa Senators",
+            "fullName": "Ottawa Senators",
             "crest": null
           },
           "away": {
-            "name": "Buffalo Sabres",
-            "fullName": "Buffalo Sabres",
+            "name": "Pittsburgh Penguins",
+            "fullName": "Pittsburgh Penguins",
             "crest": null
           },
-          "market": "OV",
-          "line": 6.5,
-          "label": "Plus de 6,5 buts",
-          "odd": 1.65,
-          "oddOpen": 1.65,
-          "oddSource": "Moyenne FR",
-          "oddApprox": false,
-          "prob": 0.542,
-          "pModel": 0.581,
-          "value": -0.106,
+          "market": "H",
+          "label": "Victoire Ottawa Senators",
+          "odd": 1.47,
+          "oddOpen": 1.47,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.53,
+          "pModel": 0.608,
+          "value": -0.221,
           "confidence": 1,
           "analysis": [
-            "Buts attendus : 3,6 pour Florida Panthers, 3,3 pour Buffalo Sabres.",
-            "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
+            "Ottawa Senators (24-11-5, 13-4-4 à domicile) : 3,3 buts marqués, 2,8 encaissés ; 10 derniers : 6-2-2.",
+            "Pittsburgh Penguins (15-21-3, 6-11-1 à l'extérieur) : 2,9 buts marqués, 3,6 encaissés ; 10 derniers : 5-4-1."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.859
         },
         {
-          "id": "nhl_52c5f49ae1d74d56519ccc29c09e94ce-UN",
+          "id": "nhl_a2c4b2d6dca9176a28784f7708b9082d-H",
           "type": "leg",
-          "matchId": "nhl_52c5f49ae1d74d56519ccc29c09e94ce",
+          "matchId": "nhl_a2c4b2d6dca9176a28784f7708b9082d",
           "sport": "nhl",
-          "date": "2026-12-30",
-          "kickoff": "2026-12-31T00:40:00Z",
+          "date": "2026-12-31",
+          "kickoff": "2027-01-01T02:10:00Z",
           "competition": "NHL",
           "competitionName": "NHL",
           "home": {
-            "name": "Boston Bruins",
-            "fullName": "Boston Bruins",
+            "name": "Dallas Stars",
+            "fullName": "Dallas Stars",
             "crest": null
           },
           "away": {
-            "name": "Edmonton Oilers",
-            "fullName": "Edmonton Oilers",
+            "name": "New York Rangers",
+            "fullName": "New York Rangers",
             "crest": null
           },
-          "market": "UN",
-          "line": 6.5,
-          "label": "Moins de 6,5 buts",
-          "odd": 1.58,
-          "oddOpen": 1.58,
-          "oddSource": "Moyenne FR",
-          "oddApprox": false,
-          "prob": 0.501,
-          "pModel": 0.48,
-          "value": -0.208,
+          "market": "H",
+          "label": "Victoire Dallas Stars",
+          "odd": 1.61,
+          "oddOpen": 1.61,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.505,
+          "pModel": 0.607,
+          "value": -0.187,
           "confidence": 1,
           "analysis": [
-            "Buts attendus : 2,8 pour Boston Bruins, 3,7 pour Edmonton Oilers.",
-            "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
+            "Dallas Stars (22-13-3, 13-7-0 à domicile) : 3,1 buts marqués, 2,6 encaissés ; 10 derniers : 5-4-1.",
+            "New York Rangers (21-16-3, 7-10-2 à l'extérieur) : 2,3 buts marqués, 3,3 encaissés ; 10 derniers : 6-3-1."
           ],
-          "status": "pending"
+          "status": "pending",
+          "adjusted": 0.859
         }
       ],
-      "odd": 3.94,
-      "oddOpen": 3.94,
-      "prob": 0.152,
+      "odd": 3.27,
+      "oddOpen": 3.27,
+      "prob": 0.153,
       "status": "pending"
     }
   ],
   "others": [
     {
-      "id": "560715-1X",
+      "id": "nhl_9a7c53c18b811a8aff90aaea0aff9b3f-A",
       "type": "option",
-      "matchId": 560715,
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Newcastle",
-        "fullName": "Newcastle United FC",
-        "crest": "https://crests.football-data.org/67.png"
-      },
-      "away": {
-        "name": "Nottingham",
-        "fullName": "Nottingham Forest FC",
-        "crest": "https://crests.football-data.org/351.png"
-      },
-      "market": "1X",
-      "label": "Newcastle ou nul",
-      "odd": 1.25,
-      "oddOpen": 1.22,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.807,
-      "pModel": 0.83,
-      "value": -0.016,
-      "confidence": 5,
-      "analysis": [
-        "Newcastle (9e) : 3 victoires sur ses 5 derniers matchs.",
-        "Nottingham (14e) : 1 victoire sur ses 5 derniers matchs ; Newcastle a gagné 4 des 5 derniers face-à-face."
-      ],
-      "status": "pending",
-      "adjusted": 1.03,
-      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
-    },
-    {
-      "id": "560721-X2",
-      "type": "option",
-      "matchId": 560721,
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Crystal Palace",
-        "fullName": "Crystal Palace FC",
-        "crest": "https://crests.football-data.org/354.png"
-      },
-      "away": {
-        "name": "Bournemouth",
-        "fullName": "AFC Bournemouth",
-        "crest": "https://crests.football-data.org/bournemouth.png"
-      },
-      "market": "X2",
-      "label": "Nul ou Bournemouth",
-      "odd": 1.25,
-      "oddOpen": 1.2,
-      "oddSource": "Winamax",
-      "oddApprox": true,
-      "prob": 0.737,
-      "pModel": 0.69,
-      "value": -0.115,
-      "confidence": 4,
-      "analysis": [
-        "Bournemouth (12e) : 0 victoire sur ses 5 derniers matchs.",
-        "Crystal Palace (19e) : 1 victoire sur ses 5 derniers matchs ; Bournemouth a gagné 2 des 5 derniers face-à-face."
-      ],
-      "status": "won",
-      "adjusted": 1.03,
-      "oddUpdatedAt": "2026-12-30T15:51:52.824Z",
-      "score": "0-2"
-    },
-    {
-      "id": "560718-O25",
-      "type": "option",
-      "matchId": 560718,
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T20:15:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Ipswich Town",
-        "fullName": "Ipswich Town FC",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "away": {
-        "name": "Chelsea",
-        "fullName": "Chelsea FC",
-        "crest": "https://crests.football-data.org/61.png"
-      },
-      "market": "O25",
-      "label": "Plus de 2,5 buts",
-      "odd": 1.63,
-      "oddOpen": 1.58,
-      "oddSource": "Moyenne FR",
-      "oddApprox": false,
-      "prob": 0.652,
-      "pModel": 0.746,
-      "value": 0.03,
-      "confidence": 2,
-      "analysis": [
-        "Ipswich Town marque 0,2 et Chelsea 2,2 but(s) par match sur leurs 5 derniers.",
-        "Total attendu ≈ 3,9 buts ; 1/2 face-à-face à 3 buts ou plus."
-      ],
-      "status": "won",
-      "oddUpdatedAt": "2026-12-30T15:51:52.824Z",
-      "score": "0-4"
-    },
-    {
-      "id": "560713-O25",
-      "type": "option",
-      "matchId": 560713,
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Coventry City",
-        "fullName": "Coventry City FC",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "away": {
-        "name": "Brentford",
-        "fullName": "Brentford FC",
-        "crest": "https://crests.football-data.org/402.png"
-      },
-      "market": "O25",
-      "label": "Plus de 2,5 buts",
-      "odd": 1.5,
-      "oddOpen": 1.48,
-      "oddSource": "Moyenne FR",
-      "oddApprox": false,
-      "prob": 0.601,
-      "pModel": 0.61,
-      "value": -0.11,
-      "confidence": 1,
-      "analysis": [
-        "Coventry City marque 1,0 et Brentford 1,0 but(s) par match sur leurs 5 derniers.",
-        "Total attendu ≈ 3,2 buts ; 0/2 face-à-face à 3 buts ou plus."
-      ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-30T15:51:52.824Z"
-    },
-    {
-      "id": "560717-O25",
-      "type": "option",
-      "matchId": 560717,
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Man United",
-        "fullName": "Manchester United FC",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "name": "Sunderland",
-        "fullName": "Sunderland AFC",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "market": "O25",
-      "label": "Plus de 2,5 buts",
-      "odd": 1.62,
-      "oddOpen": 1.53,
-      "oddSource": "Moyenne FR",
-      "oddApprox": false,
-      "prob": 0.557,
-      "pModel": 0.54,
-      "value": -0.148,
-      "confidence": 1,
-      "analysis": [
-        "Man United marque 1,8 et Sunderland 1,6 but(s) par match sur leurs 5 derniers.",
-        "Total attendu ≈ 2,8 buts ; 0/2 face-à-face à 3 buts ou plus."
-      ],
-      "status": "pending",
-      "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
-    },
-    {
-      "id": "560712-2",
-      "type": "option",
-      "matchId": 560712,
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "competitionName": "Premier League",
-      "home": {
-        "name": "Fulham",
-        "fullName": "Fulham FC",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "away": {
-        "name": "Arsenal",
-        "fullName": "Arsenal FC",
-        "crest": "https://crests.football-data.org/57.png"
-      },
-      "market": "2",
-      "label": "Victoire Arsenal",
-      "odd": 1.49,
-      "oddOpen": 1.49,
-      "oddSource": "Winamax",
-      "oddApprox": false,
-      "prob": 0.551,
-      "pModel": 0.667,
-      "value": -0.178,
-      "confidence": 1,
-      "analysis": [
-        "Arsenal (1er) : 2 victoires sur ses 5 derniers matchs.",
-        "Fulham (18e) : 0 victoire sur ses 5 derniers matchs ; Arsenal a gagné 3 des 5 derniers face-à-face."
-      ],
-      "status": "pending",
-      "adjusted": 0.859,
-      "oddUpdatedAt": "2026-12-30T15:51:52.825Z"
-    },
-    {
-      "id": "nhl_82accebb69088402498766087ab25628-OV",
-      "type": "option",
-      "matchId": "nhl_82accebb69088402498766087ab25628",
+      "matchId": "nhl_9a7c53c18b811a8aff90aaea0aff9b3f",
       "sport": "nhl",
-      "date": "2026-12-30",
-      "kickoff": "2026-12-30T21:10:00Z",
+      "date": "2026-12-31",
+      "kickoff": "2026-12-31T19:10:00Z",
       "competition": "NHL",
       "competitionName": "NHL",
       "home": {
-        "name": "New York Islanders",
-        "fullName": "New York Islanders",
+        "name": "Detroit Red Wings",
+        "fullName": "Detroit Red Wings",
         "crest": null
       },
       "away": {
-        "name": "Washington Capitals",
-        "fullName": "Washington Capitals",
+        "name": "Carolina Hurricanes",
+        "fullName": "Carolina Hurricanes",
         "crest": null
       },
-      "market": "OV",
-      "line": 5.5,
-      "label": "Plus de 5,5 buts",
-      "odd": 1.51,
-      "oddOpen": 1.51,
-      "oddSource": "Moyenne FR",
-      "oddApprox": false,
-      "prob": 0.56,
-      "pModel": 0.571,
-      "value": -0.155,
+      "market": "A",
+      "label": "Victoire Carolina Hurricanes",
+      "odd": 1.38,
+      "oddOpen": 1.38,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.57,
+      "pModel": 0.659,
+      "value": -0.214,
       "confidence": 1,
       "analysis": [
-        "Buts attendus : 2,8 pour New York Islanders, 3,3 pour Washington Capitals.",
-        "Total attendu ≈ 6,3 buts pour une ligne à 5,5."
+        "Carolina Hurricanes (30-6-3, 15-4-1 à l'extérieur) : 4,0 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
+        "Detroit Red Wings (15-20-5, 8-10-3 à domicile) : 2,9 buts marqués, 3,0 encaissés ; 10 derniers : 5-3-2."
       ],
-      "status": "pending"
+      "status": "pending",
+      "adjusted": 0.859
     }
   ],
   "counts": {
-    "europe": 7,
-    "nuit": 5
+    "europe": 0,
+    "nuit": 8
   },
-  "updatedAt": "2026-12-31T00:22:20.795Z",
-  "oddsUpdatedAt": "2026-12-30T15:51:52.825Z"
+  "updatedAt": "2026-12-31T06:02:11.831Z"
 }

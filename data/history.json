@@ -2467,18 +2467,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 63,
-      "won": 16,
+      "total": 64,
+      "won": 17,
       "lost": 47,
-      "rate": 0.254,
-      "profit": -12.49,
-      "roi": -0.198
+      "rate": 0.266,
+      "profit": -9.55,
+      "roi": -0.149
     },
     "all": {
-      "profit": -20.85
+      "profit": -17.91
     }
   },
-  "updatedAt": "2026-12-31T00:22:20.796Z",
+  "updatedAt": "2026-12-31T06:02:11.832Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -11695,7 +11695,8 @@
             "Buts attendus : 2,8 pour New York Islanders, 3,3 pour Washington Capitals.",
             "Total attendu ≈ 6,3 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "2-4"
         },
         {
           "id": "nhl_07ccd6d514e65a8a31a3dd41323b6560-OV",
@@ -11731,7 +11732,8 @@
             "Buts attendus : 3,6 pour Florida Panthers, 3,3 pour Buffalo Sabres.",
             "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "4-3"
         },
         {
           "id": "nhl_52c5f49ae1d74d56519ccc29c09e94ce-UN",
@@ -11767,12 +11769,137 @@
             "Buts attendus : 2,8 pour Boston Bruins, 3,7 pour Edmonton Oilers.",
             "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "won",
+          "score": "1-4"
         }
       ],
       "odd": 3.94,
       "oddOpen": 3.94,
       "prob": 0.152,
+      "status": "won"
+    },
+    {
+      "id": "combo-2026-12-31-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2026-12-31",
+      "kickoff": "2026-12-31T19:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_9a7c53c18b811a8aff90aaea0aff9b3f-A",
+          "type": "leg",
+          "matchId": "nhl_9a7c53c18b811a8aff90aaea0aff9b3f",
+          "sport": "nhl",
+          "date": "2026-12-31",
+          "kickoff": "2026-12-31T19:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Detroit Red Wings",
+            "fullName": "Detroit Red Wings",
+            "crest": null
+          },
+          "away": {
+            "name": "Carolina Hurricanes",
+            "fullName": "Carolina Hurricanes",
+            "crest": null
+          },
+          "market": "A",
+          "label": "Victoire Carolina Hurricanes",
+          "odd": 1.38,
+          "oddOpen": 1.38,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.57,
+          "pModel": 0.659,
+          "value": -0.214,
+          "confidence": 1,
+          "analysis": [
+            "Carolina Hurricanes (30-6-3, 15-4-1 à l'extérieur) : 4,0 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
+            "Detroit Red Wings (15-20-5, 8-10-3 à domicile) : 2,9 buts marqués, 3,0 encaissés ; 10 derniers : 5-3-2."
+          ],
+          "status": "pending",
+          "adjusted": 0.859
+        },
+        {
+          "id": "nhl_66a76c7f11627c9a53b23b6e705da200-H",
+          "type": "leg",
+          "matchId": "nhl_66a76c7f11627c9a53b23b6e705da200",
+          "sport": "nhl",
+          "date": "2026-12-31",
+          "kickoff": "2026-12-31T19:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Ottawa Senators",
+            "fullName": "Ottawa Senators",
+            "crest": null
+          },
+          "away": {
+            "name": "Pittsburgh Penguins",
+            "fullName": "Pittsburgh Penguins",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Ottawa Senators",
+          "odd": 1.47,
+          "oddOpen": 1.47,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.53,
+          "pModel": 0.608,
+          "value": -0.221,
+          "confidence": 1,
+          "analysis": [
+            "Ottawa Senators (24-11-5, 13-4-4 à domicile) : 3,3 buts marqués, 2,8 encaissés ; 10 derniers : 6-2-2.",
+            "Pittsburgh Penguins (15-21-3, 6-11-1 à l'extérieur) : 2,9 buts marqués, 3,6 encaissés ; 10 derniers : 5-4-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.859
+        },
+        {
+          "id": "nhl_a2c4b2d6dca9176a28784f7708b9082d-H",
+          "type": "leg",
+          "matchId": "nhl_a2c4b2d6dca9176a28784f7708b9082d",
+          "sport": "nhl",
+          "date": "2026-12-31",
+          "kickoff": "2027-01-01T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Dallas Stars",
+            "fullName": "Dallas Stars",
+            "crest": null
+          },
+          "away": {
+            "name": "New York Rangers",
+            "fullName": "New York Rangers",
+            "crest": null
+          },
+          "market": "H",
+          "label": "Victoire Dallas Stars",
+          "odd": 1.61,
+          "oddOpen": 1.61,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.505,
+          "pModel": 0.607,
+          "value": -0.187,
+          "confidence": 1,
+          "analysis": [
+            "Dallas Stars (22-13-3, 13-7-0 à domicile) : 3,1 buts marqués, 2,6 encaissés ; 10 derniers : 5-4-1.",
+            "New York Rangers (21-16-3, 7-10-2 à l'extérieur) : 2,3 buts marqués, 3,3 encaissés ; 10 derniers : 6-3-1."
+          ],
+          "status": "pending",
+          "adjusted": 0.859
+        }
+      ],
+      "odd": 3.27,
+      "oddOpen": 3.27,
+      "prob": 0.153,
       "status": "pending"
     }
   ]
