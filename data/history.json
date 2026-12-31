@@ -2478,7 +2478,7 @@
       "profit": -17.91
     }
   },
-  "updatedAt": "2026-12-31T15:49:31.218Z",
+  "updatedAt": "2026-12-31T23:17:35.811Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -11821,9 +11821,10 @@
             "Carolina Hurricanes (30-6-3, 15-4-1 à l'extérieur) : 4,0 buts marqués, 2,4 encaissés ; 10 derniers : 8-2-0.",
             "Detroit Red Wings (15-20-5, 8-10-3 à domicile) : 2,9 buts marqués, 3,0 encaissés ; 10 derniers : 5-3-2."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.859,
-          "oddUpdatedAt": "2026-12-31T15:49:31.216Z"
+          "oddUpdatedAt": "2026-12-31T15:49:31.216Z",
+          "score": "3-5"
         },
         {
           "id": "nhl_66a76c7f11627c9a53b23b6e705da200-H",
@@ -11858,9 +11859,10 @@
             "Ottawa Senators (24-11-5, 13-4-4 à domicile) : 3,3 buts marqués, 2,8 encaissés ; 10 derniers : 6-2-2.",
             "Pittsburgh Penguins (15-21-3, 6-11-1 à l'extérieur) : 2,9 buts marqués, 3,6 encaissés ; 10 derniers : 5-4-1."
           ],
-          "status": "pending",
+          "status": "won",
           "adjusted": 0.859,
-          "oddUpdatedAt": "2026-12-31T15:49:31.216Z"
+          "oddUpdatedAt": "2026-12-31T15:49:31.216Z",
+          "score": "6-3"
         },
         {
           "id": "nhl_a2c4b2d6dca9176a28784f7708b9082d-H",
