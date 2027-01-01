@@ -2467,18 +2467,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 64,
+      "total": 65,
       "won": 17,
-      "lost": 47,
-      "rate": 0.266,
-      "profit": -9.55,
-      "roi": -0.149
+      "lost": 48,
+      "rate": 0.262,
+      "profit": -10.55,
+      "roi": -0.162
     },
     "all": {
-      "profit": -17.91
+      "profit": -18.91
     }
   },
-  "updatedAt": "2027-01-01T00:21:43.621Z",
+  "updatedAt": "2027-01-01T06:07:19.348Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -11897,14 +11897,139 @@
             "Dallas Stars (22-13-3, 13-7-0 à domicile) : 3,1 buts marqués, 2,6 encaissés ; 10 derniers : 5-4-1.",
             "New York Rangers (21-16-3, 7-10-2 à l'extérieur) : 2,3 buts marqués, 3,3 encaissés ; 10 derniers : 6-3-1."
           ],
-          "status": "pending",
+          "status": "lost",
           "adjusted": 0.859,
-          "oddUpdatedAt": "2026-12-31T15:49:31.216Z"
+          "oddUpdatedAt": "2026-12-31T15:49:31.216Z",
+          "score": "4-5"
         }
       ],
       "odd": 3.21,
       "oddOpen": 3.27,
       "prob": 0.153,
+      "status": "lost"
+    },
+    {
+      "id": "combo-2027-01-01-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2027-01-01",
+      "kickoff": "2027-01-01T19:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_5ee4c90ae3b0e36645afdfc5b4e6ce29-OV",
+          "type": "leg",
+          "matchId": "nhl_5ee4c90ae3b0e36645afdfc5b4e6ce29",
+          "sport": "nhl",
+          "date": "2027-01-01",
+          "kickoff": "2027-01-01T21:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Anaheim Ducks",
+            "fullName": "Anaheim Ducks",
+            "crest": null
+          },
+          "away": {
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.53,
+          "oddOpen": 1.53,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.609,
+          "pModel": 0.676,
+          "value": -0.068,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,8 pour Anaheim Ducks, 3,7 pour New Jersey Devils.",
+            "Total attendu ≈ 7,7 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_f40f7bd395573df6789eb2a286f9ea4f-UN",
+          "type": "leg",
+          "matchId": "nhl_f40f7bd395573df6789eb2a286f9ea4f",
+          "sport": "nhl",
+          "date": "2027-01-01",
+          "kickoff": "2027-01-01T19:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Nashville Predators",
+            "fullName": "Nashville Predators",
+            "crest": null
+          },
+          "away": {
+            "name": "Florida Panthers",
+            "fullName": "Florida Panthers",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.53,
+          "oddOpen": 1.53,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.554,
+          "pModel": 0.565,
+          "value": -0.153,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,0 pour Nashville Predators, 3,0 pour Florida Panthers.",
+            "Total attendu ≈ 6,1 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_641e60c8f48f57a221fc315cb5330534-UN",
+          "type": "leg",
+          "matchId": "nhl_641e60c8f48f57a221fc315cb5330534",
+          "sport": "nhl",
+          "date": "2027-01-01",
+          "kickoff": "2027-01-01T21:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "San Jose Sharks",
+            "fullName": "San Jose Sharks",
+            "crest": null
+          },
+          "away": {
+            "name": "Philadelphia Flyers",
+            "fullName": "Philadelphia Flyers",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.55,
+          "oddOpen": 1.55,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.553,
+          "pModel": 0.577,
+          "value": -0.142,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,2 pour San Jose Sharks, 2,6 pour Philadelphia Flyers.",
+            "Total attendu ≈ 6,0 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 3.63,
+      "oddOpen": 3.63,
+      "prob": 0.187,
       "status": "pending"
     }
   ]
