@@ -2478,7 +2478,7 @@
       "profit": -18.91
     }
   },
-  "updatedAt": "2027-01-01T07:37:33.166Z",
+  "updatedAt": "2027-01-01T15:50:04.514Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -11952,7 +11952,8 @@
             "Buts attendus : 3,8 pour Anaheim Ducks, 3,7 pour New Jersey Devils.",
             "Total attendu ≈ 7,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-01T15:50:04.512Z"
         },
         {
           "id": "nhl_f40f7bd395573df6789eb2a286f9ea4f-UN",
@@ -11988,7 +11989,8 @@
             "Buts attendus : 3,0 pour Nashville Predators, 3,0 pour Florida Panthers.",
             "Total attendu ≈ 6,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-01T15:50:04.512Z"
         },
         {
           "id": "nhl_641e60c8f48f57a221fc315cb5330534-UN",
@@ -12024,7 +12026,8 @@
             "Buts attendus : 3,2 pour San Jose Sharks, 2,6 pour Philadelphia Flyers.",
             "Total attendu ≈ 6,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-01T15:50:04.513Z"
         }
       ],
       "odd": 3.63,
