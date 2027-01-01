@@ -2467,18 +2467,18 @@
       "roi": -0.341
     },
     "combo": {
-      "total": 65,
+      "total": 66,
       "won": 17,
-      "lost": 48,
-      "rate": 0.262,
-      "profit": -10.55,
-      "roi": -0.162
+      "lost": 49,
+      "rate": 0.258,
+      "profit": -11.55,
+      "roi": -0.175
     },
     "all": {
-      "profit": -18.91
+      "profit": -19.91
     }
   },
-  "updatedAt": "2027-01-01T15:50:04.514Z",
+  "updatedAt": "2027-01-01T23:15:28.646Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -11989,8 +11989,9 @@
             "Buts attendus : 3,0 pour Nashville Predators, 3,0 pour Florida Panthers.",
             "Total attendu ≈ 6,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2027-01-01T15:50:04.512Z"
+          "status": "lost",
+          "oddUpdatedAt": "2027-01-01T15:50:04.512Z",
+          "score": "4-3"
         },
         {
           "id": "nhl_641e60c8f48f57a221fc315cb5330534-UN",
@@ -12033,7 +12034,7 @@
       "odd": 3.63,
       "oddOpen": 3.63,
       "prob": 0.187,
-      "status": "pending"
+      "status": "lost"
     }
   ]
 }

@@ -86,8 +86,9 @@
             "Buts attendus : 3,0 pour Nashville Predators, 3,0 pour Florida Panthers.",
             "Total attendu ≈ 6,1 buts pour une ligne à 6,5."
           ],
-          "status": "pending",
-          "oddUpdatedAt": "2027-01-01T15:50:04.512Z"
+          "status": "lost",
+          "oddUpdatedAt": "2027-01-01T15:50:04.512Z",
+          "score": "4-3"
         },
         {
           "id": "nhl_641e60c8f48f57a221fc315cb5330534-UN",
@@ -130,7 +131,7 @@
       "odd": 3.63,
       "oddOpen": 3.63,
       "prob": 0.187,
-      "status": "pending"
+      "status": "lost"
     }
   ],
   "others": [
@@ -205,8 +206,9 @@
         "Buts attendus : 3,0 pour Nashville Predators, 3,0 pour Florida Panthers.",
         "Total attendu ≈ 6,1 buts pour une ligne à 6,5."
       ],
-      "status": "pending",
-      "oddUpdatedAt": "2027-01-01T15:50:04.511Z"
+      "status": "lost",
+      "oddUpdatedAt": "2027-01-01T15:50:04.511Z",
+      "score": "4-3"
     },
     {
       "id": "nhl_641e60c8f48f57a221fc315cb5330534-UN",
@@ -250,6 +252,6 @@
     "europe": 1,
     "nuit": 5
   },
-  "updatedAt": "2027-01-01T15:50:04.513Z",
+  "updatedAt": "2027-01-01T23:15:28.645Z",
   "oddsUpdatedAt": "2027-01-01T15:50:04.513Z"
 }
