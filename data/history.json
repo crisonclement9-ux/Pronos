@@ -2608,7 +2608,7 @@
       },
       "market": "1X",
       "label": "Bournemouth ou nul",
-      "odd": 1.29,
+      "odd": 1.31,
       "oddOpen": 1.29,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -2621,7 +2621,8 @@
         "Aston Villa (8e) : 3 victoires sur ses 5 derniers matchs ; Bournemouth a gagné 0 des 5 derniers face-à-face."
       ],
       "status": "pending",
-      "adjusted": 1.03
+      "adjusted": 1.03,
+      "oddUpdatedAt": "2027-01-02T15:36:37.653Z"
     },
     {
       "type": "safe",
@@ -2644,7 +2645,7 @@
       },
       "market": "H",
       "label": "Victoire Utah Mammoth",
-      "odd": 1.27,
+      "odd": 1.31,
       "oddOpen": 1.27,
       "oddSource": "Winamax",
       "oddApprox": true,
@@ -2657,7 +2658,8 @@
         "Vancouver Canucks (9-31-2, 5-15-2 à l'extérieur) : 2,4 buts marqués, 4,1 encaissés ; 10 derniers : 3-7-0."
       ],
       "status": "pending",
-      "adjusted": 0.859
+      "adjusted": 0.859,
+      "oddUpdatedAt": "2027-01-02T15:36:37.532Z"
     }
   ],
   "stats": {
@@ -2689,7 +2691,7 @@
       "profit": -19.91
     }
   },
-  "updatedAt": "2027-01-02T07:21:53.858Z",
+  "updatedAt": "2027-01-02T15:36:38.262Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -12482,7 +12484,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.54,
+          "odd": 1.51,
           "oddOpen": 1.54,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -12494,7 +12496,8 @@
             "Brest marque 1,4 et Marseille 1,8 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,1 buts ; 3/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.899Z"
         },
         {
           "id": "564807-O25",
@@ -12550,7 +12553,7 @@
           },
           "market": "O25",
           "label": "Plus de 2,5 buts",
-          "odd": 1.65,
+          "odd": 1.67,
           "oddOpen": 1.65,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -12562,7 +12565,8 @@
             "Monza marque 1,8 et Milan 1,8 but(s) par match sur leurs 5 derniers.",
             "Total attendu ≈ 3,4 buts ; 2/5 face-à-face à 3 buts ou plus."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:38.260Z"
         },
         {
           "id": "559590-X2",
@@ -12584,7 +12588,7 @@
           },
           "market": "X2",
           "label": "Nul ou Nice",
-          "odd": 1.77,
+          "odd": 1.74,
           "oddOpen": 1.77,
           "oddSource": "Winamax",
           "oddApprox": true,
@@ -12597,10 +12601,11 @@
             "Monaco (5e) : 2 victoires sur ses 5 derniers matchs ; Nice a gagné 1 des 5 derniers face-à-face."
           ],
           "status": "pending",
-          "adjusted": 1.03
+          "adjusted": 1.03,
+          "oddUpdatedAt": "2027-01-02T15:36:37.899Z"
         }
       ],
-      "odd": 7.02,
+      "odd": 6.84,
       "oddOpen": 7.02,
       "prob": 0.11,
       "status": "pending"
@@ -12649,7 +12654,8 @@
             "Buts attendus : 3,2 pour Washington Capitals, 3,3 pour Ottawa Senators.",
             "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.534Z"
         },
         {
           "id": "nhl_93a99f25db5262b0b1bf76b3c47b1b94-OV",
@@ -12685,7 +12691,8 @@
             "Buts attendus : 3,7 pour Dallas Stars, 2,5 pour Chicago Blackhawks.",
             "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.535Z"
         },
         {
           "id": "nhl_4b2e229062df9b71c197c28867f0ff33-UN",
@@ -12709,7 +12716,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.53,
+          "odd": 1.55,
           "oddOpen": 1.53,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -12721,10 +12728,11 @@
             "Buts attendus : 3,2 pour Winnipeg Jets, 2,6 pour Calgary Flames.",
             "Total attendu ≈ 6,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.535Z"
         }
       ],
-      "odd": 3.51,
+      "odd": 3.56,
       "oddOpen": 3.51,
       "prob": 0.187,
       "status": "pending"
@@ -12773,7 +12781,8 @@
             "Buts attendus : 2,6 pour Detroit Red Wings, 3,5 pour Edmonton Oilers.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.535Z"
         },
         {
           "id": "nhl_5a109fcbde347dd505fb86eb1949e97f-OV",
@@ -12797,7 +12806,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.63,
+          "odd": 1.67,
           "oddOpen": 1.63,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -12809,7 +12818,8 @@
             "Buts attendus : 3,4 pour Los Angeles Kings, 3,4 pour New Jersey Devils.",
             "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.535Z"
         },
         {
           "id": "nhl_6daa78500be74bdd05fb227e3f500bd8-OV",
@@ -12833,7 +12843,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.7,
+          "odd": 1.72,
           "oddOpen": 1.7,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -12845,7 +12855,8 @@
             "Buts attendus : 3,4 pour Vegas Golden Knights, 3,2 pour Colorado Avalanche.",
             "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.536Z"
         },
         {
           "id": "nhl_bd2c9e29b45e324e4a4a3acea72f0cfd-OV",
@@ -12881,10 +12892,11 @@
             "Buts attendus : 3,3 pour Minnesota Wild, 3,2 pour St. Louis Blues.",
             "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.536Z"
         }
       ],
-      "odd": 7.09,
+      "odd": 7.35,
       "oddOpen": 7.09,
       "prob": 0.077,
       "status": "pending"
@@ -12933,7 +12945,8 @@
             "Buts attendus : 2,6 pour Detroit Red Wings, 3,5 pour Edmonton Oilers.",
             "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.536Z"
         },
         {
           "id": "nhl_4b2e229062df9b71c197c28867f0ff33-UN",
@@ -12957,7 +12970,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.53,
+          "odd": 1.55,
           "oddOpen": 1.53,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -12969,7 +12982,8 @@
             "Buts attendus : 3,2 pour Winnipeg Jets, 2,6 pour Calgary Flames.",
             "Total attendu ≈ 6,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.536Z"
         },
         {
           "id": "nhl_904524d96407b9008b9afe628ddf1b43-UN",
@@ -12993,7 +13007,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.67,
+          "odd": 1.63,
           "oddOpen": 1.67,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -13005,7 +13019,8 @@
             "Buts attendus : 3,7 pour Carolina Hurricanes, 2,6 pour Nashville Predators.",
             "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.537Z"
         },
         {
           "id": "nhl_bd2c9e29b45e324e4a4a3acea72f0cfd-OV",
@@ -13041,7 +13056,8 @@
             "Buts attendus : 3,3 pour Minnesota Wild, 3,2 pour St. Louis Blues.",
             "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.537Z"
         },
         {
           "id": "nhl_523f3ed1bb7ca897f32188d5d0ac973f-OV",
@@ -13077,7 +13093,8 @@
             "Buts attendus : 3,2 pour Washington Capitals, 3,3 pour Ottawa Senators.",
             "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.537Z"
         },
         {
           "id": "nhl_06206fcfecee73decb99d12ea54803fa-UN",
@@ -13113,7 +13130,8 @@
             "Buts attendus : 3,3 pour San Jose Sharks, 3,0 pour Toronto Maple Leafs.",
             "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.538Z"
         },
         {
           "id": "nhl_93a99f25db5262b0b1bf76b3c47b1b94-OV",
@@ -13149,7 +13167,8 @@
             "Buts attendus : 3,7 pour Dallas Stars, 2,5 pour Chicago Blackhawks.",
             "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.538Z"
         },
         {
           "id": "nhl_5a109fcbde347dd505fb86eb1949e97f-OV",
@@ -13173,7 +13192,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.63,
+          "odd": 1.67,
           "oddOpen": 1.63,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -13185,7 +13204,8 @@
             "Buts attendus : 3,4 pour Los Angeles Kings, 3,4 pour New Jersey Devils.",
             "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.538Z"
         },
         {
           "id": "nhl_6daa78500be74bdd05fb227e3f500bd8-OV",
@@ -13209,7 +13229,7 @@
           "market": "OV",
           "line": 6.5,
           "label": "Plus de 6,5 buts",
-          "odd": 1.7,
+          "odd": 1.72,
           "oddOpen": 1.7,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -13221,7 +13241,8 @@
             "Buts attendus : 3,4 pour Vegas Golden Knights, 3,2 pour Colorado Avalanche.",
             "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.539Z"
         },
         {
           "id": "nhl_c236104d1a43d419aff99bb6c285ee57-UN",
@@ -13245,7 +13266,7 @@
           "market": "UN",
           "line": 6.5,
           "label": "Moins de 6,5 buts",
-          "odd": 1.51,
+          "odd": 1.53,
           "oddOpen": 1.51,
           "oddSource": "Moyenne FR",
           "oddApprox": false,
@@ -13257,10 +13278,11 @@
             "Buts attendus : 2,9 pour Seattle Kraken, 3,1 pour New York Islanders.",
             "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
           ],
-          "status": "pending"
+          "status": "pending",
+          "oddUpdatedAt": "2027-01-02T15:36:37.539Z"
         }
       ],
-      "odd": 102.36,
+      "odd": 106.3,
       "oddOpen": 102.36,
       "prob": 0.002,
       "status": "pending"
