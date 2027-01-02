@@ -2447,6 +2447,217 @@
       "adjusted": 1.03,
       "oddUpdatedAt": "2026-12-30T15:51:52.824Z",
       "score": "2-5"
+    },
+    {
+      "id": "558478-X2",
+      "type": "safe",
+      "matchId": 558478,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "competition": "SA",
+      "competitionName": "Serie A",
+      "home": {
+        "name": "Fiorentina",
+        "fullName": "ACF Fiorentina",
+        "crest": "https://crests.football-data.org/99.png"
+      },
+      "away": {
+        "name": "Lazio",
+        "fullName": "SS Lazio",
+        "crest": "https://crests.football-data.org/110.png"
+      },
+      "market": "X2",
+      "label": "Nul ou Lazio",
+      "odd": 1.25,
+      "oddOpen": 1.25,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.844,
+      "pModel": 0.912,
+      "value": 0.055,
+      "confidence": 5,
+      "analysis": [
+        "Lazio (1er) : 4 victoires sur ses 5 derniers matchs.",
+        "Fiorentina (17e) : 1 victoire sur ses 5 derniers matchs ; Lazio a gagné 0 des 5 derniers face-à-face."
+      ],
+      "status": "pending",
+      "adjusted": 1.03
+    },
+    {
+      "id": "558474-1X",
+      "type": "safe",
+      "matchId": 558474,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "competition": "SA",
+      "competitionName": "Serie A",
+      "home": {
+        "name": "Torino",
+        "fullName": "Torino FC",
+        "crest": "https://crests.football-data.org/586.png"
+      },
+      "away": {
+        "name": "Venezia FC",
+        "fullName": "Venezia FC",
+        "crest": "https://crests.football-data.org/454.png"
+      },
+      "market": "1X",
+      "label": "Torino ou nul",
+      "odd": 1.26,
+      "oddOpen": 1.26,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.804,
+      "pModel": 0.854,
+      "value": 0.013,
+      "confidence": 5,
+      "analysis": [
+        "Torino (11e) : 1 victoire sur ses 5 derniers matchs.",
+        "Venezia FC (19e) : 1 victoire sur ses 5 derniers matchs ; Torino a gagné 1 des 4 derniers face-à-face."
+      ],
+      "status": "pending",
+      "adjusted": 1.03
+    },
+    {
+      "id": "558473-1X",
+      "type": "safe",
+      "matchId": 558473,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T11:30:00Z",
+      "competition": "SA",
+      "competitionName": "Serie A",
+      "home": {
+        "name": "Cagliari",
+        "fullName": "Cagliari Calcio",
+        "crest": "https://crests.football-data.org/104.png"
+      },
+      "away": {
+        "name": "Genoa",
+        "fullName": "Genoa CFC",
+        "crest": "https://crests.football-data.org/107.png"
+      },
+      "market": "1X",
+      "label": "Cagliari ou nul",
+      "odd": 1.36,
+      "oddOpen": 1.36,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.696,
+      "pModel": 0.688,
+      "value": -0.054,
+      "confidence": 3,
+      "analysis": [
+        "Cagliari (13e) : 0 victoire sur ses 5 derniers matchs.",
+        "Genoa (14e) : 1 victoire sur ses 5 derniers matchs ; Cagliari a gagné 0 des 5 derniers face-à-face."
+      ],
+      "status": "pending",
+      "adjusted": 1.03
+    },
+    {
+      "id": "564800-1X",
+      "type": "safe",
+      "matchId": 564800,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T15:15:00Z",
+      "competition": "PD",
+      "competitionName": "Liga",
+      "home": {
+        "name": "Levante",
+        "fullName": "Levante UD",
+        "crest": "https://crests.football-data.org/88.png"
+      },
+      "away": {
+        "name": "Valencia",
+        "fullName": "Valencia CF",
+        "crest": "https://crests.football-data.org/95.png"
+      },
+      "market": "1X",
+      "label": "Levante ou nul",
+      "odd": 1.39,
+      "oddOpen": 1.39,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.686,
+      "pModel": 0.687,
+      "value": -0.047,
+      "confidence": 3,
+      "analysis": [
+        "Levante (18e) : 0 victoire sur ses 5 derniers matchs.",
+        "Valencia (15e) : 2 victoires sur ses 5 derniers matchs ; Levante a gagné 1 des 5 derniers face-à-face."
+      ],
+      "status": "pending",
+      "adjusted": 1.03
+    },
+    {
+      "id": "560722-1X",
+      "type": "safe",
+      "matchId": 560722,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "competition": "PL",
+      "competitionName": "Premier League",
+      "home": {
+        "name": "Bournemouth",
+        "fullName": "AFC Bournemouth",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "away": {
+        "name": "Aston Villa",
+        "fullName": "Aston Villa FC",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "market": "1X",
+      "label": "Bournemouth ou nul",
+      "odd": 1.29,
+      "oddOpen": 1.29,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.667,
+      "pModel": 0.602,
+      "value": -0.139,
+      "confidence": 2,
+      "analysis": [
+        "Bournemouth (10e) : 1 victoire sur ses 5 derniers matchs.",
+        "Aston Villa (8e) : 3 victoires sur ses 5 derniers matchs ; Bournemouth a gagné 0 des 5 derniers face-à-face."
+      ],
+      "status": "pending",
+      "adjusted": 1.03
+    },
+    {
+      "id": "nhl_0c65e3b40bcc1fc758aa053aedf6a938-H",
+      "type": "safe",
+      "matchId": "nhl_0c65e3b40bcc1fc758aa053aedf6a938",
+      "sport": "nhl",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-03T03:10:00Z",
+      "competition": "NHL",
+      "competitionName": "NHL",
+      "home": {
+        "name": "Utah Mammoth",
+        "fullName": "Utah Mammoth",
+        "crest": null
+      },
+      "away": {
+        "name": "Vancouver Canucks",
+        "fullName": "Vancouver Canucks",
+        "crest": null
+      },
+      "market": "H",
+      "label": "Victoire Utah Mammoth",
+      "odd": 1.27,
+      "oddOpen": 1.27,
+      "oddSource": "Winamax",
+      "oddApprox": true,
+      "prob": 0.626,
+      "pModel": 0.731,
+      "value": -0.205,
+      "confidence": 1,
+      "analysis": [
+        "Utah Mammoth (22-15-5, 12-3-3 à domicile) : 3,2 buts marqués, 2,6 encaissés ; 10 derniers : 6-2-2.",
+        "Vancouver Canucks (9-31-2, 5-15-2 à l'extérieur) : 2,4 buts marqués, 4,1 encaissés ; 10 derniers : 3-7-0."
+      ],
+      "status": "pending",
+      "adjusted": 0.859
     }
   ],
   "stats": {
@@ -2478,7 +2689,7 @@
       "profit": -19.91
     }
   },
-  "updatedAt": "2027-01-02T00:20:38.729Z",
+  "updatedAt": "2027-01-02T06:00:08.693Z",
   "combos": [
     {
       "id": "combo-2026-12-08-sur",
@@ -12035,6 +12246,1024 @@
       "oddOpen": 3.63,
       "prob": 0.187,
       "status": "lost"
+    },
+    {
+      "id": "combo-2027-01-02-safe",
+      "type": "combo",
+      "level": "safe",
+      "universe": "europe",
+      "name": "Combiné safe",
+      "icon": "🛡️",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T11:30:00Z",
+      "legs": [
+        {
+          "id": "558473-1X",
+          "type": "leg",
+          "matchId": 558473,
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T11:30:00Z",
+          "competition": "SA",
+          "competitionName": "Serie A",
+          "home": {
+            "name": "Cagliari",
+            "fullName": "Cagliari Calcio",
+            "crest": "https://crests.football-data.org/104.png"
+          },
+          "away": {
+            "name": "Genoa",
+            "fullName": "Genoa CFC",
+            "crest": "https://crests.football-data.org/107.png"
+          },
+          "market": "1X",
+          "label": "Cagliari ou nul",
+          "odd": 1.36,
+          "oddOpen": 1.36,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.696,
+          "pModel": 0.688,
+          "value": -0.054,
+          "confidence": 3,
+          "analysis": [
+            "Cagliari (13e) : 0 victoire sur ses 5 derniers matchs.",
+            "Genoa (14e) : 1 victoire sur ses 5 derniers matchs ; Cagliari a gagné 0 des 5 derniers face-à-face."
+          ],
+          "status": "pending",
+          "adjusted": 1.03
+        },
+        {
+          "id": "560726-X2",
+          "type": "leg",
+          "matchId": 560726,
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T15:00:00Z",
+          "competition": "PL",
+          "competitionName": "Premier League",
+          "home": {
+            "name": "Sunderland",
+            "fullName": "Sunderland AFC",
+            "crest": "https://crests.football-data.org/71.png"
+          },
+          "away": {
+            "name": "Hull City",
+            "fullName": "Hull City AFC",
+            "crest": "https://crests.football-data.org/322.png"
+          },
+          "market": "X2",
+          "label": "Nul ou Hull City",
+          "odd": 1.78,
+          "oddOpen": 1.78,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.636,
+          "pModel": 0.71,
+          "value": 0.132,
+          "confidence": 1,
+          "analysis": [
+            "Hull City (11e) : 2 victoires sur ses 5 derniers matchs.",
+            "Sunderland (16e) : 2 victoires sur ses 5 derniers matchs ; Hull City a gagné 2 des 5 derniers face-à-face."
+          ],
+          "status": "pending",
+          "adjusted": 1.03
+        }
+      ],
+      "odd": 2.42,
+      "oddOpen": 2.42,
+      "prob": 0.442,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2027-01-02-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "europe",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T12:30:00Z",
+      "legs": [
+        {
+          "id": "560723-O25",
+          "type": "leg",
+          "matchId": 560723,
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T15:00:00Z",
+          "competition": "PL",
+          "competitionName": "Premier League",
+          "home": {
+            "name": "Brentford",
+            "fullName": "Brentford FC",
+            "crest": "https://crests.football-data.org/402.png"
+          },
+          "away": {
+            "name": "Crystal Palace",
+            "fullName": "Crystal Palace FC",
+            "crest": "https://crests.football-data.org/354.png"
+          },
+          "market": "O25",
+          "label": "Plus de 2,5 buts",
+          "odd": 1.48,
+          "oddOpen": 1.48,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.672,
+          "pModel": 0.748,
+          "value": -0.005,
+          "confidence": 2,
+          "analysis": [
+            "Brentford marque 1,4 et Crystal Palace 1,6 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 3,9 buts ; 4/5 face-à-face à 3 buts ou plus."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "558478-O25",
+          "type": "leg",
+          "matchId": 558478,
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T14:00:00Z",
+          "competition": "SA",
+          "competitionName": "Serie A",
+          "home": {
+            "name": "Fiorentina",
+            "fullName": "ACF Fiorentina",
+            "crest": "https://crests.football-data.org/99.png"
+          },
+          "away": {
+            "name": "Lazio",
+            "fullName": "SS Lazio",
+            "crest": "https://crests.football-data.org/110.png"
+          },
+          "market": "O25",
+          "label": "Plus de 2,5 buts",
+          "odd": 1.49,
+          "oddOpen": 1.49,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.67,
+          "pModel": 0.74,
+          "value": -0.002,
+          "confidence": 2,
+          "analysis": [
+            "Fiorentina marque 0,8 et Lazio 3,0 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 3,9 buts ; 4/5 face-à-face à 3 buts ou plus."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "560730-1",
+          "type": "leg",
+          "matchId": 560730,
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T12:30:00Z",
+          "competition": "PL",
+          "competitionName": "Premier League",
+          "home": {
+            "name": "Brighton Hove",
+            "fullName": "Brighton & Hove Albion FC",
+            "crest": "https://crests.football-data.org/397.png"
+          },
+          "away": {
+            "name": "Man United",
+            "fullName": "Manchester United FC",
+            "crest": "https://crests.football-data.org/66.png"
+          },
+          "market": "1",
+          "label": "Victoire Brighton Hove",
+          "odd": 1.68,
+          "oddOpen": 1.68,
+          "oddSource": "Winamax",
+          "oddApprox": false,
+          "prob": 0.599,
+          "pModel": 0.854,
+          "value": 0.006,
+          "confidence": 1,
+          "analysis": [
+            "Brighton Hove (3e) : 3 victoires sur ses 5 derniers matchs.",
+            "Man United (15e) : 2 victoires sur ses 5 derniers matchs ; Brighton Hove a gagné 2 des 4 derniers face-à-face."
+          ],
+          "status": "pending",
+          "adjusted": 0.859
+        }
+      ],
+      "odd": 3.7,
+      "oddOpen": 3.7,
+      "prob": 0.27,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2027-01-02-risque",
+      "type": "combo",
+      "level": "risque",
+      "universe": "europe",
+      "name": "Combiné risqué",
+      "icon": "🔥",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T13:00:00Z",
+      "legs": [
+        {
+          "id": "559587-O25",
+          "type": "leg",
+          "matchId": 559587,
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T16:00:00Z",
+          "competition": "FL1",
+          "competitionName": "Ligue 1",
+          "home": {
+            "name": "Brest",
+            "fullName": "Stade Brestois 29",
+            "crest": "https://crests.football-data.org/512.png"
+          },
+          "away": {
+            "name": "Marseille",
+            "fullName": "Olympique de Marseille",
+            "crest": "https://crests.football-data.org/516.png"
+          },
+          "market": "O25",
+          "label": "Plus de 2,5 buts",
+          "odd": 1.54,
+          "oddOpen": 1.54,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.585,
+          "pModel": 0.599,
+          "value": -0.1,
+          "confidence": 1,
+          "analysis": [
+            "Brest marque 1,4 et Marseille 1,8 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 3,1 buts ; 3/5 face-à-face à 3 buts ou plus."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "564807-O25",
+          "type": "leg",
+          "matchId": 564807,
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T13:00:00Z",
+          "competition": "PD",
+          "competitionName": "Liga",
+          "home": {
+            "name": "Rayo Vallecano",
+            "fullName": "Rayo Vallecano de Madrid",
+            "crest": "https://crests.football-data.org/87.png"
+          },
+          "away": {
+            "name": "Atleti",
+            "fullName": "Club Atlético de Madrid",
+            "crest": "https://crests.football-data.org/78.png"
+          },
+          "market": "O25",
+          "label": "Plus de 2,5 buts",
+          "odd": 1.56,
+          "oddOpen": 1.56,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.611,
+          "pModel": 0.658,
+          "value": -0.047,
+          "confidence": 1,
+          "analysis": [
+            "Rayo Vallecano marque 1,2 et Atleti 2,2 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 3,4 buts ; 4/5 face-à-face à 3 buts ou plus."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "558475-O25",
+          "type": "leg",
+          "matchId": 558475,
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T19:45:00Z",
+          "competition": "SA",
+          "competitionName": "Serie A",
+          "home": {
+            "name": "Monza",
+            "fullName": "AC Monza",
+            "crest": "https://crests.football-data.org/5911.png"
+          },
+          "away": {
+            "name": "Milan",
+            "fullName": "AC Milan",
+            "crest": "https://crests.football-data.org/98.png"
+          },
+          "market": "O25",
+          "label": "Plus de 2,5 buts",
+          "odd": 1.65,
+          "oddOpen": 1.65,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.59,
+          "pModel": 0.652,
+          "value": -0.026,
+          "confidence": 1,
+          "analysis": [
+            "Monza marque 1,8 et Milan 1,8 but(s) par match sur leurs 5 derniers.",
+            "Total attendu ≈ 3,4 buts ; 2/5 face-à-face à 3 buts ou plus."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "559590-X2",
+          "type": "leg",
+          "matchId": 559590,
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T20:00:00Z",
+          "competition": "FL1",
+          "competitionName": "Ligue 1",
+          "home": {
+            "name": "Monaco",
+            "fullName": "AS Monaco FC",
+            "crest": "https://crests.football-data.org/548.png"
+          },
+          "away": {
+            "name": "Nice",
+            "fullName": "OGC Nice",
+            "crest": "https://crests.football-data.org/522.png"
+          },
+          "market": "X2",
+          "label": "Nul ou Nice",
+          "odd": 1.77,
+          "oddOpen": 1.77,
+          "oddSource": "Winamax",
+          "oddApprox": true,
+          "prob": 0.522,
+          "pModel": 0.506,
+          "value": -0.077,
+          "confidence": 1,
+          "analysis": [
+            "Nice (11e) : 2 victoires sur ses 5 derniers matchs.",
+            "Monaco (5e) : 2 victoires sur ses 5 derniers matchs ; Nice a gagné 1 des 5 derniers face-à-face."
+          ],
+          "status": "pending",
+          "adjusted": 1.03
+        }
+      ],
+      "odd": 7.02,
+      "oddOpen": 7.02,
+      "prob": 0.11,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2027-01-02-nuit-moyen",
+      "type": "combo",
+      "level": "moyen",
+      "universe": "nuit",
+      "name": "Combiné moyen",
+      "icon": "⚖️",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-03T00:10:00Z",
+      "legs": [
+        {
+          "id": "nhl_523f3ed1bb7ca897f32188d5d0ac973f-OV",
+          "type": "leg",
+          "matchId": "nhl_523f3ed1bb7ca897f32188d5d0ac973f",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Washington Capitals",
+            "fullName": "Washington Capitals",
+            "crest": null
+          },
+          "away": {
+            "name": "Ottawa Senators",
+            "fullName": "Ottawa Senators",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.48,
+          "oddOpen": 1.48,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.592,
+          "pModel": 0.629,
+          "value": -0.123,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,2 pour Washington Capitals, 3,3 pour Ottawa Senators.",
+            "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_93a99f25db5262b0b1bf76b3c47b1b94-OV",
+          "type": "leg",
+          "matchId": "nhl_93a99f25db5262b0b1bf76b3c47b1b94",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T01:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Dallas Stars",
+            "fullName": "Dallas Stars",
+            "crest": null
+          },
+          "away": {
+            "name": "Chicago Blackhawks",
+            "fullName": "Chicago Blackhawks",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.55,
+          "oddOpen": 1.55,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.564,
+          "pModel": 0.594,
+          "value": -0.126,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,7 pour Dallas Stars, 2,5 pour Chicago Blackhawks.",
+            "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_4b2e229062df9b71c197c28867f0ff33-UN",
+          "type": "leg",
+          "matchId": "nhl_4b2e229062df9b71c197c28867f0ff33",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Winnipeg Jets",
+            "fullName": "Winnipeg Jets",
+            "crest": null
+          },
+          "away": {
+            "name": "Calgary Flames",
+            "fullName": "Calgary Flames",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.53,
+          "oddOpen": 1.53,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.56,
+          "pModel": 0.582,
+          "value": -0.143,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,2 pour Winnipeg Jets, 2,6 pour Calgary Flames.",
+            "Total attendu ≈ 6,0 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 3.51,
+      "oddOpen": 3.51,
+      "prob": 0.187,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2027-01-02-nuit-risque",
+      "type": "combo",
+      "level": "risque",
+      "universe": "nuit",
+      "name": "Combiné risqué",
+      "icon": "🔥",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T20:30:00Z",
+      "legs": [
+        {
+          "id": "nhl_24d63aab529a18d41b492f81eb361a90-OV",
+          "type": "leg",
+          "matchId": "nhl_24d63aab529a18d41b492f81eb361a90",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T20:30:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Detroit Red Wings",
+            "fullName": "Detroit Red Wings",
+            "crest": null
+          },
+          "away": {
+            "name": "Edmonton Oilers",
+            "fullName": "Edmonton Oilers",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.48,
+          "oddOpen": 1.48,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.56,
+          "pModel": 0.566,
+          "value": -0.172,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 2,6 pour Detroit Red Wings, 3,5 pour Edmonton Oilers.",
+            "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_5a109fcbde347dd505fb86eb1949e97f-OV",
+          "type": "leg",
+          "matchId": "nhl_5a109fcbde347dd505fb86eb1949e97f",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
+            "crest": null
+          },
+          "away": {
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.63,
+          "oddOpen": 1.63,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.539,
+          "pModel": 0.572,
+          "value": -0.121,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,4 pour Los Angeles Kings, 3,4 pour New Jersey Devils.",
+            "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_6daa78500be74bdd05fb227e3f500bd8-OV",
+          "type": "leg",
+          "matchId": "nhl_6daa78500be74bdd05fb227e3f500bd8",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T03:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Vegas Golden Knights",
+            "fullName": "Vegas Golden Knights",
+            "crest": null
+          },
+          "away": {
+            "name": "Colorado Avalanche",
+            "fullName": "Colorado Avalanche",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.7,
+          "oddOpen": 1.7,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.508,
+          "pModel": 0.528,
+          "value": -0.137,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,4 pour Vegas Golden Knights, 3,2 pour Colorado Avalanche.",
+            "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_bd2c9e29b45e324e4a4a3acea72f0cfd-OV",
+          "type": "leg",
+          "matchId": "nhl_bd2c9e29b45e324e4a4a3acea72f0cfd",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Minnesota Wild",
+            "fullName": "Minnesota Wild",
+            "crest": null
+          },
+          "away": {
+            "name": "St Louis Blues",
+            "fullName": "St Louis Blues",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.73,
+          "oddOpen": 1.73,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.501,
+          "pModel": 0.525,
+          "value": -0.133,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,3 pour Minnesota Wild, 3,2 pour St. Louis Blues.",
+            "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 7.09,
+      "oddOpen": 7.09,
+      "prob": 0.077,
+      "status": "pending"
+    },
+    {
+      "id": "combo-2027-01-02-nuit-ultra",
+      "type": "combo",
+      "level": "ultra",
+      "name": "Combiné ultra",
+      "icon": "🎰",
+      "universe": "nuit",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T20:30:00Z",
+      "legs": [
+        {
+          "id": "nhl_24d63aab529a18d41b492f81eb361a90-OV",
+          "type": "leg",
+          "matchId": "nhl_24d63aab529a18d41b492f81eb361a90",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-02T20:30:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Detroit Red Wings",
+            "fullName": "Detroit Red Wings",
+            "crest": null
+          },
+          "away": {
+            "name": "Edmonton Oilers",
+            "fullName": "Edmonton Oilers",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.48,
+          "oddOpen": 1.48,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.56,
+          "pModel": 0.566,
+          "value": -0.172,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 2,6 pour Detroit Red Wings, 3,5 pour Edmonton Oilers.",
+            "Total attendu ≈ 6,2 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_4b2e229062df9b71c197c28867f0ff33-UN",
+          "type": "leg",
+          "matchId": "nhl_4b2e229062df9b71c197c28867f0ff33",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Winnipeg Jets",
+            "fullName": "Winnipeg Jets",
+            "crest": null
+          },
+          "away": {
+            "name": "Calgary Flames",
+            "fullName": "Calgary Flames",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.53,
+          "oddOpen": 1.53,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.56,
+          "pModel": 0.582,
+          "value": -0.143,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,2 pour Winnipeg Jets, 2,6 pour Calgary Flames.",
+            "Total attendu ≈ 6,0 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_904524d96407b9008b9afe628ddf1b43-UN",
+          "type": "leg",
+          "matchId": "nhl_904524d96407b9008b9afe628ddf1b43",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Carolina Hurricanes",
+            "fullName": "Carolina Hurricanes",
+            "crest": null
+          },
+          "away": {
+            "name": "Nashville Predators",
+            "fullName": "Nashville Predators",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.67,
+          "oddOpen": 1.67,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.505,
+          "pModel": 0.513,
+          "value": -0.157,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,7 pour Carolina Hurricanes, 2,6 pour Nashville Predators.",
+            "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_bd2c9e29b45e324e4a4a3acea72f0cfd-OV",
+          "type": "leg",
+          "matchId": "nhl_bd2c9e29b45e324e4a4a3acea72f0cfd",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Minnesota Wild",
+            "fullName": "Minnesota Wild",
+            "crest": null
+          },
+          "away": {
+            "name": "St Louis Blues",
+            "fullName": "St Louis Blues",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.73,
+          "oddOpen": 1.73,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.501,
+          "pModel": 0.525,
+          "value": -0.133,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,3 pour Minnesota Wild, 3,2 pour St. Louis Blues.",
+            "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_523f3ed1bb7ca897f32188d5d0ac973f-OV",
+          "type": "leg",
+          "matchId": "nhl_523f3ed1bb7ca897f32188d5d0ac973f",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Washington Capitals",
+            "fullName": "Washington Capitals",
+            "crest": null
+          },
+          "away": {
+            "name": "Ottawa Senators",
+            "fullName": "Ottawa Senators",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.48,
+          "oddOpen": 1.48,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.592,
+          "pModel": 0.629,
+          "value": -0.123,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,2 pour Washington Capitals, 3,3 pour Ottawa Senators.",
+            "Total attendu ≈ 6,6 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_06206fcfecee73decb99d12ea54803fa-UN",
+          "type": "leg",
+          "matchId": "nhl_06206fcfecee73decb99d12ea54803fa",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T00:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "San Jose Sharks",
+            "fullName": "San Jose Sharks",
+            "crest": null
+          },
+          "away": {
+            "name": "Toronto Maple Leafs",
+            "fullName": "Toronto Maple Leafs",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.63,
+          "oddOpen": 1.63,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.508,
+          "pModel": 0.508,
+          "value": -0.173,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,3 pour San Jose Sharks, 3,0 pour Toronto Maple Leafs.",
+            "Total attendu ≈ 6,5 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_93a99f25db5262b0b1bf76b3c47b1b94-OV",
+          "type": "leg",
+          "matchId": "nhl_93a99f25db5262b0b1bf76b3c47b1b94",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T01:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Dallas Stars",
+            "fullName": "Dallas Stars",
+            "crest": null
+          },
+          "away": {
+            "name": "Chicago Blackhawks",
+            "fullName": "Chicago Blackhawks",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 5.5,
+          "label": "Plus de 5,5 buts",
+          "odd": 1.55,
+          "oddOpen": 1.55,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.564,
+          "pModel": 0.594,
+          "value": -0.126,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,7 pour Dallas Stars, 2,5 pour Chicago Blackhawks.",
+            "Total attendu ≈ 6,4 buts pour une ligne à 5,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_5a109fcbde347dd505fb86eb1949e97f-OV",
+          "type": "leg",
+          "matchId": "nhl_5a109fcbde347dd505fb86eb1949e97f",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T02:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Los Angeles Kings",
+            "fullName": "Los Angeles Kings",
+            "crest": null
+          },
+          "away": {
+            "name": "New Jersey Devils",
+            "fullName": "New Jersey Devils",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.63,
+          "oddOpen": 1.63,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.539,
+          "pModel": 0.572,
+          "value": -0.121,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,4 pour Los Angeles Kings, 3,4 pour New Jersey Devils.",
+            "Total attendu ≈ 7,0 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_6daa78500be74bdd05fb227e3f500bd8-OV",
+          "type": "leg",
+          "matchId": "nhl_6daa78500be74bdd05fb227e3f500bd8",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T03:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Vegas Golden Knights",
+            "fullName": "Vegas Golden Knights",
+            "crest": null
+          },
+          "away": {
+            "name": "Colorado Avalanche",
+            "fullName": "Colorado Avalanche",
+            "crest": null
+          },
+          "market": "OV",
+          "line": 6.5,
+          "label": "Plus de 6,5 buts",
+          "odd": 1.7,
+          "oddOpen": 1.7,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.508,
+          "pModel": 0.528,
+          "value": -0.137,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 3,4 pour Vegas Golden Knights, 3,2 pour Colorado Avalanche.",
+            "Total attendu ≈ 6,7 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "nhl_c236104d1a43d419aff99bb6c285ee57-UN",
+          "type": "leg",
+          "matchId": "nhl_c236104d1a43d419aff99bb6c285ee57",
+          "sport": "nhl",
+          "date": "2027-01-02",
+          "kickoff": "2027-01-03T03:10:00Z",
+          "competition": "NHL",
+          "competitionName": "NHL",
+          "home": {
+            "name": "Seattle Kraken",
+            "fullName": "Seattle Kraken",
+            "crest": null
+          },
+          "away": {
+            "name": "New York Islanders",
+            "fullName": "New York Islanders",
+            "crest": null
+          },
+          "market": "UN",
+          "line": 6.5,
+          "label": "Moins de 6,5 buts",
+          "odd": 1.51,
+          "oddOpen": 1.51,
+          "oddSource": "Moyenne FR",
+          "oddApprox": false,
+          "prob": 0.546,
+          "pModel": 0.545,
+          "value": -0.175,
+          "confidence": 1,
+          "analysis": [
+            "Buts attendus : 2,9 pour Seattle Kraken, 3,1 pour New York Islanders.",
+            "Total attendu ≈ 6,2 buts pour une ligne à 6,5."
+          ],
+          "status": "pending"
+        }
+      ],
+      "odd": 102.36,
+      "oddOpen": 102.36,
+      "prob": 0.002,
+      "status": "pending"
     }
   ]
 }
